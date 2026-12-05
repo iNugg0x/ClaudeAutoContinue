@@ -277,3 +277,20 @@ Suggestions, translation fixes and pull requests are welcome — see [CONTRIBUTI
 ## License
 
 [MIT](LICENSE).
+
+
+## Windows installer
+
+The recommended end-user download is `ClaudeAutoContinue-1.0.0-Setup.exe` from **GitHub Releases**. The Inno Setup installer installs per-user (no administrator prompt), creates shortcuts, and registers a Windows uninstaller. User settings, queue, history and attachments are stored outside the installation folder and are preserved when uninstalling.
+
+### Build the installer locally
+
+Requirements: .NET 10 SDK and Inno Setup 6.
+
+Run in PowerShell from the project folder:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File ".\windows\build-installer.ps1"
+```
+
+The installer is created at `artifacts\ClaudeAutoContinue-1.0.0-Setup.exe`.

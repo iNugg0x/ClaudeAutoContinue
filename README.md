@@ -277,3 +277,20 @@ Sugestões, correções de traduções e *pull requests* são bem-vindos — vê
 ## Licença
 
 [MIT](LICENSE).
+
+
+## Instalador para Windows
+
+A versão oficial para utilizadores finais é distribuída como `ClaudeAutoContinue-1.0.0-Setup.exe` na página **GitHub Releases**. O instalador é criado com Inno Setup, instala por utilizador (sem pedir permissões de administrador), cria atalhos e disponibiliza um desinstalador no Windows. As definições, fila, histórico e anexos do utilizador ficam fora da pasta de instalação e não são removidos durante a desinstalação.
+
+### Criar o instalador localmente
+
+Requisitos: .NET 10 SDK e Inno Setup 6.
+
+Execute no PowerShell, a partir da pasta do projeto:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File ".\windows\build-installer.ps1"
+```
+
+O instalador será criado em `artifacts\ClaudeAutoContinue-1.0.0-Setup.exe`.
