@@ -1,0 +1,366 @@
+Soubor
+Spustit / zastavit monitorování
+Pozastavit / obnovit monitorování
+Skrýt do oznamovací oblasti
+Ukončit úplně
+Nápověda
+O aplikaci {app}
+Monitorování
+Automatické psaní
+Historie
+Statistiky
+Šablony
+Nastavení
+O aplikaci
+Zastaveno
+Spouštění
+Pozastaveno
+Monitorování běží
+Obnovení spuštěno
+Zjištěn limit
+Odesílání fronty
+Monitorování aktivní
+Limit aktivní
+Odpovídá
+Dostupný
+Hledání Claude
+Chyba
+Místní monitorování Windows
+Stav
+Připraveno ke spuštění
+Spusťte monitorování, aby se zjišťovaly limity využití a čas obnovení.
+Čas do obnovení:
+Zatím nezjištěno
+Ovládání
+Spustit monitorování
+Zastavit monitorování
+Pozastavit monitorování
+Obnovit monitorování
+Zastavit všechny automatické akce
+Automatické klikání
+Interval kontroly:
+Prodleva po obnovení:
+{0} s
+Bez prodlevy
+Kliknutí se posílají jen na bezpečná tlačítka pro pokračování v Claude.
+Nedávná aktivita
+Kontroly:
+Kliknutí:
+Spouští se monitorování
+Monitorování pozastaveno
+Monitorování obnoveno
+Monitorování zastaveno
+Monitorování ukončeno
+Kliknutí pro pokračování odesláno
+Zjištěn limit využití
+Odesílají se zprávy z fronty
+Zjištěn nový limit
+Claude odpovídá
+Claude je dostupný
+Hledání Claude
+Dosaženo času obnovení
+Kontrolovat každých {0} s • prodleva po obnovení {1} s
+Můžete je kdykoli znovu spustit.
+Do obnovení se neprovádějí kontroly, kliknutí ani odesílání.
+Claude se znovu kontroluje.
+Claude akci přijal. Ověřte, že odpověď pokračovala.
+Čekání na obnovení a tlačítko pro pokračování.
+Claude nezobrazuje limit a neodpovídá. Automatické pokračování zůstane pozastaveno, dokud se neobjeví nový limit.
+Automatické monitorování znovu zapnuto; čeká se na obnovení.
+Limit není vidět. Fronta zkontrolována: žádné čekající zprávy.
+Limit je vidět; aktivita odpovědi se stále zobrazuje. Čeká se na obnovení.
+Limit je vidět, odpověď neprobíhá. Čeká se na obnovení.
+Odpověď probíhá
+Odpověď neprobíhá
+zprávy ve frontě
+fronta zkontrolována
+v rozhraní není vidět žádný limit
+Claude Desktop nebyl zjištěn.
+Čekání na bezpečné tlačítko pro pokračování.
+Proces se neočekávaně ukončil (kód {0}).
+Nová zpráva
+Pište sem; zpráva se zařadí do fronty a odešle, jakmile bude Claude dostupný a nebude vidět limit využití.
+Připojit soubory...
+Přidat do fronty
+K této zprávě nejsou připojeny žádné soubory.
+Odesílat automaticky, když je Claude dostupný
+Fronta zpráv
+Zpráv: {0} • čeká: {1}
+ • k potvrzení: {0}
+Zpráva
+Podrobnosti
+Stav
+Nahoru
+Dolů
+Odebrat
+Vymazat odeslané
+Odeslat nyní
+Označit jako odeslanou
+Vrátit do fronty
+Fronta se ukládá místně a po restartu se obnoví. Odeslání s nejistým výsledkem se nikdy automaticky neopakuje: potvrďte je tlačítkem Označit jako odeslanou nebo Vrátit do fronty.
+Čeká
+Odesílání
+Odesláno
+Chyba
+Nejisté — potvrďte
+(Pouze přílohy)
+Souborů: {0} • {1}
+Hledat:
+Událost:
+Původ:
+Období:
+Vše
+Ve frontě
+Pokus o odeslání
+Odesláno
+Chyba
+Nejisté
+Vyřešeno
+Odebráno
+Čekající
+Kliknutí
+Limit
+Info
+Ručně
+Automaticky
+Celé období
+Dnes
+Posledních 7 dnů
+Posledních 30 dnů
+Datum / čas
+Pokus
+Výsledek
+Text / podrobnosti
+Událost
+Původ
+Obnovit
+Exportovat CSV...
+Vymazat historii
+{0} z {1} záznamů
+ID zprávy
+Podrobnosti
+Text
+Přílohy
+Všechny operace s touto zprávou:
+pokus {0}
+Kliknutí odesláno
+Odesláno (potvrzeno uživatelem)
+Znovu zařazeno do fronty
+Neodesláno
+Spuštěno
+Již dříve potvrzeno (znovu neodesláno)
+Přidáno do fronty (pozice {0})
+Uživatel potvrdil, že zpráva byla odeslána.
+Uživatel potvrdil, že zpráva NEBYLA odeslána, a znovu ji zařadil do fronty.
+Nová kopie {0}
+Nalezeno v záznamu odeslaných zpráv.
+Potvrzeno: pole zprávy se po odeslání vyprázdnilo.
+Odeslání bylo přerušeno dříve, než je bylo možné potvrdit.
+Zprávy zařazené do fronty (celkem)
+Odeslané zprávy (celkem)
+Zprávy odeslané dnes
+Zprávy odeslané za posledních 7 dnů
+Odesláno automaticky
+Odesláno ručně (Odeslat nyní / potvrzeno)
+Pokusy o odeslání
+Chyby
+Nejisté výsledky
+Zjištěné limity využití
+Odeslaná kliknutí pro pokračování
+Nyní čeká ve frontě
+Nyní čeká na potvrzení
+Potvrzená odeslání v bezpečnostním záznamu
+Tato relace: kontroly / kliknutí
+První zaznamenaná aktivita
+Poslední zaznamenaná aktivita
+Metrika
+Hodnota
+Počítáno místně z historie a fronty.
+Ukládejte si často používané zprávy (například „Pokračuj“ nebo sadu pokynů) a používejte je jedním kliknutím: načtěte šablonu do Automatického psaní a upravte ji, nebo ji rovnou přidejte do fronty.
+Uložené šablony
+Název
+Text
+Nová
+Smazat
+Šablona
+Název:
+Uložit šablonu
+Použít v Automatickém psaní
+Zadejte šabloně název.
+Smazat šablonu „{0}“?
+Šablona je prázdná.
+Šablona přidána do fronty.
+Jazyk
+Jazyk aplikace
+Jazyk se použije okamžitě a uloží se pro příští spuštění.
+Vzhled
+Motivy ▾
+Aktuální: {0}
+Bílý
+Černý
+Použit motiv: {0}.
+Spouštění a pozadí
+Spouštět {app} s Windows
+Zapnuto
+Vypnuto
+Spustí se minimalizované v oznamovací oblasti a obnoví monitorování, pokud bylo aktivní.
+Spouštět Claude Desktop s Windows
+Minimalizovat okno Claude po spuštění
+Používá běžnou položku spouštění Windows pro vašeho uživatele; žádné soubory Claude se neupravují. Obě možnosti jsou nezávislé.
+Oznámení Windows
+Limit využití obnoven
+Zpráva odeslána
+Odpověď dokončena
+Chyba
+Globální zkratky
+Zobrazit / skrýt okno
+Přepnout automatické odesílání
+Klikněte do pole a stiskněte novou kombinaci (alespoň dvě z Ctrl, Alt, Shift).
+Použít zkratky
+Výchozí
+Předvolba jazyka uložena.
+{app} se po přihlášení do Windows spustí minimalizovaný v oznamovací oblasti.
+{app} se již nebude spouštět s Windows.
+Claude Desktop se spustí s Windows (minimalizovaný, pokud je zapnutá volba níže).
+Tato aplikace už nebude při přihlášení spouštět Claude Desktop.
+Zjišťuje se Claude Desktop…
+Claude Desktop (verze z Microsoft Store) nebyl v tomto počítači nalezen, proto jej nelze přidat do spouštění Windows.
+Zkratky použity.
+Pro uložení stiskněte „Použít zkratky“.
+Načteny výchozí hodnoty. Pro uložení stiskněte „Použít zkratky“.
+Předchozí zkratky byly zachovány.
+Některé globální zkratky se nepodařilo zaregistrovat: {0}
+Prázdná zkratka.
+Použijte alespoň dva modifikátory (například Ctrl+Alt+Shift), aby nedošlo ke konfliktu s jinými aplikacemi.
+{0} je vyhrazeno systémem Windows nebo Claude Desktop.
+Ctrl+Alt+písmeno/číslice je AltGr u mnoha rozložení klávesnice. Přidejte Shift.
+Již používá jiná zkratka této aplikace.
+Již používá Windows nebo jiný program.
+Automatické pokračování a fronta zpráv pro Claude Desktop
+Verze {0}
+Místní monitorování a fronta zpráv pro Claude Desktop. Nastavení, fronta, přílohy a historie se ukládají v tomto počítači a nepoužívá se žádná externí služba.
+Chytré monitorování
+Zjišťuje limity využití a čas obnovení a za vás klikne na bezpečná tlačítka pro pokračování v Claude.
+Fronta zpráv
+Pište zprávy a připojujte soubory; odešlou se automaticky, jakmile bude Claude dostupný.
+Ochrana před duplicitami
+Odeslání, které nelze potvrdit, se nikdy automaticky neopakuje.
+100% místně
+Žádné účty ani cloud: vše zůstává v tomto počítači.
+Místní složka s daty
+Protokol monitorování
+Otevřít složku s daty
+Otevřít složku protokolu
+Zjišťování závisí na prvcích usnadnění, které Claude Desktop zpřístupňuje, a po aktualizacích Claude může vyžadovat nové ověření.
+Fronta zpráv
+Potvrdit zprávu
+Možná duplicita
+Exportovat historii
+Vymazat historii
+Chyba spuštění
+Nastavení spouštění
+Šablony
+O aplikaci
+Napište zprávu nebo připojte alespoň jeden soubor.
+Přílohy se nepodařilo uložit místně:\n{0}
+Odebrat lze jen zprávy, které ještě nebyly odeslány nebo jsou v chybě. Nejdřív vyřešte nejisté zprávy (Označit jako odeslanou / Vrátit do fronty).
+Vyberte zprávu čekající na odeslání.
+Odesílání již probíhá. Zkuste to znovu, až skončí.
+Soubor queue-sender.ps1 nebyl nalezen.
+Vyberte zprávu ve stavu Chyba nebo Nejisté.
+Tato zpráva je zaznamenána jako již odeslaná. Zařadit do fronty NOVOU kopii?
+Přílohy se nepodařilo zkopírovat:\n{0}
+Nepodařilo se určit, zda byla tato zpráva odeslána do Claude:\n\n{0}\n\nZkontrolujte konverzaci v Claude Desktop a vyberte:\nAno = BYLA odeslána\nNe = NEBYLA odeslána (znovu zařadit do fronty)\nZrušit = rozhodnout později
+(příloh: {0})
+Vyberte soubory k připojení do Claude
+Exportováno záznamů: {0}.
+Smazat celou historii? Fronta a bezpečnostní záznam odeslaných zpráv nejsou dotčeny.
+Modul monitorování nebyl nalezen:\n{0}
+Monitorování se nepodařilo spustit: {0}
+Odesílač se nepodařilo spustit: {0}
+Soubor fronty byl poškozen; záložní kopie byla uložena do složky s daty.
+Soubor fronty se nepodařilo přečíst. Ukládání je vypnuto, dokud nebude možné jej přečíst.
+Frontu se teď nepodařilo uložit (soubor je používán); zkusí se to znovu.
+Nastavení se nepodařilo uložit.
+Šablony se nepodařilo uložit.
+Monitorování spuštěno.
+Monitorování automaticky obnoveno.
+ZASTAVIT VŠE: zastavují se všechny automatické akce.
+Zpráva přidána do fronty.
+Ruční odesílání spuštěno.
+Modul monitorování se neočekávaně zastavil (kód {0}).
+Claude: limit využití obnoven
+Limit využití se již nezobrazuje. Claude je opět dostupný.
+Claude: odpověď dokončena
+Claude dokončil odpověď.
+Claude: zpráva odeslána
+Zpráva z fronty byla odeslána.
+{app}: chyba
+Nepodařilo se potvrdit odeslání zprávy. Otevřete aplikaci a potvrďte ji.
+Otevřít aplikaci
+Zobrazit stav Claude
+pozastaveno
+monitorování
+zastaveno
+Stále běží v oznamovací oblasti. Pro úplné ukončení použijte nabídku ikony.
+Všechny automatické akce byly zastaveny.
+Automatické odesílání: ZAPNUTO
+Automatické odesílání: VYPNUTO
+Stav Claude
+Claude Desktop již spouští jiný spouštěč.
+Claude Desktop (Microsoft Store) nebyl v tomto počítači nalezen.
+Claude Desktop již běží.
+Claude Desktop běží.
+Claude Desktop se spustil minimalizovaný.
+Claude Desktop se nespustil do 45 sekund.
+Zrušeno.
+Nepodařilo se otevřít klíč registru pro spouštění Windows.
+Nepodařilo se zjistit cestu ke spustitelnému souboru aplikace.
+otevřený
+nezjištěn
+ano
+ne
+aktivní
+žádný není vidět
+čekající zprávy
+žádné čekající zprávy
+Kontrola č. {0} | Claude: {1} | Odpovídá: {2} | Limit: {3} | Obnovení: {4} | Fronta: {5}
+Cyklus: limit využití byl znovu zjištěn; automatické monitorování znovu zapnuto.
+Zjištěn limit. Očekávané obnovení: {0}. Monitoruje se…
+Hlídač spuštěn (kontrola každých {0} s, prodleva {1} s).
+Monitorování pozastaveno uživatelem. Žádné kontroly, kliknutí ani odesílání.
+Monitorování obnoveno uživatelem.
+Upozornění: frontu se nepodařilo přečíst: {0}
+Fronta: Claude je volný a bez viditelného limitu. Odesílá se fronta; automatické pokračování zůstane pozastaveno, dokud se limit znovu neobjeví.
+Fronta zkontrolována; není co odeslat.
+Chyba: soubor queue-sender.ps1 nebyl nalezen.
+Kliknutí zablokováno: upozornění na limit je stále vidět. Čeká se na skutečné obnovení.
+Pokus o kliknutí: ‚{0}‘.
+Selhalo: ‚{0}‘ akci nepřijalo. Zkouší se alternativní tlačítko.
+Kliknutí odesláno na ‚{0}‘. Kontroluje se stav…
+Banner limitu zmizel po kliknutí na ‚{0}‘. Ověřte v Claude, že odpověď pokračovala.
+Automatické odesílání: modul fronty byl spuštěn po obnovení.
+Limit je po kliknutí na ‚{0}‘ stále vidět.
+Nebylo provedeno žádné kliknutí. Zkoušená tlačítka: {0}.
+Kliknutí odesláno, ale pokračování zatím nebylo zaznamenáno. Monitorování pokračuje.
+Režim bez klikání: tlačítka jsou připravena ({0}), ale automatické klikání je vypnuto.
+Čas obnovení uplynul, ale zatím není k dispozici klikatelné tlačítko pro pokračování. Stále se kontroluje.
+Banner zmizel před oknem pro pokračování. Monitorování pokračuje s uloženým časem obnovení.
+Chyba při kontrole: {0}
+Odesílání již probíhá; tato instance končí bez odeslání čehokoli.
+Claude Desktop není otevřený.
+Zahajuje se odesílání fronty (původ: {0}).
+Zpráva {0} už byla zaznamenána jako odeslaná; znovu se neodeslala.
+Zpráva {0} odeslána.
+Zpráva {0} selhala: odeslání je NEJISTÉ ({1}). Automaticky se neopakuje.
+Zpráva {0} selhala: {1}. Automaticky se neopakuje.
+Zpracování fronty dokončeno.
+Chyba: {0}
+Neplatná zkratka: použijte jednu hlavní klávesu spolu s modifikátory.
+Soubory se v Claude nepodařilo připojit (tlačítko, nabídka nebo okno souborů nenalezeno).
+Okno nebo pole zprávy Claude nebylo nalezeno.
+Nepodařilo se získat zámek fronty.
+Jeden nebo více připojených souborů již neexistuje.
+Text nebyl vložen do pole zprávy; nic nebylo odesláno.
+Nepodařilo se potvrdit, zda byla zpráva odeslána; neopakuje se, aby nevznikly duplicity.
+Nezávislý projekt — nespojený se společností Anthropic.

@@ -1,0 +1,17 @@
+* text=auto
+
+# Traduções: sempre LF (o validador Lang/src/build.py lê linha a linha)
+Lang/*.txt     text eol=lf
+Lang/src/*.pos text eol=lf
+Lang/src/*.py  text eol=lf
+tools/*.py     text eol=lf
+
+# Windows
+*.ps1  text eol=crlf
+*.cs   text eol=crlf
+*.xaml text eol=crlf
+*.csproj text eol=crlf
+
+# Binários
+*.png binary
+*.ico binary

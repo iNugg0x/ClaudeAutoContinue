@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+publish/
+*.zip
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.csproj.user
+
+# Python (tools/)
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,366 @@
+Datei
+Überwachung starten / beenden
+Überwachung pausieren / fortsetzen
+In den Infobereich ausblenden
+Vollständig beenden
+Hilfe
+Über {app}
+Überwachung
+Automatisch schreiben
+Verlauf
+Statistik
+Vorlagen
+Einstellungen
+Info
+Gestoppt
+Wird gestartet
+Pausiert
+Überwachung läuft
+Fortsetzung ausgelöst
+Limit erkannt
+Warteschlange wird gesendet
+Überwachung aktiv
+Limit aktiv
+Antwortet
+Verfügbar
+Suche nach Claude
+Fehler
+Lokale Windows-Überwachung
+Status
+Bereit zum Start
+Starten Sie die Überwachung, um Nutzungslimits und die Rücksetzzeit zu erkennen.
+Zeit bis zum Zurücksetzen:
+Noch nicht erkannt
+Steuerung
+Überwachung starten
+Überwachung beenden
+Überwachung pausieren
+Überwachung fortsetzen
+Alle automatischen Aktionen beenden
+Automatisches Klicken
+Prüfintervall:
+Verzögerung nach dem Zurücksetzen:
+{0} Sekunden
+Keine Verzögerung
+Klicks werden nur an die sicheren Fortsetzen-Schaltflächen von Claude gesendet.
+Letzte Aktivität
+Prüfungen:
+Klicks:
+Überwachung wird gestartet
+Überwachung pausiert
+Überwachung fortgesetzt
+Überwachung beendet
+Überwachung abgeschlossen
+Fortsetzen-Klick gesendet
+Nutzungslimit erkannt
+Nachrichten der Warteschlange werden gesendet
+Neues Limit erkannt
+Claude antwortet
+Claude ist verfügbar
+Suche nach Claude
+Rücksetzzeit erreicht
+Alle {0} s prüfen • {1} s Verzögerung nach dem Zurücksetzen
+Sie können sie jederzeit wieder starten.
+Bis zur Fortsetzung gibt es keine Prüfungen, Klicks oder Sendungen.
+Claude wird erneut geprüft.
+Claude hat die Aktion erhalten. Prüfen Sie, ob die Antwort fortgesetzt wurde.
+Warten auf das Zurücksetzen und die Fortsetzen-Schaltfläche.
+Claude zeigt kein Limit an und antwortet nicht. Die automatische Fortsetzung bleibt pausiert, bis ein neues Limit erscheint.
+Automatische Überwachung wieder aktiviert; Warten auf das Zurücksetzen.
+Kein Limit sichtbar. Die Warteschlange wurde geprüft: keine ausstehenden Nachrichten.
+Limit sichtbar; Antwortaktivität wird noch angezeigt. Warten auf das Zurücksetzen.
+Limit sichtbar, keine Antwort in Arbeit. Warten auf das Zurücksetzen.
+Antwort in Arbeit
+Keine Antwort in Arbeit
+Nachrichten in der Warteschlange
+Warteschlange geprüft
+kein Limit in der Oberfläche sichtbar
+Claude Desktop wurde nicht erkannt.
+Warten auf die sichere Fortsetzen-Schaltfläche.
+Der Prozess wurde unerwartet beendet (Code {0}).
+Neue Nachricht
+Hier schreiben; die Nachricht wird eingereiht und gesendet, sobald Claude verfügbar ist und kein Nutzungslimit sichtbar ist.
+Dateien anhängen...
+Zur Warteschlange hinzufügen
+Dieser Nachricht sind keine Dateien angehängt.
+Automatisch senden, wenn Claude verfügbar ist
+Nachrichtenwarteschlange
+{0} Nachrichten • {1} wartend
+ • {0} zu bestätigen
+Nachricht
+Details
+Status
+Nach oben
+Nach unten
+Entfernen
+Gesendete löschen
+Jetzt senden
+Als gesendet markieren
+Erneut einreihen
+Die Warteschlange wird lokal gespeichert und nach einem Neustart wiederhergestellt. Ein Versand mit unsicherem Ergebnis wird nie automatisch wiederholt: Bestätigen Sie ihn mit „Als gesendet markieren“ oder „Erneut einreihen“.
+Wartend
+Wird gesendet
+Gesendet
+Fehler
+Unsicher — bestätigen
+(Nur Anhänge)
+{0} Datei(en) • {1}
+Suchen:
+Ereignis:
+Herkunft:
+Zeitraum:
+Alle
+In Warteschlange
+Sendeversuch
+Gesendet
+Fehler
+Unsicher
+Geklärt
+Entfernt
+Ausstehend
+Klick
+Limit
+Info
+Manuell
+Automatisch
+Gesamter Zeitraum
+Heute
+Letzte 7 Tage
+Letzte 30 Tage
+Datum / Uhrzeit
+Versuch
+Ergebnis
+Text / Details
+Ereignis
+Herkunft
+Aktualisieren
+CSV exportieren...
+Verlauf löschen
+{0} von {1} Einträgen
+Nachrichten-ID
+Details
+Text
+Anhänge
+Alle Vorgänge zu dieser Nachricht:
+Versuch {0}
+Klick gesendet
+Gesendet (vom Benutzer bestätigt)
+Erneut eingereiht
+Nicht gesendet
+Gestartet
+Bereits zuvor bestätigt (nicht erneut gesendet)
+Zur Warteschlange hinzugefügt (Position {0})
+Der Benutzer hat bestätigt, dass die Nachricht gesendet wurde.
+Der Benutzer hat bestätigt, dass die Nachricht NICHT gesendet wurde, und sie erneut eingereiht.
+Neue Kopie von {0}
+Im Protokoll gesendeter Nachrichten gefunden.
+Bestätigt: Das Nachrichtenfeld war nach dem Senden leer.
+Der Versand wurde unterbrochen, bevor er bestätigt werden konnte.
+Eingereihte Nachrichten (gesamt)
+Gesendete Nachrichten (gesamt)
+Heute gesendete Nachrichten
+In den letzten 7 Tagen gesendete Nachrichten
+Automatisch gesendet
+Manuell gesendet (Jetzt senden / bestätigt)
+Sendeversuche
+Fehler
+Unsichere Ergebnisse
+Erkannte Nutzungslimits
+Gesendete Fortsetzen-Klicks
+Jetzt in der Warteschlange wartend
+Jetzt auf Bestätigung wartend
+Bestätigte Sendungen im Sicherheitsprotokoll
+Diese Sitzung: Prüfungen / Klicks
+Erste erfasste Aktivität
+Letzte erfasste Aktivität
+Kennzahl
+Wert
+Lokal aus Verlauf und Warteschlange berechnet.
+Speichern Sie oft verwendete Nachrichten (zum Beispiel „Weiter“ oder eine Reihe von Anweisungen) und verwenden Sie sie mit einem Klick erneut: Laden Sie eine in „Automatisch schreiben“, um sie zu bearbeiten, oder fügen Sie sie direkt zur Warteschlange hinzu.
+Gespeicherte Vorlagen
+Name
+Text
+Neu
+Löschen
+Vorlage
+Name:
+Vorlage speichern
+In „Automatisch schreiben“ verwenden
+Geben Sie der Vorlage einen Namen.
+Vorlage „{0}“ löschen?
+Die Vorlage ist leer.
+Vorlage zur Warteschlange hinzugefügt.
+Sprache
+Sprache der Anwendung
+Die Sprache wird sofort angewendet und für den nächsten Start gespeichert.
+Darstellung
+Designs ▾
+Aktuell: {0}
+Weiß
+Schwarz
+Design angewendet: {0}.
+Start und Hintergrund
+{app} mit Windows starten
+Aktiviert
+Deaktiviert
+Startet minimiert im Infobereich und setzt die Überwachung fort, falls sie aktiv war.
+Claude Desktop mit Windows starten
+Claude-Fenster nach dem Start minimieren
+Verwendet den normalen Windows-Autostarteintrag Ihres Benutzers; es werden keine Claude-Dateien geändert. Die beiden Optionen sind unabhängig.
+Windows-Benachrichtigungen
+Nutzungslimit zurückgesetzt
+Nachricht gesendet
+Antwort abgeschlossen
+Fehler
+Globale Tastenkombinationen
+Fenster ein- / ausblenden
+Automatisches Senden umschalten
+Klicken Sie in ein Feld und drücken Sie die neue Kombination (mindestens zwei von Strg, Alt, Umschalt).
+Kombinationen anwenden
+Standard
+Spracheinstellung gespeichert.
+{app} startet minimiert im Infobereich, wenn Sie sich bei Windows anmelden.
+{app} startet nicht mehr mit Windows.
+Claude Desktop startet mit Windows (minimiert, wenn die Option unten aktiv ist).
+Claude Desktop wird bei der Anmeldung nicht mehr von dieser App gestartet.
+Claude Desktop wird gesucht…
+Claude Desktop (Microsoft-Store-Version) wurde auf diesem PC nicht gefunden und kann daher nicht zum Windows-Start hinzugefügt werden.
+Kombinationen angewendet.
+Klicken Sie auf „Kombinationen anwenden“, um zu speichern.
+Standardwerte geladen. Klicken Sie auf „Kombinationen anwenden“, um zu speichern.
+Die vorherigen Kombinationen wurden beibehalten.
+Einige globale Tastenkombinationen konnten nicht registriert werden: {0}
+Leere Tastenkombination.
+Verwenden Sie mindestens zwei Zusatztasten (zum Beispiel Strg+Alt+Umschalt), um Konflikte mit anderen Apps zu vermeiden.
+{0} ist von Windows oder Claude Desktop reserviert.
+Strg+Alt+Buchstabe/Ziffer ist bei vielen Tastaturlayouts AltGr. Fügen Sie Umschalt hinzu.
+Wird bereits von einer anderen Kombination dieser App verwendet.
+Wird bereits von Windows oder einem anderen Programm verwendet.
+Automatische Fortsetzung und Nachrichtenwarteschlange für Claude Desktop
+Version {0}
+Lokale Überwachung und Nachrichtenwarteschlange für Claude Desktop. Einstellungen, Warteschlange, Anhänge und Verlauf liegen auf diesem PC; es wird kein externer Dienst verwendet.
+Intelligente Überwachung
+Erkennt Nutzungslimits und die Rücksetzzeit und klickt für Sie auf die sicheren Fortsetzen-Schaltflächen von Claude.
+Nachrichtenwarteschlange
+Schreiben Sie Nachrichten und hängen Sie Dateien an; sie werden automatisch gesendet, sobald Claude verfügbar ist.
+Schutz vor Duplikaten
+Ein Versand, der nicht bestätigt werden kann, wird nie automatisch wiederholt.
+100 % lokal
+Keine Konten, keine Cloud: Alles bleibt auf diesem PC.
+Lokaler Datenordner
+Überwachungsprotokoll
+Datenordner öffnen
+Protokollordner öffnen
+Die Erkennung beruht auf den Bedienungshilfen-Elementen von Claude Desktop und muss nach Claude-Updates eventuell neu geprüft werden.
+Nachrichtenwarteschlange
+Nachricht bestätigen
+Mögliches Duplikat
+Verlauf exportieren
+Verlauf löschen
+Startfehler
+Starteinstellung
+Vorlagen
+Info
+Schreiben Sie eine Nachricht oder hängen Sie mindestens eine Datei an.
+Die Anhänge konnten nicht lokal gespeichert werden:\n{0}
+Nur noch nicht gesendete oder fehlerhafte Nachrichten können entfernt werden. Klären Sie zuerst unsichere Nachrichten (Als gesendet markieren / Erneut einreihen).
+Wählen Sie eine Nachricht aus, die auf den Versand wartet.
+Es läuft bereits ein Versand. Versuchen Sie es nach dessen Ende erneut.
+queue-sender.ps1 wurde nicht gefunden.
+Wählen Sie eine Nachricht im Status Fehler oder Unsicher.
+Diese Nachricht ist als bereits gesendet verzeichnet. Eine NEUE Kopie einreihen?
+Die Anhänge konnten nicht kopiert werden:\n{0}
+Es konnte nicht festgestellt werden, ob diese Nachricht an Claude gesendet wurde:\n\n{0}\n\nPrüfen Sie die Unterhaltung in Claude Desktop und wählen Sie dann:\nJa = sie WURDE gesendet\nNein = sie wurde NICHT gesendet (erneut einreihen)\nAbbrechen = später entscheiden
+({0} Anhang/Anhänge)
+Dateien zum Anhängen an Claude auswählen
+{0} Einträge exportiert.
+Den gesamten Verlauf löschen? Die Warteschlange und das Sicherheitsprotokoll gesendeter Nachrichten sind nicht betroffen.
+Überwachungsmodul nicht gefunden:\n{0}
+Die Überwachung konnte nicht gestartet werden: {0}
+Der Versand konnte nicht gestartet werden: {0}
+Die Warteschlangendatei war beschädigt; eine Sicherungskopie wurde im Datenordner abgelegt.
+Die Warteschlangendatei konnte nicht gelesen werden. Das Speichern ist deaktiviert, bis sie gelesen werden kann.
+Die Warteschlange konnte gerade nicht gespeichert werden (Datei belegt); es wird erneut versucht.
+Die Einstellungen konnten nicht gespeichert werden.
+Die Vorlagen konnten nicht gespeichert werden.
+Überwachung gestartet.
+Überwachung automatisch fortgesetzt.
+ALLES STOPPEN: Alle automatischen Aktionen werden beendet.
+Nachricht zur Warteschlange hinzugefügt.
+Manueller Versand gestartet.
+Das Überwachungsmodul wurde unerwartet beendet (Code {0}).
+Claude: Nutzungslimit zurückgesetzt
+Das Nutzungslimit wird nicht mehr angezeigt. Claude ist wieder verfügbar.
+Claude: Antwort abgeschlossen
+Claude hat die Antwort beendet.
+Claude: Nachricht gesendet
+Eine Nachricht aus der Warteschlange wurde gesendet.
+{app}: Fehler
+Es konnte nicht bestätigt werden, ob eine Nachricht gesendet wurde. Öffnen Sie die App, um sie zu bestätigen.
+Anwendung öffnen
+Claude-Status anzeigen
+pausiert
+Überwachung läuft
+gestoppt
+Läuft weiter im Infobereich. Über das Menü des Symbols können Sie vollständig beenden.
+Alle automatischen Aktionen wurden gestoppt.
+Automatisches Senden: AN
+Automatisches Senden: AUS
+Claude-Status
+Ein anderer Starter startet bereits Claude Desktop.
+Claude Desktop (Microsoft Store) wurde auf diesem PC nicht gefunden.
+Claude Desktop läuft bereits.
+Claude Desktop läuft.
+Claude Desktop wurde minimiert gestartet.
+Claude Desktop wurde nicht innerhalb von 45 Sekunden gestartet.
+Abgebrochen.
+Der Windows-Autostart-Registrierungsschlüssel konnte nicht geöffnet werden.
+Der Pfad der Anwendungsdatei konnte nicht ermittelt werden.
+geöffnet
+nicht erkannt
+ja
+nein
+aktiv
+keines sichtbar
+Nachrichten ausstehend
+keine ausstehenden Nachrichten
+Prüfung Nr. {0} | Claude: {1} | Antwortet: {2} | Limit: {3} | Zurücksetzen: {4} | Warteschlange: {5}
+Zyklus: Das Nutzungslimit wurde erneut erkannt; automatische Überwachung wieder aktiviert.
+Limit erkannt. Voraussichtliches Zurücksetzen: {0}. Überwachung läuft…
+Wächter gestartet (Prüfung alle {0} s, Verzögerung {1} s).
+Überwachung vom Benutzer pausiert. Keine Prüfungen, Klicks oder Sendungen.
+Überwachung vom Benutzer fortgesetzt.
+Warnung: Die Warteschlange konnte nicht gelesen werden: {0}
+Warteschlange: Claude ist frei und ohne sichtbares Limit. Die Warteschlange wird gesendet; die automatische Fortsetzung bleibt ausgesetzt, bis wieder ein Limit erscheint.
+Warteschlange geprüft; keine ausstehenden Nachrichten zu senden.
+Fehler: queue-sender.ps1 wurde nicht gefunden.
+Klick blockiert: Die Limit-Warnung ist weiterhin sichtbar. Warten auf das echte Zurücksetzen.
+Klickversuch: ‚{0}‘.
+Fehlgeschlagen: ‚{0}‘ hat die Aktion nicht akzeptiert. Alternative Schaltfläche wird versucht.
+Klick an ‚{0}‘ gesendet. Status wird geprüft…
+Die Limit-Anzeige verschwand nach dem Klick auf ‚{0}‘. Prüfen Sie in Claude, ob die Antwort fortgesetzt wurde.
+Automatisches Senden: Das Warteschlangenmodul wurde nach der Fortsetzung gestartet.
+Das Limit ist nach dem Klick auf ‚{0}‘ weiterhin sichtbar.
+Es wurde kein Klick ausgeführt. Getestete Schaltflächen: {0}.
+Klick gesendet, aber die Fortsetzung wurde noch nicht beobachtet. Die Überwachung läuft weiter.
+Modus ohne Klicks: Schaltflächen bereit ({0}), aber automatisches Klicken ist aus.
+Die Rücksetzzeit ist vorbei, aber es gibt noch keine klickbare Fortsetzen-Schaltfläche. Die Prüfung läuft weiter.
+Die Anzeige verschwand vor dem Fortsetzungsfenster. Die Überwachung läuft mit der gespeicherten Rücksetzzeit weiter.
+Fehler bei der Prüfung: {0}
+Es läuft bereits ein Versand; diese Instanz beendet sich, ohne etwas zu senden.
+Claude Desktop ist nicht geöffnet.
+Versand der Warteschlange wird gestartet (Herkunft: {0}).
+Nachricht {0} war bereits als gesendet verzeichnet; sie wurde nicht erneut gesendet.
+Nachricht {0} gesendet.
+Nachricht {0} fehlgeschlagen: Versand UNSICHER ({1}). Sie wird nicht automatisch wiederholt.
+Nachricht {0} fehlgeschlagen: {1}. Sie wird nicht automatisch wiederholt.
+Verarbeitung der Warteschlange abgeschlossen.
+Fehler: {0}
+Ungültige Tastenkombination: Verwenden Sie eine Haupttaste zusammen mit den Zusatztasten.
+Die Dateien konnten in Claude nicht angehängt werden (Schaltfläche, Menü oder Dateifenster nicht gefunden).
+Das Claude-Fenster oder das Nachrichtenfeld wurde nicht gefunden.
+Die Sperre der Warteschlange konnte nicht erlangt werden.
+Eine oder mehrere angehängte Dateien existieren nicht mehr.
+Der Text wurde nicht in das Nachrichtenfeld eingefügt; es wurde nichts gesendet.
+Es konnte nicht bestätigt werden, ob die Nachricht gesendet wurde; sie wird nicht wiederholt, um Duplikate zu vermeiden.
+Unabhängiges Projekt — nicht mit Anthropic verbunden.

@@ -1,0 +1,366 @@
+Archivo
+Iniciar / detener monitorización
+Pausar / reanudar monitorización
+Ocultar en la bandeja del sistema
+Salir por completo
+Ayuda
+Acerca de {app}
+Monitorización
+Escritura automática
+Historial
+Estadísticas
+Plantillas
+Configuración
+Acerca de
+Detenido
+Iniciando
+En pausa
+Monitorizando
+Reanudación activada
+Límite detectado
+Enviando la cola
+Monitorización activa
+Límite activo
+Respondiendo
+Disponible
+Buscando Claude
+Error
+Monitorización local de Windows
+Estado
+Listo para iniciar
+Inicie la monitorización para detectar los límites de uso y la hora de restablecimiento.
+Tiempo hasta el restablecimiento:
+Aún no detectado
+Controles
+Iniciar monitorización
+Detener monitorización
+Pausar monitorización
+Reanudar monitorización
+Detener todas las acciones automáticas
+Clics automáticos
+Intervalo de comprobación:
+Espera tras el restablecimiento:
+{0} segundos
+Sin espera
+Los clics solo se envían a los botones seguros de reanudación de Claude.
+Actividad reciente
+Comprobaciones:
+Clics:
+Iniciando la monitorización
+Monitorización en pausa
+Monitorización reanudada
+Monitorización detenida
+Monitorización finalizada
+Clic de reanudación enviado
+Límite de uso detectado
+Enviando mensajes de la cola
+Nuevo límite detectado
+Claude está respondiendo
+Claude está disponible
+Buscando Claude
+Hora de restablecimiento alcanzada
+Comprobar cada {0} s • {1} s de espera tras el restablecimiento
+Puede iniciarla de nuevo cuando quiera.
+No se hacen comprobaciones, clics ni envíos hasta que reanude.
+Comprobando Claude de nuevo.
+Claude recibió la acción. Compruebe que la respuesta se reanudó.
+Esperando el restablecimiento y el botón de reanudación.
+Claude no muestra límite ni está respondiendo. La reanudación automática queda en pausa hasta que aparezca un nuevo límite.
+Monitorización automática reactivada; esperando el restablecimiento.
+Sin límite visible. Se comprobó la cola: no hay mensajes pendientes.
+Límite visible; aún hay actividad de respuesta. Esperando el restablecimiento.
+Límite visible, sin respuesta en curso. Esperando el restablecimiento.
+Respuesta en curso
+Sin respuesta en curso
+mensajes en la cola
+cola comprobada
+ningún límite visible en la interfaz
+No se detectó Claude Desktop.
+Esperando el botón de reanudación seguro.
+El proceso terminó inesperadamente (código {0}).
+Mensaje nuevo
+Escriba aquí; el mensaje se pone en la cola y se envía cuando Claude esté disponible y no haya límite de uso visible.
+Adjuntar archivos...
+Añadir a la cola
+No hay archivos adjuntos en este mensaje.
+Enviar automáticamente cuando Claude esté disponible
+Cola de mensajes
+{0} mensajes • {1} en espera
+ • {0} por confirmar
+Mensaje
+Detalles
+Estado
+Subir
+Bajar
+Quitar
+Borrar enviados
+Enviar ahora
+Marcar como enviado
+Volver a poner en cola
+La cola se guarda localmente y se restaura tras reiniciar. Un envío con resultado incierto nunca se repite automáticamente: confírmelo con Marcar como enviado o Volver a poner en cola.
+En espera
+Enviando
+Enviado
+Error
+Incierto — confirmar
+(Solo adjuntos)
+{0} archivo(s) • {1}
+Buscar:
+Evento:
+Origen:
+Período:
+Todos
+En cola
+Intento de envío
+Enviado
+Error
+Incierto
+Resuelto
+Eliminado
+Pendiente
+Clic
+Límite
+Info
+Manual
+Automático
+Todo el tiempo
+Hoy
+Últimos 7 días
+Últimos 30 días
+Fecha / hora
+Intento
+Resultado
+Texto / detalles
+Evento
+Origen
+Actualizar
+Exportar CSV...
+Borrar historial
+{0} de {1} entradas
+ID del mensaje
+Detalles
+Texto
+Adjuntos
+Todas las operaciones de este mensaje:
+intento {0}
+Clic enviado
+Enviado (confirmado por el usuario)
+Vuelto a poner en cola
+No enviado
+Iniciado
+Ya confirmado antes (no se envió de nuevo)
+Añadido a la cola (posición {0})
+El usuario confirmó que el mensaje se había enviado.
+El usuario confirmó que el mensaje NO se envió y lo puso de nuevo en la cola.
+Nueva copia de {0}
+Encontrado en el registro de mensajes enviados.
+Confirmado: el cuadro de mensaje quedó vacío tras el envío.
+El envío se interrumpió antes de poder confirmarse.
+Mensajes en cola (total)
+Mensajes enviados (total)
+Mensajes enviados hoy
+Mensajes enviados en los últimos 7 días
+Enviados automáticamente
+Enviados manualmente (Enviar ahora / confirmados)
+Intentos de envío
+Errores
+Resultados inciertos
+Límites de uso detectados
+Clics de reanudación enviados
+En espera en la cola ahora
+Pendientes de confirmación ahora
+Envíos confirmados en el registro de seguridad
+Esta sesión: comprobaciones / clics
+Primera actividad registrada
+Última actividad registrada
+Métrica
+Valor
+Calculado localmente a partir del historial y la cola.
+Guarde los mensajes que usa a menudo (por ejemplo «Continuar» o un conjunto de instrucciones) y reutilícelos con un clic: cargue uno en Escritura automática para editarlo, o añádalo directamente a la cola.
+Plantillas guardadas
+Nombre
+Texto
+Nueva
+Eliminar
+Plantilla
+Nombre:
+Guardar plantilla
+Usar en Escritura automática
+Ponga un nombre a la plantilla.
+¿Eliminar la plantilla «{0}»?
+La plantilla está vacía.
+Plantilla añadida a la cola.
+Idioma
+Idioma de la aplicación
+El idioma se aplica de inmediato y se guarda para el próximo inicio.
+Apariencia
+Temas ▾
+Actual: {0}
+Blanco
+Negro
+Tema aplicado: {0}.
+Inicio y segundo plano
+Iniciar {app} con Windows
+Activado
+Desactivado
+Se inicia minimizado en la bandeja del sistema y reanuda la monitorización si estaba activa.
+Iniciar Claude Desktop con Windows
+Minimizar la ventana de Claude después de iniciarse
+Usa la entrada de inicio normal de Windows para su usuario; no se modifica ningún archivo de Claude. Las dos opciones son independientes.
+Notificaciones de Windows
+Límite de uso restablecido
+Mensaje enviado
+Respuesta terminada
+Error
+Atajos globales
+Mostrar / ocultar ventana
+Alternar envío automático
+Haga clic en un campo y pulse la nueva combinación (al menos dos de Ctrl, Alt, Shift).
+Aplicar atajos
+Predeterminados
+Preferencia de idioma guardada.
+{app} se iniciará minimizado en la bandeja al iniciar sesión en Windows.
+{app} ya no se iniciará con Windows.
+Claude Desktop se iniciará con Windows (minimizado si la opción de abajo está activa).
+Esta aplicación ya no iniciará Claude Desktop al iniciar sesión.
+Detectando Claude Desktop…
+No se encontró Claude Desktop (versión de Microsoft Store) en este PC, así que no se puede añadir al inicio de Windows.
+Atajos aplicados.
+Pulse «Aplicar atajos» para guardar.
+Valores predeterminados cargados. Pulse «Aplicar atajos» para guardar.
+Se mantuvieron los atajos anteriores.
+No se pudieron registrar algunos atajos globales: {0}
+Atajo vacío.
+Use al menos dos modificadores (por ejemplo Ctrl+Alt+Shift) para evitar conflictos con otras aplicaciones.
+{0} está reservado por Windows o Claude Desktop.
+Ctrl+Alt+letra/dígito es AltGr en muchas distribuciones de teclado. Añada Shift.
+Ya lo usa otro atajo de esta aplicación.
+Ya lo usa Windows u otro programa.
+Reanudación automática y cola de mensajes para Claude Desktop
+Versión {0}
+Monitorización local y cola de mensajes para Claude Desktop. La configuración, la cola, los adjuntos y el historial se guardan en este PC y no se usa ningún servicio externo.
+Monitorización inteligente
+Detecta los límites de uso y la hora de restablecimiento, y pulsa por usted los botones seguros de reanudación de Claude.
+Cola de mensajes
+Escriba mensajes y adjunte archivos; se envían automáticamente cuando Claude esté disponible.
+Protección contra duplicados
+Un envío que no se pueda confirmar nunca se repite automáticamente.
+100 % local
+Sin cuentas ni nube: todo se queda en este PC.
+Carpeta de datos local
+Registro de monitorización
+Abrir carpeta de datos
+Abrir carpeta del registro
+La detección depende de los elementos de accesibilidad que expone Claude Desktop y puede requerir una nueva validación tras las actualizaciones de Claude.
+Cola de mensajes
+Confirmar mensaje
+Posible duplicado
+Exportar historial
+Borrar historial
+Error al iniciar
+Ajuste de inicio
+Plantillas
+Acerca de
+Escriba un mensaje o adjunte al menos un archivo.
+No se pudieron guardar los adjuntos localmente:\n{0}
+Solo se pueden quitar mensajes aún no enviados o con error. Resuelva primero los mensajes inciertos (Marcar como enviado / Volver a poner en cola).
+Seleccione un mensaje que esté esperando para enviarse.
+Ya hay un envío en curso. Inténtelo de nuevo cuando termine.
+No se encontró queue-sender.ps1.
+Seleccione un mensaje en estado de Error o Incierto.
+Este mensaje figura como ya enviado. ¿Poner una copia NUEVA en la cola?
+No se pudieron copiar los adjuntos:\n{0}
+No se pudo determinar si este mensaje se envió a Claude:\n\n{0}\n\nCompruebe la conversación en Claude Desktop y elija:\nSí = SE envió\nNo = NO se envió (volver a ponerlo en la cola)\nCancelar = decidir más tarde
+({0} adjunto(s))
+Seleccione los archivos que adjuntar a Claude
+{0} entradas exportadas.
+¿Eliminar todo el historial? La cola y el registro de seguridad de mensajes enviados no se ven afectados.
+No se encontró el motor de monitorización:\n{0}
+No se pudo iniciar la monitorización: {0}
+No se pudo iniciar el envío: {0}
+El archivo de la cola estaba dañado; se guardó una copia de seguridad en la carpeta de datos.
+No se pudo leer el archivo de la cola. El guardado queda desactivado hasta que pueda leerse.
+No se pudo guardar la cola ahora (archivo ocupado); se reintentará.
+No se pudo guardar la configuración.
+No se pudieron guardar las plantillas.
+Monitorización iniciada.
+Monitorización reanudada automáticamente.
+DETENER TODO: deteniendo todas las acciones automáticas.
+Mensaje añadido a la cola.
+Envío manual iniciado.
+El motor de monitorización se detuvo inesperadamente (código {0}).
+Claude: límite de uso restablecido
+El límite de uso ya no se muestra. Claude vuelve a estar disponible.
+Claude: respuesta terminada
+Claude terminó de responder.
+Claude: mensaje enviado
+Se envió un mensaje de la cola.
+{app}: error
+No se pudo confirmar si se envió un mensaje. Abra la aplicación para confirmarlo.
+Abrir aplicación
+Mostrar estado de Claude
+en pausa
+monitorizando
+detenido
+Sigue ejecutándose en la bandeja del sistema. Use el menú del icono de la bandeja para salir por completo.
+Se detuvieron todas las acciones automáticas.
+Envío automático: ACTIVADO
+Envío automático: DESACTIVADO
+Estado de Claude
+Otro iniciador ya está arrancando Claude Desktop.
+No se encontró Claude Desktop (Microsoft Store) en este PC.
+Claude Desktop ya se está ejecutando.
+Claude Desktop se está ejecutando.
+Claude Desktop se inició minimizado.
+Claude Desktop no se inició en 45 segundos.
+Cancelado.
+No se pudo abrir la clave de inicio de Windows en el registro.
+No se pudo determinar la ruta del ejecutable de la aplicación.
+abierto
+no detectado
+sí
+no
+activo
+ninguno visible
+mensajes pendientes
+sin mensajes pendientes
+Comprobación n.º {0} | Claude: {1} | Respondiendo: {2} | Límite: {3} | Restablecimiento: {4} | Cola: {5}
+Ciclo: se volvió a detectar el límite de uso; monitorización automática reactivada.
+Límite detectado. Restablecimiento previsto: {0}. Monitorizando…
+Monitor iniciado (comprobar cada {0} s, espera de {1} s).
+Monitorización pausada por el usuario. Sin comprobaciones, clics ni envíos.
+Monitorización reanudada por el usuario.
+Aviso: no se pudo leer la cola: {0}
+Cola: Claude está libre y sin límite visible. Enviando la cola; la reanudación automática queda suspendida hasta que vuelva a aparecer un límite.
+Cola comprobada; no hay mensajes pendientes por enviar.
+Error: no se encontró queue-sender.ps1.
+Clic bloqueado: el aviso de límite sigue visible. Esperando el restablecimiento real.
+Intento de clic: ‘{0}’.
+Falló: ‘{0}’ no aceptó la acción. Probando el botón alternativo.
+Clic enviado a ‘{0}’. Comprobando el estado…
+El aviso de límite desapareció tras hacer clic en ‘{0}’. Compruebe en Claude que la respuesta se reanudó.
+Envío automático: el motor de la cola se inició tras la reanudación.
+El límite sigue visible tras hacer clic en ‘{0}’.
+No se hizo ningún clic. Botones probados: {0}.
+Clic enviado, pero aún no se observó la reanudación. La monitorización continúa.
+Modo sin clics: botones listos ({0}), pero los clics automáticos están desactivados.
+Pasó la hora de restablecimiento, pero aún no hay un botón de reanudación en el que se pueda hacer clic. Se sigue comprobando.
+El aviso desapareció antes de la ventana de reanudación. La monitorización continúa con la hora de restablecimiento guardada.
+Error durante la comprobación: {0}
+Ya hay un envío en curso; esta instancia termina sin enviar nada.
+Claude Desktop no está abierto.
+Iniciando el envío de la cola (origen: {0}).
+El mensaje {0} ya constaba como enviado; no se volvió a enviar.
+Mensaje {0} enviado.
+El mensaje {0} falló: envío INCIERTO ({1}). No se repetirá automáticamente.
+El mensaje {0} falló: {1}. No se repetirá automáticamente.
+Procesamiento de la cola terminado.
+Error: {0}
+Atajo no válido: use una tecla principal junto con los modificadores.
+No se pudieron adjuntar los archivos en Claude (botón, menú o ventana de archivos no encontrados).
+No se encontró la ventana o el cuadro de mensaje de Claude.
+No se pudo obtener el bloqueo de la cola.
+Uno o más archivos adjuntos ya no existen.
+El texto no se pegó en el cuadro de mensaje; no se envió nada.
+No se pudo confirmar si el mensaje se envió; no se repetirá, para evitar duplicados.
+Proyecto independiente — sin afiliación con Anthropic.

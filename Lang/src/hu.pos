@@ -1,0 +1,366 @@
+Fájl
+Figyelés indítása / leállítása
+Figyelés szüneteltetése / folytatása
+Elrejtés az értesítési területre
+Teljes kilépés
+Súgó
+A {app} névjegye
+Figyelés
+Automatikus írás
+Előzmények
+Statisztika
+Sablonok
+Beállítások
+Névjegy
+Leállítva
+Indítás
+Szüneteltetve
+Figyelés folyamatban
+Folytatás elindítva
+Korlát észlelve
+Sor küldése
+Figyelés aktív
+Korlát aktív
+Válaszol
+Elérhető
+Claude keresése
+Hiba
+Helyi Windows-figyelés
+Állapot
+Indításra kész
+Indítsa el a figyelést a használati korlátok és a visszaállítási idő észleléséhez.
+Idő a visszaállításig:
+Még nem észlelhető
+Vezérlők
+Figyelés indítása
+Figyelés leállítása
+Figyelés szüneteltetése
+Figyelés folytatása
+Minden automatikus művelet leállítása
+Automatikus kattintás
+Ellenőrzési időköz:
+Késleltetés visszaállítás után:
+{0} másodperc
+Nincs késleltetés
+A kattintások csak a Claude biztonságos folytatás gombjaira kerülnek.
+Legutóbbi tevékenység
+Ellenőrzések:
+Kattintások:
+Figyelés indítása folyamatban
+Figyelés szüneteltetve
+Figyelés folytatva
+Figyelés leállítva
+Figyelés befejezve
+Folytatási kattintás elküldve
+Használati korlát észlelve
+Sorban álló üzenetek küldése
+Új korlát észlelve
+A Claude válaszol
+A Claude elérhető
+Claude keresése
+A visszaállítási idő elérkezett
+Ellenőrzés {0} másodpercenként • {1} mp késleltetés visszaállítás után
+Bármikor újra elindíthatja.
+Folytatásig nem történik ellenőrzés, kattintás vagy küldés.
+A Claude újbóli ellenőrzése.
+A Claude megkapta a műveletet. Ellenőrizze, hogy a válasz folytatódott-e.
+Várakozás a visszaállításra és a folytatás gombra.
+A Claude nem mutat korlátot és nem válaszol. Az automatikus folytatás szünetel, amíg új korlát nem jelenik meg.
+Az automatikus figyelés újra be van kapcsolva; várakozás a visszaállításra.
+Nincs látható korlát. A sor ellenőrizve: nincs függőben lévő üzenet.
+A korlát látható; a válasz tevékenysége még látszik. Várakozás a visszaállításra.
+A korlát látható, nincs folyamatban lévő válasz. Várakozás a visszaállításra.
+Válasz folyamatban
+Nincs folyamatban lévő válasz
+üzenet a sorban
+sor ellenőrizve
+nincs látható korlát a felületen
+A Claude Desktop nem található.
+Várakozás a biztonságos folytatás gombra.
+A folyamat váratlanul leállt (kód: {0}).
+Új üzenet
+Írjon ide; az üzenet sorba kerül, és elküldésre kerül, amint a Claude elérhető, és nincs látható használati korlát.
+Fájlok csatolása...
+Hozzáadás a sorhoz
+Ehhez az üzenethez nincs csatolt fájl.
+Automatikus küldés, ha a Claude elérhető
+Üzenetsor
+{0} üzenet • {1} várakozik
+ • {0} megerősítésre vár
+Üzenet
+Részletek
+Állapot
+Feljebb
+Lejjebb
+Eltávolítás
+Elküldöttek törlése
+Küldés most
+Megjelölés elküldöttként
+Visszaállítás a sorba
+A sor helyben mentődik, és újraindítás után helyreáll. A bizonytalan eredményű küldést a program soha nem ismétli meg automatikusan: erősítse meg a Megjelölés elküldöttként vagy a Visszaállítás a sorba paranccsal.
+Várakozik
+Küldés
+Elküldve
+Hiba
+Bizonytalan — erősítse meg
+(Csak mellékletek)
+{0} fájl • {1}
+Keresés:
+Esemény:
+Eredet:
+Időszak:
+Mind
+Sorba állítva
+Küldési kísérlet
+Elküldve
+Hiba
+Bizonytalan
+Megoldva
+Eltávolítva
+Függőben
+Kattintás
+Korlát
+Info
+Kézi
+Automatikus
+Minden idő
+Ma
+Elmúlt 7 nap
+Elmúlt 30 nap
+Dátum / idő
+Kísérlet
+Eredmény
+Szöveg / részletek
+Esemény
+Eredet
+Frissítés
+CSV exportálása...
+Előzmények törlése
+{0} / {1} bejegyzés
+Üzenetazonosító
+Részletek
+Szöveg
+Mellékletek
+Az üzenet összes művelete:
+{0}. kísérlet
+Kattintás elküldve
+Elküldve (felhasználó megerősítette)
+Visszatéve a sorba
+Nem küldött
+Elindítva
+Korábban már megerősítve (nem küldte el újra)
+Hozzáadva a sorhoz ({0}. hely)
+A felhasználó megerősítette, hogy az üzenet el lett küldve.
+A felhasználó megerősítette, hogy az üzenet NEM lett elküldve, és visszatette a sorba.
+{0} új másolata
+Megtalálva az elküldött üzenetek naplójában.
+Megerősítve: az üzenetmező kiürült a küldés után.
+A küldés megszakadt, mielőtt megerősíthető lett volna.
+Sorba állított üzenetek (összesen)
+Elküldött üzenetek (összesen)
+Ma elküldött üzenetek
+Az elmúlt 7 napban elküldött üzenetek
+Automatikusan elküldve
+Kézzel elküldve (Küldés most / megerősített)
+Küldési kísérletek
+Hibák
+Bizonytalan eredmények
+Észlelt használati korlátok
+Elküldött folytatási kattintások
+Jelenleg a sorban várakozik
+Jelenleg megerősítésre vár
+Megerősített küldések a biztonsági naplóban
+Ez a munkamenet: ellenőrzések / kattintások
+Első rögzített tevékenység
+Utolsó rögzített tevékenység
+Mutató
+Érték
+Helyben számítva az előzményekből és a sorból.
+Mentse a gyakran használt üzeneteket (például „Folytasd” vagy egy utasításkészlet), és használja őket újra egy kattintással: töltsön be egyet az Automatikus írásba szerkesztéshez, vagy adja közvetlenül a sorhoz.
+Mentett sablonok
+Név
+Szöveg
+Új
+Törlés
+Sablon
+Név:
+Sablon mentése
+Használat az Automatikus írásban
+Adjon nevet a sablonnak.
+Törli a(z) „{0}” sablont?
+A sablon üres.
+A sablon hozzáadva a sorhoz.
+Nyelv
+Az alkalmazás nyelve
+A nyelv azonnal érvénybe lép, és mentésre kerül a következő indításhoz.
+Megjelenés
+Témák ▾
+Jelenlegi: {0}
+Fehér
+Fekete
+Téma alkalmazva: {0}.
+Indítás és háttér
+A {app} indítása a Windows-szal
+Bekapcsolva
+Kikapcsolva
+Az értesítési területen kis méretben indul, és folytatja a figyelést, ha aktív volt.
+A Claude Desktop indítása a Windows-szal
+A Claude ablakának kis méretűre állítása indítás után
+A felhasználó szokásos Windows-indítási bejegyzését használja; a Claude fájljai nem módosulnak. A két beállítás egymástól független.
+Windows-értesítések
+Használati korlát visszaállítva
+Üzenet elküldve
+Válasz befejezve
+Hiba
+Globális gyorsbillentyűk
+Ablak megjelenítése / elrejtése
+Automatikus küldés be/ki
+Kattintson egy mezőre, és nyomja meg az új kombinációt (legalább kettő a Ctrl, Alt, Shift közül).
+Gyorsbillentyűk alkalmazása
+Alapértelmezések
+Nyelvi beállítás mentve.
+A {app} kis méretben indul az értesítési területen, amikor bejelentkezik a Windowsba.
+A {app} többé nem indul a Windows-szal.
+A Claude Desktop a Windows-szal indul (kis méretben, ha az alábbi beállítás be van kapcsolva).
+Ez az alkalmazás bejelentkezéskor többé nem indítja el a Claude Desktopot.
+A Claude Desktop keresése…
+A Claude Desktop (Microsoft Store-os verzió) nem található ezen a gépen, ezért nem adható hozzá a Windows indításához.
+Gyorsbillentyűk alkalmazva.
+A mentéshez nyomja meg az „Gyorsbillentyűk alkalmazása” gombot.
+Alapértelmezések betöltve. A mentéshez nyomja meg az „Gyorsbillentyűk alkalmazása” gombot.
+Az előző gyorsbillentyűk megmaradtak.
+Néhány globális gyorsbillentyűt nem sikerült regisztrálni: {0}
+Üres gyorsbillentyű.
+Használjon legalább két módosítót (például Ctrl+Alt+Shift), hogy elkerülje az ütközést más alkalmazásokkal.
+A(z) {0} foglalt a Windows vagy a Claude Desktop által.
+A Ctrl+Alt+betű/szám sok billentyűzetkiosztáson AltGr. Adjon hozzá Shiftet.
+Már használja az alkalmazás egy másik gyorsbillentyűje.
+Már használja a Windows vagy egy másik program.
+Automatikus folytatás és üzenetsor a Claude Desktophoz
+{0}. verzió
+Helyi figyelés és üzenetsor a Claude Desktophoz. A beállítások, a sor, a mellékletek és az előzmények ezen a gépen tárolódnak, külső szolgáltatást nem használ.
+Intelligens figyelés
+Észleli a használati korlátokat és a visszaállítási időt, majd Ön helyett rákattint a Claude biztonságos folytatás gombjaira.
+Üzenetsor
+Írjon üzeneteket és csatoljon fájlokat; automatikusan elküldődnek, amint a Claude elérhető.
+Védelem a duplikátumok ellen
+A nem megerősíthető küldést a program soha nem ismétli meg automatikusan.
+100%-ban helyi
+Nincsenek fiókok és felhő: minden ezen a gépen marad.
+Helyi adatmappa
+Figyelési napló
+Adatmappa megnyitása
+Naplómappa megnyitása
+Az észlelés a Claude Desktop által elérhetővé tett kisegítő lehetőségi elemekre épül, és a Claude frissítései után újbóli ellenőrzést igényelhet.
+Üzenetsor
+Üzenet megerősítése
+Lehetséges duplikátum
+Előzmények exportálása
+Előzmények törlése
+Indítási hiba
+Indítási beállítás
+Sablonok
+Névjegy
+Írjon üzenetet, vagy csatoljon legalább egy fájlt.
+A mellékleteket nem sikerült helyben menteni:\n{0}
+Csak a még el nem küldött vagy hibás üzenetek távolíthatók el. Előbb oldja meg a bizonytalan üzeneteket (Megjelölés elküldöttként / Visszaállítás a sorba).
+Válasszon egy elküldésre váró üzenetet.
+Már folyamatban van egy küldés. Próbálja újra, ha befejeződött.
+A queue-sender.ps1 nem található.
+Válasszon egy Hiba vagy Bizonytalan állapotú üzenetet.
+Ez az üzenet már elküldöttként van rögzítve. Sorba állít egy ÚJ másolatot?
+A mellékleteket nem sikerült másolni:\n{0}
+Nem állapítható meg, hogy ezt az üzenetet elküldték-e a Claude-nak:\n\n{0}\n\nEllenőrizze a beszélgetést a Claude Desktopban, majd válasszon:\nIgen = el LETT küldve\nNem = NEM lett elküldve (újra sorba állítás)\nMégse = később döntök
+({0} melléklet)
+Válassza ki a Claude-hoz csatolandó fájlokat
+{0} bejegyzés exportálva.
+Törli a teljes előzményt? A sort és az elküldött üzenetek biztonsági naplóját ez nem érinti.
+A figyelőmotor nem található:\n{0}
+A figyelést nem sikerült elindítani: {0}
+A küldőt nem sikerült elindítani: {0}
+A sorfájl sérült volt; a biztonsági másolat az adatmappában maradt.
+A sorfájlt nem sikerült beolvasni. A mentés le van tiltva, amíg be nem olvasható.
+A sort most nem sikerült menteni (a fájl foglalt); újra megpróbáljuk.
+A beállításokat nem sikerült menteni.
+A sablonokat nem sikerült menteni.
+Figyelés elindítva.
+Figyelés automatikusan folytatva.
+MINDEN LEÁLLÍTÁSA: az összes automatikus művelet leáll.
+Üzenet hozzáadva a sorhoz.
+Kézi küldés elindítva.
+A figyelőmotor váratlanul leállt (kód: {0}).
+Claude: használati korlát visszaállítva
+A használati korlát már nem látható. A Claude újra elérhető.
+Claude: válasz befejezve
+A Claude befejezte a választ.
+Claude: üzenet elküldve
+A sorban álló üzenet elküldve.
+{app}: hiba
+Nem sikerült megerősíteni, hogy egy üzenet elküldődött-e. Nyissa meg az alkalmazást a megerősítéshez.
+Alkalmazás megnyitása
+Claude állapotának megjelenítése
+szüneteltetve
+figyelés
+leállítva
+Továbbra is fut az értesítési területen. A teljes kilépéshez használja az ikon menüjét.
+Minden automatikus művelet leállítva.
+Automatikus küldés: BE
+Automatikus küldés: KI
+Claude állapota
+Egy másik indító már elindítja a Claude Desktopot.
+A Claude Desktop (Microsoft Store) nem található ezen a gépen.
+A Claude Desktop már fut.
+A Claude Desktop fut.
+A Claude Desktop kis méretben indult el.
+A Claude Desktop nem indult el 45 másodpercen belül.
+Megszakítva.
+A Windows indítási beállításjegyzék-kulcsa nem nyitható meg.
+Az alkalmazás futtatható fájljának elérési útja nem állapítható meg.
+megnyitva
+nem észlelhető
+igen
+nem
+aktív
+nincs látható
+függő üzenetek
+nincs függő üzenet
+{0}. ellenőrzés | Claude: {1} | Válaszol: {2} | Korlát: {3} | Visszaállítás: {4} | Sor: {5}
+Ciklus: a használati korlát újra észlelhető; az automatikus figyelés újra be van kapcsolva.
+Korlát észlelve. Várható visszaállítás: {0}. Figyelés…
+Figyelő elindítva (ellenőrzés {0} másodpercenként, késleltetés {1} mp).
+A felhasználó szüneteltette a figyelést. Nincs ellenőrzés, kattintás vagy küldés.
+A felhasználó folytatta a figyelést.
+Figyelmeztetés: a sor nem olvasható: {0}
+Sor: a Claude szabad, és nincs látható korlát. A sor küldése folyamatban; az automatikus folytatás addig szünetel, amíg újra meg nem jelenik korlát.
+A sor ellenőrizve; nincs elküldendő üzenet.
+Hiba: a queue-sender.ps1 nem található.
+Kattintás blokkolva: a korlátfigyelmeztetés még látható. Várakozás a tényleges visszaállításra.
+Kattintási kísérlet: „{0}”.
+Sikertelen: a(z) „{0}” nem fogadta el a műveletet. A másik gomb kipróbálása.
+Kattintás elküldve ide: „{0}”. Az állapot ellenőrzése…
+A korlátjelzés eltűnt a(z) „{0}” gombra kattintás után. Ellenőrizze a Claude-ban, hogy a válasz folytatódott-e.
+Automatikus küldés: a sormotor a folytatás után elindult.
+A korlát még látható a(z) „{0}” gombra kattintás után.
+Nem történt kattintás. Kipróbált gombok: {0}.
+A kattintás elküldve, de a folytatás még nem volt megfigyelhető. A figyelés folytatódik.
+Kattintás nélküli mód: a gombok készen állnak ({0}), de az automatikus kattintás ki van kapcsolva.
+A visszaállítási idő elmúlt, de még nincs kattintható folytatás gomb. Az ellenőrzés folytatódik.
+A jelzés a folytatási ablak előtt eltűnt. A figyelés a mentett visszaállítási idővel folytatódik.
+Hiba az ellenőrzés közben: {0}
+Már folyamatban van egy küldés; ez a példány küldés nélkül kilép.
+A Claude Desktop nincs megnyitva.
+A sor küldésének indítása (eredet: {0}).
+A(z) {0} üzenet már elküldöttként volt rögzítve; nem lett újra elküldve.
+A(z) {0} üzenet elküldve.
+A(z) {0} üzenet sikertelen: a küldés BIZONYTALAN ({1}). Automatikusan nem ismétlődik.
+A(z) {0} üzenet sikertelen: {1}. Automatikusan nem ismétlődik.
+A sor feldolgozása befejeződött.
+Hiba: {0}
+Érvénytelen gyorsbillentyű: egy fő billentyűt használjon a módosítókkal együtt.
+A fájlokat nem sikerült csatolni a Claude-ban (a gomb, a menü vagy a fájlablak nem található).
+A Claude ablaka vagy üzenetmezője nem található.
+A sor zárolását nem sikerült megszerezni.
+Egy vagy több csatolt fájl már nem létezik.
+A szöveg nem lett beillesztve az üzenetmezőbe; semmi nem lett elküldve.
+Nem sikerült megerősíteni, hogy az üzenet elküldődött-e; a duplikátumok elkerülése érdekében nem ismétlődik.
+Független projekt — nem áll kapcsolatban az Anthropickal.

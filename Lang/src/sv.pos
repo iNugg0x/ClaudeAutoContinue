@@ -1,0 +1,366 @@
+Arkiv
+Starta / stoppa övervakning
+Pausa / återuppta övervakning
+Dölj i aktivitetsfältet
+Avsluta helt
+Hjälp
+Om {app}
+Övervakning
+Skriv automatiskt
+Historik
+Statistik
+Mallar
+Inställningar
+Om
+Stoppad
+Startar
+Pausad
+Övervakar
+Återupptagning utlöst
+Gräns upptäckt
+Skickar kön
+Övervakning aktiv
+Gräns aktiv
+Svarar
+Tillgänglig
+Söker efter Claude
+Fel
+Lokal Windows-övervakning
+Status
+Redo att starta
+Starta övervakningen för att upptäcka användningsgränser och återställningstid.
+Tid till återställning:
+Inte upptäckt ännu
+Kontroller
+Starta övervakning
+Stoppa övervakning
+Pausa övervakning
+Återuppta övervakning
+Stoppa alla automatiska åtgärder
+Automatiska klick
+Kontrollintervall:
+Fördröjning efter återställning:
+{0} sekunder
+Ingen fördröjning
+Klick skickas bara till Claudes säkra återupptagningsknappar.
+Senaste aktivitet
+Kontroller:
+Klick:
+Startar övervakning
+Övervakning pausad
+Övervakning återupptagen
+Övervakning stoppad
+Övervakning avslutad
+Återupptagningsklick skickat
+Användningsgräns upptäckt
+Skickar meddelanden i kön
+Ny gräns upptäckt
+Claude svarar
+Claude är tillgänglig
+Söker efter Claude
+Återställningstiden nådd
+Kontrollera var {0}:e s • {1} s fördröjning efter återställning
+Du kan starta den igen när du vill.
+Inga kontroller, klick eller sändningar görs förrän du återupptar.
+Kontrollerar Claude igen.
+Claude fick åtgärden. Kontrollera att svaret återupptogs.
+Väntar på återställningen och återupptagningsknappen.
+Claude visar ingen gräns och svarar inte. Automatisk återupptagning förblir pausad tills en ny gräns visas.
+Automatisk övervakning återaktiverad; väntar på återställningen.
+Ingen gräns synlig. Kön kontrollerades: inga väntande meddelanden.
+Gräns synlig; svarsaktivitet visas fortfarande. Väntar på återställningen.
+Gräns synlig, inget svar pågår. Väntar på återställningen.
+Svar pågår
+Inget svar pågår
+meddelanden i kön
+kön kontrollerad
+ingen gräns synlig i gränssnittet
+Claude Desktop upptäcktes inte.
+Väntar på den säkra återupptagningsknappen.
+Processen avslutades oväntat (kod {0}).
+Nytt meddelande
+Skriv här; meddelandet läggs i kön och skickas när Claude är tillgänglig och ingen användningsgräns syns.
+Bifoga filer...
+Lägg till i kön
+Inga filer bifogade till det här meddelandet.
+Skicka automatiskt när Claude är tillgänglig
+Meddelandekö
+{0} meddelanden • {1} väntar
+ • {0} att bekräfta
+Meddelande
+Detaljer
+Status
+Flytta upp
+Flytta ned
+Ta bort
+Rensa skickade
+Skicka nu
+Markera som skickat
+Lägg tillbaka i kön
+Kön sparas lokalt och återställs efter en omstart. En sändning med osäkert resultat upprepas aldrig automatiskt: bekräfta den med Markera som skickat eller Lägg tillbaka i kön.
+Väntar
+Skickar
+Skickat
+Fel
+Osäkert — bekräfta
+(Endast bilagor)
+{0} fil(er) • {1}
+Sök:
+Händelse:
+Ursprung:
+Period:
+Alla
+I kö
+Sändningsförsök
+Skickat
+Fel
+Osäkert
+Löst
+Borttaget
+Väntande
+Klick
+Gräns
+Info
+Manuellt
+Automatiskt
+Alla tider
+Idag
+Senaste 7 dagarna
+Senaste 30 dagarna
+Datum / tid
+Försök
+Resultat
+Text / detaljer
+Händelse
+Ursprung
+Uppdatera
+Exportera CSV...
+Rensa historik
+{0} av {1} poster
+Meddelande-ID
+Detaljer
+Text
+Bilagor
+Alla åtgärder för det här meddelandet:
+försök {0}
+Klick skickat
+Skickat (bekräftat av användaren)
+Lagt tillbaka i kön
+Inte skickat
+Startad
+Redan bekräftat tidigare (skickades inte igen)
+Tillagt i kön (position {0})
+Användaren bekräftade att meddelandet hade skickats.
+Användaren bekräftade att meddelandet INTE skickades och lade tillbaka det i kön.
+Ny kopia av {0}
+Hittades i loggen över skickade meddelanden.
+Bekräftat: meddelanderutan tömdes efter sändning.
+Sändningen avbröts innan den kunde bekräftas.
+Meddelanden i kö (totalt)
+Skickade meddelanden (totalt)
+Meddelanden skickade idag
+Meddelanden skickade senaste 7 dagarna
+Skickade automatiskt
+Skickade manuellt (Skicka nu / bekräftade)
+Sändningsförsök
+Fel
+Osäkra resultat
+Upptäckta användningsgränser
+Skickade återupptagningsklick
+Väntar i kön nu
+Väntar på bekräftelse nu
+Bekräftade sändningar i säkerhetsloggen
+Den här sessionen: kontroller / klick
+Första registrerade aktivitet
+Senaste registrerade aktivitet
+Mått
+Värde
+Beräknas lokalt från historiken och kön.
+Spara meddelanden du ofta använder (till exempel ”Fortsätt” eller en uppsättning instruktioner) och återanvänd dem med ett klick: läs in en i Skriv automatiskt för att redigera den, eller lägg till den direkt i kön.
+Sparade mallar
+Namn
+Text
+Ny
+Ta bort
+Mall
+Namn:
+Spara mall
+Använd i Skriv automatiskt
+Ge mallen ett namn.
+Ta bort mallen ”{0}”?
+Mallen är tom.
+Mallen lades till i kön.
+Språk
+Programspråk
+Språket tillämpas direkt och sparas till nästa start.
+Utseende
+Teman ▾
+Aktuellt: {0}
+Vitt
+Svart
+Tema tillämpat: {0}.
+Start och bakgrund
+Starta {app} med Windows
+Aktiverat
+Inaktiverat
+Startar minimerat i aktivitetsfältet och återupptar övervakningen om den var aktiv.
+Starta Claude Desktop med Windows
+Minimera Claude-fönstret efter start
+Använder den vanliga Windows-startposten för din användare; inga Claude-filer ändras. De två alternativen är oberoende.
+Windows-aviseringar
+Användningsgräns återställd
+Meddelande skickat
+Svar klart
+Fel
+Globala genvägar
+Visa / dölj fönster
+Växla automatisk sändning
+Klicka i ett fält och tryck den nya kombinationen (minst två av Ctrl, Alt, Skift).
+Tillämpa genvägar
+Standard
+Språkval sparat.
+{app} startar minimerat i aktivitetsfältet när du loggar in i Windows.
+{app} startar inte längre med Windows.
+Claude Desktop startar med Windows (minimerat om alternativet nedan är på).
+Claude Desktop startas inte längre av den här appen vid inloggning.
+Söker efter Claude Desktop…
+Claude Desktop (Microsoft Store-versionen) hittades inte på den här datorn och kan därför inte läggas till i Windows-starten.
+Genvägar tillämpade.
+Tryck på ”Tillämpa genvägar” för att spara.
+Standardvärden inlästa. Tryck på ”Tillämpa genvägar” för att spara.
+De tidigare genvägarna behölls.
+Vissa globala genvägar kunde inte registreras: {0}
+Tom genväg.
+Använd minst två modifieringstangenter (till exempel Ctrl+Alt+Skift) för att undvika konflikter med andra appar.
+{0} är reserverat av Windows eller Claude Desktop.
+Ctrl+Alt+bokstav/siffra är AltGr på många tangentbordslayouter. Lägg till Skift.
+Används redan av en annan genväg i den här appen.
+Används redan av Windows eller ett annat program.
+Automatisk återupptagning och meddelandekö för Claude Desktop
+Version {0}
+Lokal övervakning och meddelandekö för Claude Desktop. Inställningar, kö, bilagor och historik lagras på den här datorn och ingen extern tjänst används.
+Smart övervakning
+Upptäcker användningsgränser och återställningstid och klickar åt dig på Claudes säkra återupptagningsknappar.
+Meddelandekö
+Skriv meddelanden och bifoga filer; de skickas automatiskt när Claude är tillgänglig.
+Skydd mot dubbletter
+En sändning som inte kan bekräftas upprepas aldrig automatiskt.
+100 % lokalt
+Inga konton och inget moln: allt stannar på den här datorn.
+Lokal datamapp
+Övervakningslogg
+Öppna datamappen
+Öppna loggmappen
+Upptäckten bygger på de tillgänglighetselement som Claude Desktop exponerar och kan behöva valideras på nytt efter Claude-uppdateringar.
+Meddelandekö
+Bekräfta meddelande
+Möjlig dubblett
+Exportera historik
+Rensa historik
+Startfel
+Startinställning
+Mallar
+Om
+Skriv ett meddelande eller bifoga minst en fil.
+Bilagorna kunde inte sparas lokalt:\n{0}
+Bara meddelanden som ännu inte skickats eller har fel kan tas bort. Lös först osäkra meddelanden (Markera som skickat / Lägg tillbaka i kön).
+Välj ett meddelande som väntar på att skickas.
+En sändning pågår redan. Försök igen när den är klar.
+queue-sender.ps1 hittades inte.
+Välj ett meddelande med status Fel eller Osäkert.
+Det här meddelandet är registrerat som redan skickat. Lägga en NY kopia i kön?
+Bilagorna kunde inte kopieras:\n{0}
+Det gick inte att avgöra om det här meddelandet skickades till Claude:\n\n{0}\n\nKontrollera konversationen i Claude Desktop och välj sedan:\nJa = det SKICKADES\nNej = det skickades INTE (lägg tillbaka i kön)\nAvbryt = bestäm senare
+({0} bilaga/bilagor)
+Välj filer att bifoga till Claude
+{0} poster exporterades.
+Ta bort hela historiken? Kön och säkerhetsloggen över skickade meddelanden påverkas inte.
+Övervakningsmotorn hittades inte:\n{0}
+Det gick inte att starta övervakningen: {0}
+Det gick inte att starta sändaren: {0}
+Köfilen var skadad; en säkerhetskopia sparades i datamappen.
+Köfilen kunde inte läsas. Sparande är inaktiverat tills den kan läsas.
+Kön kunde inte sparas just nu (filen är upptagen); nytt försök görs.
+Inställningarna kunde inte sparas.
+Mallarna kunde inte sparas.
+Övervakning startad.
+Övervakning återupptogs automatiskt.
+STOPPA ALLT: alla automatiska åtgärder stoppas.
+Meddelandet lades till i kön.
+Manuell sändning startad.
+Övervakningsmotorn stoppades oväntat (kod {0}).
+Claude: användningsgräns återställd
+Användningsgränsen visas inte längre. Claude är tillgänglig igen.
+Claude: svar klart
+Claude har svarat klart.
+Claude: meddelande skickat
+Ett meddelande i kön skickades.
+{app}: fel
+Det gick inte att bekräfta att ett meddelande skickades. Öppna appen för att bekräfta det.
+Öppna programmet
+Visa Claudes status
+pausad
+övervakar
+stoppad
+Körs fortfarande i aktivitetsfältet. Använd ikonens meny för att avsluta helt.
+Alla automatiska åtgärder stoppades.
+Automatisk sändning: PÅ
+Automatisk sändning: AV
+Claudes status
+En annan startare startar redan Claude Desktop.
+Claude Desktop (Microsoft Store) hittades inte på den här datorn.
+Claude Desktop körs redan.
+Claude Desktop körs.
+Claude Desktop startade minimerat.
+Claude Desktop startade inte inom 45 sekunder.
+Avbrutet.
+Det gick inte att öppna Windows startregisternyckel.
+Det gick inte att fastställa sökvägen till programfilen.
+öppen
+inte upptäckt
+ja
+nej
+aktiv
+ingen synlig
+väntande meddelanden
+inga väntande meddelanden
+Kontroll nr {0} | Claude: {1} | Svarar: {2} | Gräns: {3} | Återställning: {4} | Kö: {5}
+Cykel: användningsgränsen upptäcktes igen; automatisk övervakning återaktiverad.
+Gräns upptäckt. Förväntad återställning: {0}. Övervakar…
+Övervakaren startad (kontroll var {0}:e s, fördröjning {1} s).
+Övervakning pausad av användaren. Inga kontroller, klick eller sändningar.
+Övervakning återupptagen av användaren.
+Varning: kön kunde inte läsas: {0}
+Kö: Claude är ledig och utan synlig gräns. Skickar kön; automatisk återupptagning förblir pausad tills en gräns syns igen.
+Kön kontrollerad; inga väntande meddelanden att skicka.
+Fel: queue-sender.ps1 hittades inte.
+Klick blockerat: gränsvarningen syns fortfarande. Väntar på den verkliga återställningen.
+Klickförsök: ’{0}’.
+Misslyckades: ’{0}’ godtog inte åtgärden. Provar den alternativa knappen.
+Klick skickat till ’{0}’. Kontrollerar tillståndet…
+Gränsbannern försvann efter klicket på ’{0}’. Kontrollera i Claude att svaret återupptogs.
+Automatisk sändning: köns motor startades efter återupptagningen.
+Gränsen syns fortfarande efter klicket på ’{0}’.
+Inget klick utfördes. Testade knappar: {0}.
+Klick skickat, men återupptagningen har ännu inte observerats. Övervakningen fortsätter.
+Läge utan klick: knappar redo ({0}), men automatiska klick är avstängda.
+Återställningstiden har passerat, men det finns ännu ingen klickbar återupptagningsknapp. Fortsätter kontrollera.
+Bannern försvann före återupptagningsfönstret. Övervakningen fortsätter med den sparade återställningstiden.
+Fel under kontrollen: {0}
+En sändning pågår redan; den här instansen avslutas utan att skicka något.
+Claude Desktop är inte öppet.
+Börjar skicka kön (ursprung: {0}).
+Meddelande {0} var redan registrerat som skickat; det skickades inte igen.
+Meddelande {0} skickat.
+Meddelande {0} misslyckades: sändningen är OSÄKER ({1}). Det upprepas inte automatiskt.
+Meddelande {0} misslyckades: {1}. Det upprepas inte automatiskt.
+Köbearbetningen klar.
+Fel: {0}
+Ogiltig genväg: använd en huvudtangent tillsammans med modifieringstangenterna.
+Filerna kunde inte bifogas i Claude (knapp, meny eller filfönster hittades inte).
+Claudes fönster eller meddelanderuta hittades inte.
+Det gick inte att få köns lås.
+En eller flera bifogade filer finns inte längre.
+Texten klistrades inte in i meddelanderutan; inget skickades.
+Det gick inte att bekräfta om meddelandet skickades; det upprepas inte, för att undvika dubbletter.
+Oberoende projekt — inte kopplat till Anthropic.

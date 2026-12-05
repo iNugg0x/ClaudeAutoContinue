@@ -1,0 +1,366 @@
+Dosya
+İzlemeyi başlat / durdur
+İzlemeyi duraklat / sürdür
+Sistem tepsisine gizle
+Tamamen çık
+Yardım
+{app} hakkında
+İzleme
+Otomatik yazma
+Geçmiş
+İstatistikler
+Şablonlar
+Ayarlar
+Hakkında
+Durduruldu
+Başlatılıyor
+Duraklatıldı
+İzleniyor
+Sürdürme tetiklendi
+Sınır algılandı
+Kuyruk gönderiliyor
+İzleme etkin
+Sınır etkin
+Yanıtlıyor
+Kullanılabilir
+Claude aranıyor
+Hata
+Yerel Windows izleme
+Durum
+Başlatmaya hazır
+Kullanım sınırlarını ve sıfırlanma saatini algılamak için izlemeyi başlatın.
+Sıfırlanmaya kalan süre:
+Henüz algılanmadı
+Denetimler
+İzlemeyi başlat
+İzlemeyi durdur
+İzlemeyi duraklat
+İzlemeyi sürdür
+Tüm otomatik eylemleri durdur
+Otomatik tıklama
+Denetim aralığı:
+Sıfırlamadan sonra gecikme:
+{0} saniye
+Gecikme yok
+Tıklamalar yalnızca Claude’un güvenli sürdürme düğmelerine gönderilir.
+Son etkinlik
+Denetimler:
+Tıklamalar:
+İzleme başlatılıyor
+İzleme duraklatıldı
+İzleme sürdürüldü
+İzleme durduruldu
+İzleme sona erdi
+Sürdürme tıklaması gönderildi
+Kullanım sınırı algılandı
+Kuyruktaki iletiler gönderiliyor
+Yeni sınır algılandı
+Claude yanıtlıyor
+Claude kullanılabilir
+Claude aranıyor
+Sıfırlanma saatine ulaşıldı
+Her {0} sn’de bir denetle • sıfırlamadan sonra {1} sn gecikme
+İstediğiniz zaman yeniden başlatabilirsiniz.
+Siz sürdürene kadar denetim, tıklama veya gönderim yapılmaz.
+Claude yeniden denetleniyor.
+Claude eylemi aldı. Yanıtın sürdürüldüğünden emin olun.
+Sıfırlanma ve sürdürme düğmesi bekleniyor.
+Claude sınır göstermiyor ve yanıt vermiyor. Otomatik sürdürme, yeni bir sınır çıkana kadar duraklatılmış kalır.
+Otomatik izleme yeniden etkinleştirildi; sıfırlanma bekleniyor.
+Görünür sınır yok. Kuyruk denetlendi: bekleyen ileti yok.
+Sınır görünüyor; yanıt etkinliği hâlâ gösteriliyor. Sıfırlanma bekleniyor.
+Sınır görünüyor, yanıt sürmüyor. Sıfırlanma bekleniyor.
+Yanıt sürüyor
+Yanıt sürmüyor
+kuyrukta ileti var
+kuyruk denetlendi
+arayüzde görünür sınır yok
+Claude Desktop algılanmadı.
+Güvenli sürdürme düğmesi bekleniyor.
+İşlem beklenmedik şekilde sona erdi (kod {0}).
+Yeni ileti
+Buraya yazın; ileti kuyruğa alınır ve Claude kullanılabilir olup görünür bir kullanım sınırı bulunmadığında gönderilir.
+Dosya ekle...
+Kuyruğa ekle
+Bu iletiye dosya eklenmedi.
+Claude kullanılabilir olduğunda otomatik gönder
+İleti kuyruğu
+{0} ileti • {1} bekliyor
+ • {0} onay bekliyor
+İleti
+Ayrıntılar
+Durum
+Yukarı taşı
+Aşağı taşı
+Kaldır
+Gönderilenleri temizle
+Şimdi gönder
+Gönderildi olarak işaretle
+Yeniden kuyruğa al
+Kuyruk yerel olarak kaydedilir ve yeniden başlatmadan sonra geri yüklenir. Sonucu belirsiz bir gönderim asla otomatik olarak tekrarlanmaz: Gönderildi olarak işaretle veya Yeniden kuyruğa al ile onaylayın.
+Bekliyor
+Gönderiliyor
+Gönderildi
+Hata
+Belirsiz — onaylayın
+(Yalnızca ekler)
+{0} dosya • {1}
+Ara:
+Olay:
+Kaynak:
+Dönem:
+Tümü
+Kuyruğa alındı
+Gönderim denemesi
+Gönderildi
+Hata
+Belirsiz
+Çözüldü
+Kaldırıldı
+Beklemede
+Tıklama
+Sınır
+Bilgi
+El ile
+Otomatik
+Tüm zamanlar
+Bugün
+Son 7 gün
+Son 30 gün
+Tarih / saat
+Deneme
+Sonuç
+Metin / ayrıntılar
+Olay
+Kaynak
+Yenile
+CSV olarak dışa aktar...
+Geçmişi temizle
+{0} / {1} girdi
+İleti kimliği
+Ayrıntılar
+Metin
+Ekler
+Bu iletinin tüm işlemleri:
+deneme {0}
+Tıklama gönderildi
+Gönderildi (kullanıcı onayladı)
+Yeniden kuyruğa alındı
+Gönderilmedi
+Başlatıldı
+Daha önce onaylanmış (yeniden gönderilmedi)
+Kuyruğa eklendi (sıra {0})
+Kullanıcı iletinin gönderildiğini onayladı.
+Kullanıcı iletinin GÖNDERİLMEDİĞİNİ onayladı ve yeniden kuyruğa aldı.
+{0} iletisinin yeni kopyası
+Gönderilen iletiler kaydında bulundu.
+Onaylandı: gönderimden sonra ileti kutusu boşaldı.
+Gönderim, onaylanamadan kesintiye uğradı.
+Kuyruğa alınan iletiler (toplam)
+Gönderilen iletiler (toplam)
+Bugün gönderilen iletiler
+Son 7 günde gönderilen iletiler
+Otomatik gönderilenler
+El ile gönderilenler (Şimdi gönder / onaylanan)
+Gönderim denemeleri
+Hatalar
+Belirsiz sonuçlar
+Algılanan kullanım sınırları
+Gönderilen sürdürme tıklamaları
+Şu an kuyrukta bekleyenler
+Şu an onay bekleyenler
+Güvenlik kaydındaki onaylı gönderimler
+Bu oturum: denetimler / tıklamalar
+İlk kaydedilen etkinlik
+Son kaydedilen etkinlik
+Ölçüt
+Değer
+Geçmiş ve kuyruktan yerel olarak hesaplanır.
+Sık kullandığınız iletileri (örneğin “Devam et” veya bir talimat kümesi) kaydedin ve tek tıkla yeniden kullanın: düzenlemek için birini Otomatik yazma’ya yükleyin ya da doğrudan kuyruğa ekleyin.
+Kayıtlı şablonlar
+Ad
+Metin
+Yeni
+Sil
+Şablon
+Ad:
+Şablonu kaydet
+Otomatik yazma’da kullan
+Şablona bir ad verin.
+“{0}” şablonu silinsin mi?
+Şablon boş.
+Şablon kuyruğa eklendi.
+Dil
+Uygulama dili
+Dil hemen uygulanır ve sonraki açılış için kaydedilir.
+Görünüm
+Temalar ▾
+Geçerli: {0}
+Beyaz
+Siyah
+Tema uygulandı: {0}.
+Başlangıç ve arka plan
+{app}’u Windows ile başlat
+Etkin
+Devre dışı
+Sistem tepsisinde simge durumunda başlar ve etkinse izlemeyi sürdürür.
+Claude Desktop’ı Windows ile başlat
+Claude penceresini başladıktan sonra simge durumuna küçült
+Kullanıcınız için normal Windows başlangıç girdisini kullanır; hiçbir Claude dosyası değiştirilmez. İki seçenek birbirinden bağımsızdır.
+Windows bildirimleri
+Kullanım sınırı sıfırlandı
+İleti gönderildi
+Yanıt tamamlandı
+Hata
+Genel kısayollar
+Pencereyi göster / gizle
+Otomatik göndermeyi aç / kapat
+Bir alana tıklayın ve yeni birleşimi basın (Ctrl, Alt, Shift tuşlarından en az ikisi).
+Kısayolları uygula
+Varsayılanlar
+Dil tercihi kaydedildi.
+{app}, Windows’ta oturum açtığınızda tepsiye simge durumunda başlayacak.
+{app} artık Windows ile başlamayacak.
+Claude Desktop Windows ile başlayacak (aşağıdaki seçenek açıksa simge durumunda).
+Claude Desktop artık oturum açılırken bu uygulama tarafından başlatılmayacak.
+Claude Desktop algılanıyor…
+Claude Desktop (Microsoft Store sürümü) bu bilgisayarda bulunamadı; bu yüzden Windows başlangıcına eklenemez.
+Kısayollar uygulandı.
+Kaydetmek için “Kısayolları uygula”ya basın.
+Varsayılanlar yüklendi. Kaydetmek için “Kısayolları uygula”ya basın.
+Önceki kısayollar korundu.
+Bazı genel kısayollar kaydedilemedi: {0}
+Boş kısayol.
+Diğer uygulamalarla çakışmayı önlemek için en az iki değiştirici tuş kullanın (örneğin Ctrl+Alt+Shift).
+{0}, Windows veya Claude Desktop tarafından ayrılmıştır.
+Ctrl+Alt+harf/rakam birçok klavye düzeninde AltGr’dir. Shift ekleyin.
+Bu uygulamanın başka bir kısayolu tarafından zaten kullanılıyor.
+Windows veya başka bir program tarafından zaten kullanılıyor.
+Claude Desktop için otomatik sürdürme ve ileti kuyruğu
+Sürüm {0}
+Claude Desktop için yerel izleme ve ileti kuyruğu. Ayarlar, kuyruk, ekler ve geçmiş bu bilgisayarda saklanır; harici hizmet kullanılmaz.
+Akıllı izleme
+Kullanım sınırlarını ve sıfırlanma saatini algılar, ardından Claude’un güvenli sürdürme düğmelerine sizin yerinize tıklar.
+İleti kuyruğu
+İleti yazın ve dosya ekleyin; Claude kullanılabilir olduğunda otomatik gönderilir.
+Yineleme koruması
+Onaylanamayan bir gönderim asla otomatik olarak tekrarlanmaz.
+%100 yerel
+Hesap yok, bulut yok: her şey bu bilgisayarda kalır.
+Yerel veri klasörü
+İzleme günlüğü
+Veri klasörünü aç
+Günlük klasörünü aç
+Algılama, Claude Desktop’ın sunduğu erişilebilirlik öğelerine dayanır ve Claude güncellemelerinden sonra yeniden doğrulama gerektirebilir.
+İleti kuyruğu
+İletiyi onayla
+Olası yineleme
+Geçmişi dışa aktar
+Geçmişi temizle
+Başlatma hatası
+Başlangıç ayarı
+Şablonlar
+Hakkında
+Bir ileti yazın veya en az bir dosya ekleyin.
+Ekler yerel olarak kaydedilemedi:\n{0}
+Yalnızca henüz gönderilmemiş veya hatalı iletiler kaldırılabilir. Önce belirsiz iletileri çözün (Gönderildi olarak işaretle / Yeniden kuyruğa al).
+Gönderilmeyi bekleyen bir ileti seçin.
+Zaten bir gönderim sürüyor. Bittiğinde yeniden deneyin.
+queue-sender.ps1 bulunamadı.
+Hata veya Belirsiz durumundaki bir iletiyi seçin.
+Bu ileti zaten gönderilmiş olarak kayıtlı. YENİ bir kopyası kuyruğa alınsın mı?
+Ekler kopyalanamadı:\n{0}
+Bu iletinin Claude’a gönderilip gönderilmediği belirlenemedi:\n\n{0}\n\nClaude Desktop’taki sohbeti kontrol edin, sonra seçin:\nEvet = GÖNDERİLDİ\nHayır = GÖNDERİLMEDİ (yeniden kuyruğa al)\nİptal = daha sonra karar ver
+({0} ek)
+Claude’a eklenecek dosyaları seçin
+{0} girdi dışa aktarıldı.
+Tüm geçmiş silinsin mi? Kuyruk ve gönderilen iletilerin güvenlik kaydı etkilenmez.
+İzleme motoru bulunamadı:\n{0}
+İzleme başlatılamadı: {0}
+Gönderici başlatılamadı: {0}
+Kuyruk dosyası hasarlıydı; veri klasöründe bir yedek kopya tutuldu.
+Kuyruk dosyası okunamadı. Okunabilene kadar kaydetme devre dışı.
+Kuyruk şu anda kaydedilemedi (dosya meşgul); yeniden denenecek.
+Ayarlar kaydedilemedi.
+Şablonlar kaydedilemedi.
+İzleme başlatıldı.
+İzleme otomatik olarak sürdürüldü.
+HEPSİNİ DURDUR: tüm otomatik eylemler durduruluyor.
+İleti kuyruğa eklendi.
+El ile gönderim başlatıldı.
+İzleme motoru beklenmedik şekilde durdu (kod {0}).
+Claude: kullanım sınırı sıfırlandı
+Kullanım sınırı artık gösterilmiyor. Claude yeniden kullanılabilir.
+Claude: yanıt tamamlandı
+Claude yanıtı bitirdi.
+Claude: ileti gönderildi
+Kuyruktaki bir ileti gönderildi.
+{app}: hata
+Bir iletinin gönderilip gönderilmediği onaylanamadı. Onaylamak için uygulamayı açın.
+Uygulamayı aç
+Claude durumunu göster
+duraklatıldı
+izleniyor
+durduruldu
+Sistem tepsisinde çalışmaya devam ediyor. Tamamen çıkmak için tepsi simgesi menüsünü kullanın.
+Tüm otomatik eylemler durduruldu.
+Otomatik gönderim: AÇIK
+Otomatik gönderim: KAPALI
+Claude durumu
+Başka bir başlatıcı Claude Desktop’ı zaten başlatıyor.
+Claude Desktop (Microsoft Store) bu bilgisayarda bulunamadı.
+Claude Desktop zaten çalışıyor.
+Claude Desktop çalışıyor.
+Claude Desktop simge durumunda başlatıldı.
+Claude Desktop 45 saniye içinde başlamadı.
+İptal edildi.
+Windows başlangıç kayıt defteri anahtarı açılamadı.
+Uygulamanın çalıştırılabilir dosya yolu belirlenemedi.
+açık
+algılanmadı
+evet
+hayır
+etkin
+görünür yok
+bekleyen iletiler var
+bekleyen ileti yok
+Denetim no. {0} | Claude: {1} | Yanıtlıyor: {2} | Sınır: {3} | Sıfırlanma: {4} | Kuyruk: {5}
+Döngü: kullanım sınırı yeniden algılandı; otomatik izleme yeniden etkinleştirildi.
+Sınır algılandı. Beklenen sıfırlanma: {0}. İzleniyor…
+İzleyici başlatıldı ({0} sn’de bir denetim, {1} sn gecikme).
+İzleme kullanıcı tarafından duraklatıldı. Denetim, tıklama veya gönderim yok.
+İzleme kullanıcı tarafından sürdürüldü.
+Uyarı: kuyruk okunamadı: {0}
+Kuyruk: Claude boşta ve görünür sınır yok. Kuyruk gönderiliyor; otomatik sürdürme, sınır yeniden görünene kadar askıda kalır.
+Kuyruk denetlendi; gönderilecek bekleyen ileti yok.
+Hata: queue-sender.ps1 bulunamadı.
+Tıklama engellendi: sınır uyarısı hâlâ görünüyor. Gerçek sıfırlanma bekleniyor.
+Tıklama denemesi: ‘{0}’.
+Başarısız: ‘{0}’ eylemi kabul etmedi. Alternatif düğme deneniyor.
+‘{0}’ düğmesine tıklama gönderildi. Durum denetleniyor…
+‘{0}’ düğmesine tıkladıktan sonra sınır afişi kayboldu. Claude’da yanıtın sürdürüldüğünü kontrol edin.
+Otomatik gönderim: kuyruk motoru sürdürmeden sonra başlatıldı.
+‘{0}’ düğmesine tıkladıktan sonra sınır hâlâ görünüyor.
+Hiçbir tıklama yapılmadı. Denenen düğmeler: {0}.
+Tıklama gönderildi ancak sürdürme henüz gözlenmedi. İzleme sürüyor.
+Tıklamasız mod: düğmeler hazır ({0}) ancak otomatik tıklama kapalı.
+Sıfırlanma saati geçti ancak henüz tıklanabilir bir sürdürme düğmesi yok. Denetim sürüyor.
+Afiş, sürdürme penceresinden önce kayboldu. İzleme, kayıtlı sıfırlanma saatiyle sürüyor.
+Denetim sırasında hata: {0}
+Zaten bir gönderim sürüyor; bu örnek hiçbir şey göndermeden sona eriyor.
+Claude Desktop açık değil.
+Kuyruk gönderimi başlatılıyor (kaynak: {0}).
+{0} iletisi zaten gönderilmiş olarak kayıtlıydı; yeniden gönderilmedi.
+{0} iletisi gönderildi.
+{0} iletisi başarısız: gönderim BELİRSİZ ({1}). Otomatik olarak tekrarlanmayacak.
+{0} iletisi başarısız: {1}. Otomatik olarak tekrarlanmayacak.
+Kuyruk işleme tamamlandı.
+Hata: {0}
+Geçersiz kısayol: değiştirici tuşlarla birlikte bir ana tuş kullanın.
+Dosyalar Claude’da eklenemedi (düğme, menü veya dosya penceresi bulunamadı).
+Claude penceresi veya ileti kutusu bulunamadı.
+Kuyruk kilidi alınamadı.
+Eklenen dosyalardan bir veya daha fazlası artık yok.
+Metin ileti kutusuna yapıştırılmadı; hiçbir şey gönderilmedi.
+İletinin gönderilip gönderilmediği onaylanamadı; yinelemeleri önlemek için tekrarlanmayacak.
+Bağımsız proje — Anthropic ile bağlantılı değildir.

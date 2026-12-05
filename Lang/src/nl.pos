@@ -1,0 +1,366 @@
+Bestand
+Bewaking starten / stoppen
+Bewaking pauzeren / hervatten
+Verbergen in het systeemvak
+Volledig afsluiten
+Help
+Over {app}
+Bewaking
+Automatisch schrijven
+Geschiedenis
+Statistieken
+Sjablonen
+Instellingen
+Info
+Gestopt
+Starten
+Gepauzeerd
+Bewaking actief
+Hervatting geactiveerd
+Limiet gedetecteerd
+Wachtrij wordt verzonden
+Bewaking actief
+Limiet actief
+Aan het antwoorden
+Beschikbaar
+Claude zoeken
+Fout
+Lokale Windows-bewaking
+Status
+Klaar om te starten
+Start de bewaking om gebruikslimieten en de resettijd te detecteren.
+Tijd tot reset:
+Nog niet gedetecteerd
+Bediening
+Bewaking starten
+Bewaking stoppen
+Bewaking pauzeren
+Bewaking hervatten
+Alle automatische acties stoppen
+Automatisch klikken
+Controle-interval:
+Vertraging na reset:
+{0} seconden
+Geen vertraging
+Klikken worden alleen naar de veilige hervatknoppen van Claude gestuurd.
+Recente activiteit
+Controles:
+Klikken:
+Bewaking wordt gestart
+Bewaking gepauzeerd
+Bewaking hervat
+Bewaking gestopt
+Bewaking beëindigd
+Hervat-klik verzonden
+Gebruikslimiet gedetecteerd
+Berichten uit de wachtrij worden verzonden
+Nieuwe limiet gedetecteerd
+Claude is aan het antwoorden
+Claude is beschikbaar
+Claude zoeken
+Resettijd bereikt
+Elke {0} s controleren • {1} s vertraging na reset
+U kunt hem opnieuw starten wanneer u wilt.
+Er worden geen controles, klikken of verzendingen uitgevoerd tot u hervat.
+Claude wordt opnieuw gecontroleerd.
+Claude heeft de actie ontvangen. Controleer of het antwoord is hervat.
+Wachten op de reset en de hervatknop.
+Claude toont geen limiet en antwoordt niet. Automatisch hervatten blijft gepauzeerd tot er een nieuwe limiet verschijnt.
+Automatische bewaking opnieuw ingeschakeld; wachten op de reset.
+Geen limiet zichtbaar. De wachtrij is gecontroleerd: geen berichten in behandeling.
+Limiet zichtbaar; antwoordactiviteit nog zichtbaar. Wachten op de reset.
+Limiet zichtbaar, geen antwoord bezig. Wachten op de reset.
+Antwoord bezig
+Geen antwoord bezig
+berichten in de wachtrij
+wachtrij gecontroleerd
+geen limiet zichtbaar in de interface
+Claude Desktop is niet gedetecteerd.
+Wachten op de veilige hervatknop.
+Het proces is onverwacht beëindigd (code {0}).
+Nieuw bericht
+Schrijf hier; het bericht wordt in de wachtrij gezet en verzonden zodra Claude beschikbaar is en er geen gebruikslimiet zichtbaar is.
+Bestanden bijvoegen...
+Toevoegen aan wachtrij
+Geen bestanden bijgevoegd bij dit bericht.
+Automatisch verzenden wanneer Claude beschikbaar is
+Berichtenwachtrij
+{0} berichten • {1} wachtend
+ • {0} te bevestigen
+Bericht
+Details
+Status
+Omhoog
+Omlaag
+Verwijderen
+Verzonden wissen
+Nu verzenden
+Markeren als verzonden
+Opnieuw in wachtrij
+De wachtrij wordt lokaal opgeslagen en hersteld na een herstart. Een verzending met onzeker resultaat wordt nooit automatisch herhaald: bevestig die met Markeren als verzonden of Opnieuw in wachtrij.
+Wachtend
+Verzenden
+Verzonden
+Fout
+Onzeker — bevestigen
+(Alleen bijlagen)
+{0} bestand(en) • {1}
+Zoeken:
+Gebeurtenis:
+Herkomst:
+Periode:
+Alle
+In wachtrij
+Verzendpoging
+Verzonden
+Fout
+Onzeker
+Opgelost
+Verwijderd
+In behandeling
+Klik
+Limiet
+Info
+Handmatig
+Automatisch
+Altijd
+Vandaag
+Laatste 7 dagen
+Laatste 30 dagen
+Datum / tijd
+Poging
+Resultaat
+Tekst / details
+Gebeurtenis
+Herkomst
+Vernieuwen
+CSV exporteren...
+Geschiedenis wissen
+{0} van {1} items
+Bericht-ID
+Details
+Tekst
+Bijlagen
+Alle handelingen voor dit bericht:
+poging {0}
+Klik verzonden
+Verzonden (bevestigd door gebruiker)
+Opnieuw in wachtrij gezet
+Niet verzonden
+Gestart
+Eerder al bevestigd (niet opnieuw verzonden)
+Aan de wachtrij toegevoegd (positie {0})
+De gebruiker heeft bevestigd dat het bericht was verzonden.
+De gebruiker heeft bevestigd dat het bericht NIET was verzonden en het opnieuw in de wachtrij gezet.
+Nieuwe kopie van {0}
+Gevonden in het logboek van verzonden berichten.
+Bevestigd: het berichtvak was leeg na het verzenden.
+De verzending is onderbroken voordat die kon worden bevestigd.
+In wachtrij gezette berichten (totaal)
+Verzonden berichten (totaal)
+Vandaag verzonden berichten
+Berichten verzonden in de laatste 7 dagen
+Automatisch verzonden
+Handmatig verzonden (Nu verzenden / bevestigd)
+Verzendpogingen
+Fouten
+Onzekere resultaten
+Gedetecteerde gebruikslimieten
+Verzonden hervat-klikken
+Nu wachtend in de wachtrij
+Nu wachtend op bevestiging
+Bevestigde verzendingen in het beveiligingslogboek
+Deze sessie: controles / klikken
+Eerste geregistreerde activiteit
+Laatste geregistreerde activiteit
+Maatstaf
+Waarde
+Lokaal berekend op basis van de geschiedenis en de wachtrij.
+Sla berichten op die u vaak gebruikt (bijvoorbeeld „Doorgaan” of een reeks instructies) en gebruik ze met één klik opnieuw: laad er een in Automatisch schrijven om te bewerken, of voeg hem direct toe aan de wachtrij.
+Opgeslagen sjablonen
+Naam
+Tekst
+Nieuw
+Verwijderen
+Sjabloon
+Naam:
+Sjabloon opslaan
+Gebruiken in Automatisch schrijven
+Geef het sjabloon een naam.
+Sjabloon „{0}” verwijderen?
+Het sjabloon is leeg.
+Sjabloon toegevoegd aan de wachtrij.
+Taal
+Taal van de app
+De taal wordt direct toegepast en opgeslagen voor de volgende start.
+Uiterlijk
+Thema’s ▾
+Huidig: {0}
+Wit
+Zwart
+Thema toegepast: {0}.
+Opstarten en achtergrond
+{app} starten met Windows
+Ingeschakeld
+Uitgeschakeld
+Start geminimaliseerd in het systeemvak en hervat de bewaking als die actief was.
+Claude Desktop starten met Windows
+Het Claude-venster minimaliseren na het starten
+Gebruikt het normale Windows-opstartitem voor uw gebruiker; er worden geen Claude-bestanden gewijzigd. De twee opties zijn onafhankelijk.
+Windows-meldingen
+Gebruikslimiet hersteld
+Bericht verzonden
+Antwoord voltooid
+Fout
+Algemene sneltoetsen
+Venster tonen / verbergen
+Automatisch verzenden aan/uit
+Klik op een veld en druk op de nieuwe combinatie (minstens twee van Ctrl, Alt, Shift).
+Sneltoetsen toepassen
+Standaard
+Taalvoorkeur opgeslagen.
+{app} start geminimaliseerd in het systeemvak wanneer u zich aanmeldt bij Windows.
+{app} start niet meer met Windows.
+Claude Desktop start met Windows (geminimaliseerd als de onderstaande optie aan staat).
+Claude Desktop wordt bij het aanmelden niet meer door deze app gestart.
+Claude Desktop zoeken…
+Claude Desktop (Microsoft Store-versie) is niet gevonden op deze pc en kan dus niet aan het opstarten van Windows worden toegevoegd.
+Sneltoetsen toegepast.
+Druk op „Sneltoetsen toepassen” om op te slaan.
+Standaardwaarden geladen. Druk op „Sneltoetsen toepassen” om op te slaan.
+De vorige sneltoetsen zijn behouden.
+Sommige algemene sneltoetsen konden niet worden geregistreerd: {0}
+Lege sneltoets.
+Gebruik minstens twee modificatietoetsen (bijvoorbeeld Ctrl+Alt+Shift) om conflicten met andere apps te voorkomen.
+{0} is gereserveerd door Windows of Claude Desktop.
+Ctrl+Alt+letter/cijfer is AltGr op veel toetsenbordindelingen. Voeg Shift toe.
+Wordt al gebruikt door een andere sneltoets van deze app.
+Wordt al gebruikt door Windows of een ander programma.
+Automatisch hervatten en berichtenwachtrij voor Claude Desktop
+Versie {0}
+Lokale bewaking en berichtenwachtrij voor Claude Desktop. Instellingen, wachtrij, bijlagen en geschiedenis worden op deze pc opgeslagen en er wordt geen externe dienst gebruikt.
+Slimme bewaking
+Detecteert gebruikslimieten en de resettijd en klikt voor u op de veilige hervatknoppen van Claude.
+Berichtenwachtrij
+Schrijf berichten en voeg bestanden bij; ze worden automatisch verzonden zodra Claude beschikbaar is.
+Bescherming tegen duplicaten
+Een verzending die niet kan worden bevestigd, wordt nooit automatisch herhaald.
+100% lokaal
+Geen accounts en geen cloud: alles blijft op deze pc.
+Lokale gegevensmap
+Bewakingslogboek
+Gegevensmap openen
+Logboekmap openen
+Detectie is afhankelijk van de toegankelijkheidselementen die Claude Desktop toont en moet na Claude-updates mogelijk opnieuw worden gevalideerd.
+Berichtenwachtrij
+Bericht bevestigen
+Mogelijk duplicaat
+Geschiedenis exporteren
+Geschiedenis wissen
+Startfout
+Opstartinstelling
+Sjablonen
+Info
+Schrijf een bericht of voeg minstens één bestand bij.
+De bijlagen konden niet lokaal worden opgeslagen:\n{0}
+Alleen berichten die nog niet zijn verzonden of een fout hebben, kunnen worden verwijderd. Los eerst onzekere berichten op (Markeren als verzonden / Opnieuw in wachtrij).
+Selecteer een bericht dat op verzending wacht.
+Er is al een verzending bezig. Probeer het opnieuw als die klaar is.
+queue-sender.ps1 is niet gevonden.
+Selecteer een bericht met de status Fout of Onzeker.
+Dit bericht staat al als verzonden geregistreerd. Een NIEUWE kopie in de wachtrij zetten?
+De bijlagen konden niet worden gekopieerd:\n{0}
+Het kon niet worden vastgesteld of dit bericht naar Claude is verzonden:\n\n{0}\n\nControleer het gesprek in Claude Desktop en kies dan:\nJa = het IS verzonden\nNee = het is NIET verzonden (opnieuw in wachtrij)\nAnnuleren = later beslissen
+({0} bijlage(n))
+Selecteer bestanden om aan Claude bij te voegen
+{0} items geëxporteerd.
+De hele geschiedenis verwijderen? De wachtrij en het beveiligingslogboek van verzonden berichten blijven ongewijzigd.
+Bewakingsengine niet gevonden:\n{0}
+De bewaking kon niet worden gestart: {0}
+De verzender kon niet worden gestart: {0}
+Het wachtrijbestand was beschadigd; een back-up is bewaard in de gegevensmap.
+Het wachtrijbestand kon niet worden gelezen. Opslaan is uitgeschakeld tot het gelezen kan worden.
+De wachtrij kon nu niet worden opgeslagen (bestand in gebruik); er wordt opnieuw geprobeerd.
+De instellingen konden niet worden opgeslagen.
+De sjablonen konden niet worden opgeslagen.
+Bewaking gestart.
+Bewaking automatisch hervat.
+ALLES STOPPEN: alle automatische acties worden gestopt.
+Bericht aan de wachtrij toegevoegd.
+Handmatige verzending gestart.
+De bewakingsengine is onverwacht gestopt (code {0}).
+Claude: gebruikslimiet hersteld
+De gebruikslimiet wordt niet meer getoond. Claude is weer beschikbaar.
+Claude: antwoord voltooid
+Claude is klaar met antwoorden.
+Claude: bericht verzonden
+Een bericht uit de wachtrij is verzonden.
+{app}: fout
+Er kon niet worden bevestigd of een bericht is verzonden. Open de app om het te bevestigen.
+Toepassing openen
+Claude-status tonen
+gepauzeerd
+bewaking actief
+gestopt
+Draait nog in het systeemvak. Gebruik het menu van het pictogram om volledig af te sluiten.
+Alle automatische acties zijn gestopt.
+Automatisch verzenden: AAN
+Automatisch verzenden: UIT
+Claude-status
+Een andere starter is Claude Desktop al aan het starten.
+Claude Desktop (Microsoft Store) is niet gevonden op deze pc.
+Claude Desktop draait al.
+Claude Desktop draait.
+Claude Desktop is geminimaliseerd gestart.
+Claude Desktop is niet binnen 45 seconden gestart.
+Geannuleerd.
+De registersleutel voor het Windows-opstarten kon niet worden geopend.
+Het pad van het uitvoerbare bestand van de app kon niet worden bepaald.
+geopend
+niet gedetecteerd
+ja
+nee
+actief
+geen zichtbaar
+berichten in behandeling
+geen berichten in behandeling
+Controle nr. {0} | Claude: {1} | Antwoordt: {2} | Limiet: {3} | Reset: {4} | Wachtrij: {5}
+Cyclus: de gebruikslimiet is opnieuw gedetecteerd; automatische bewaking opnieuw ingeschakeld.
+Limiet gedetecteerd. Verwachte reset: {0}. Bewaking actief…
+Bewaker gestart (controle elke {0} s, vertraging {1} s).
+Bewaking door de gebruiker gepauzeerd. Geen controles, klikken of verzendingen.
+Bewaking door de gebruiker hervat.
+Waarschuwing: de wachtrij kon niet worden gelezen: {0}
+Wachtrij: Claude is vrij en zonder zichtbare limiet. De wachtrij wordt verzonden; automatisch hervatten blijft opgeschort tot er weer een limiet verschijnt.
+Wachtrij gecontroleerd; er zijn geen berichten om te verzenden.
+Fout: queue-sender.ps1 is niet gevonden.
+Klik geblokkeerd: de limietwaarschuwing is nog zichtbaar. Wachten op de echte reset.
+Klikpoging: ‘{0}’.
+Mislukt: ‘{0}’ accepteerde de actie niet. Alternatieve knop wordt geprobeerd.
+Klik verzonden naar ‘{0}’. Status wordt gecontroleerd…
+De limietbanner verdween na het klikken op ‘{0}’. Controleer in Claude of het antwoord is hervat.
+Automatisch verzenden: de wachtrij-engine is gestart na het hervatten.
+De limiet is nog zichtbaar na het klikken op ‘{0}’.
+Er is niet geklikt. Geprobeerde knoppen: {0}.
+Klik verzonden, maar het hervatten is nog niet waargenomen. De bewaking gaat door.
+Modus zonder klikken: knoppen gereed ({0}), maar automatisch klikken staat uit.
+De resettijd is voorbij, maar er is nog geen klikbare hervatknop. Er wordt verder gecontroleerd.
+De banner verdween vóór het hervatvenster. De bewaking gaat door met de opgeslagen resettijd.
+Fout tijdens controle: {0}
+Er is al een verzending bezig; dit exemplaar stopt zonder iets te verzenden.
+Claude Desktop is niet geopend.
+Verzenden van de wachtrij wordt gestart (herkomst: {0}).
+Bericht {0} stond al als verzonden geregistreerd; het is niet opnieuw verzonden.
+Bericht {0} verzonden.
+Bericht {0} mislukt: verzending ONZEKER ({1}). Het wordt niet automatisch herhaald.
+Bericht {0} mislukt: {1}. Het wordt niet automatisch herhaald.
+Verwerking van de wachtrij voltooid.
+Fout: {0}
+Ongeldige sneltoets: gebruik één hoofdtoets samen met de modificatietoetsen.
+De bestanden konden niet in Claude worden bijgevoegd (knop, menu of bestandsvenster niet gevonden).
+Het Claude-venster of berichtvak is niet gevonden.
+De wachtrijvergrendeling kon niet worden verkregen.
+Een of meer bijgevoegde bestanden bestaan niet meer.
+De tekst is niet in het berichtvak geplakt; er is niets verzonden.
+Er kon niet worden bevestigd of het bericht is verzonden; het wordt niet herhaald, om duplicaten te voorkomen.
+Onafhankelijk project — niet verbonden aan Anthropic.

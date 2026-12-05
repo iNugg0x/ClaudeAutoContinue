@@ -1,0 +1,45 @@
+name: Bug report / Relatório de erro
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / O que aconteceu?
+      description: What did you expect, and what happened instead?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Passos para reproduzir
+      placeholder: |
+        1. ...
+        2. ...
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Claude Auto Continue version (Settings → About)
+      placeholder: "3.0.0"
+    validations: { required: true }
+  - type: input
+    id: claude
+    attributes:
+      label: Claude Desktop version
+      description: Detection depends on Claude Desktop's accessibility tree.
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 23H2"
+  - type: input
+    id: language
+    attributes:
+      label: App language / Idioma da aplicação
+      placeholder: "pt, en, de..."
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Last lines of %USERPROFILE%\.cache\claude-ac\resume-watcher.log (remove anything private).
+      render: text

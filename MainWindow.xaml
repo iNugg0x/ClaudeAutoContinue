@@ -1,0 +1,546 @@
+<Window x:Class="ClaudeAutoContinue.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Claude Auto Continue" Height="680" Width="860"
+        MinHeight="560" MinWidth="780" ResizeMode="CanResize"
+        WindowStartupLocation="CenterScreen"
+        Style="{StaticResource ClassicWindow}"
+        UseLayoutRounding="True" SnapsToDevicePixels="True"
+        Closing="Window_Closing">
+  <DockPanel>
+
+    <Menu DockPanel.Dock="Top">
+      <MenuItem Uid="menu.file" Header="_File">
+        <MenuItem Uid="menu.startstop" Header="_Start / stop monitoring" Click="StartStopButton_Click"/>
+        <MenuItem Uid="menu.pauseresume" Header="_Pause / resume monitoring" Click="PauseResumeButton_Click"/>
+        <MenuItem Uid="menu.hide" Header="_Hide to system tray" Click="MenuHide_Click"/>
+        <Separator/>
+        <MenuItem Uid="menu.exit" Header="E_xit completely" Click="MenuExit_Click"/>
+      </MenuItem>
+      <MenuItem Uid="menu.help" Header="_Help">
+        <MenuItem Uid="menu.about" Header="_About" Click="MenuAbout_Click"/>
+      </MenuItem>
+    </Menu>
+
+    <StatusBar DockPanel.Dock="Bottom">
+      <StatusBarItem>
+        <StackPanel Orientation="Horizontal">
+          <Ellipse x:Name="StatusDot" Width="10" Height="10" Fill="Gray" Stroke="Black" StrokeThickness="1" VerticalAlignment="Center" Margin="0,0,6,0"/>
+          <TextBlock x:Name="StatusLabel" Text="Stopped" VerticalAlignment="Center"/>
+        </StackPanel>
+      </StatusBarItem>
+      <Separator/>
+      <StatusBarItem>
+        <TextBlock Uid="footer" x:Name="FooterText" Text="Local Windows monitoring" Foreground="{DynamicResource MutedBrush}"/>
+      </StatusBarItem>
+    </StatusBar>
+
+    <Grid Margin="8">
+      <TabControl x:Name="MainTabs" TabStripPlacement="Top">
+
+        <!-- Separador 1: Monitorização -->
+        <TabItem Uid="tab.mon" Header="Monitoring">
+          <Grid Margin="8">
+            <Grid.RowDefinitions>
+              <RowDefinition Height="Auto"/>
+              <RowDefinition Height="8"/>
+              <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+          <GroupBox Uid="g.status" Grid.Row="0" Header="Status" Padding="8">
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+              </Grid.ColumnDefinitions>
+              <StackPanel VerticalAlignment="Center">
+                <TextBlock x:Name="MainStateText" Text="Ready to start" FontSize="15" FontWeight="Bold"/>
+                <TextBlock x:Name="SubStateText" Text="Start monitoring to detect usage limits and reset time."
+                           TextWrapping="Wrap" Margin="0,4,12,0"/>
+              </StackPanel>
+              <StackPanel Grid.Column="1" HorizontalAlignment="Right">
+                <TextBlock Uid="l.reset" Text="Time until reset:" HorizontalAlignment="Right" Margin="0,0,0,3"/>
+                <Border Background="{DynamicResource AppBgBrush}" BorderBrush="{DynamicResource BorderBrushX}"
+                        BorderThickness="1" Padding="10,2">
+                  <TextBlock x:Name="CountdownText" Text="--:--:--" FontFamily="Consolas" FontSize="24"
+                             Foreground="Lime" HorizontalAlignment="Center"/>
+                </Border>
+                <TextBlock x:Name="ResetTimeText" Text="Not detected yet" HorizontalAlignment="Right"
+                           Foreground="{DynamicResource {x:Static SystemColors.GrayTextBrushKey}}" Margin="0,3,0,0"/>
+              </StackPanel>
+            </Grid>
+          </GroupBox>
+
+            <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="250"/>
+              <ColumnDefinition Width="8"/>
+              <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <GroupBox Uid="g.controls" Grid.Column="0" Header="Controls" Padding="8">
+              <StackPanel>
+                <Button x:Name="StartStopButton" Style="{StaticResource AccentButton}" Content="Start monitoring" Height="28"
+                        Click="StartStopButton_Click"/>
+                <Button x:Name="PauseButton" Content="Pause monitoring" Height="24" Margin="0,6,0,0" IsEnabled="False" Click="PauseResumeButton_Click"/>
+                <Button x:Name="StopAllButton" Uid="b.stopall" Content="Stop all automatic actions" Height="24" Margin="0,6,0,0" Click="StopAllButton_Click"/>
+                <CheckBox Uid="c.autoclick" x:Name="AutoClickCheck" Content="Automatic clicking" IsChecked="True" Margin="0,12,0,12" Checked="ControlOption_Changed" Unchecked="ControlOption_Changed"/>
+                <TextBlock Uid="l.interval" Text="Check interval:" Margin="0,0,0,3"/>
+                <ComboBox x:Name="IntervalCombo" SelectedIndex="1">
+                  <ComboBoxItem Content="30 seconds" Tag="30"/>
+                  <ComboBoxItem Content="60 seconds" Tag="60"/>
+                  <ComboBoxItem Content="90 seconds" Tag="90"/>
+                  <ComboBoxItem Content="120 seconds" Tag="120"/>
+                </ComboBox>
+                <TextBlock Uid="l.delay" Text="Delay after reset:" Margin="0,10,0,3"/>
+                <ComboBox x:Name="BufferCombo" SelectedIndex="2">
+                  <ComboBoxItem Content="No delay" Tag="0"/>
+                  <ComboBoxItem Content="15 seconds" Tag="15"/>
+                  <ComboBoxItem Content="30 seconds" Tag="30"/>
+                  <ComboBoxItem Content="60 seconds" Tag="60"/>
+                </ComboBox>
+                <TextBlock Uid="t.safeclicks" Text="Clicks are only sent to Claude’s safe resume buttons."
+                           Foreground="{DynamicResource {x:Static SystemColors.GrayTextBrushKey}}" TextWrapping="Wrap" Margin="0,14,0,0"/>
+              </StackPanel>
+            </GroupBox>
+
+            <GroupBox Uid="g.recent" Grid.Column="2" Header="Recent activity" Padding="8">
+              <Grid>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="Auto"/>
+                  <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                  <TextBlock Uid="l.checks" Text="Checks:" VerticalAlignment="Center"/>
+                  <TextBlock x:Name="ChecksValue" Text="0" FontWeight="Bold" VerticalAlignment="Center" Margin="4,0,24,0"/>
+                  <TextBlock Uid="l.clicks" Text="Clicks:" VerticalAlignment="Center"/>
+                  <TextBlock x:Name="ClicksValue" Text="0" FontWeight="Bold" VerticalAlignment="Center" Margin="4,0,0,0"/>
+                </StackPanel>
+                <ListBox x:Name="LogList" Grid.Row="1" FontFamily="Consolas" FontSize="11"
+                         ScrollViewer.VerticalScrollBarVisibility="Auto"
+                         ScrollViewer.HorizontalScrollBarVisibility="Auto"/>
+              </Grid>
+            </GroupBox>
+            </Grid>
+          </Grid>
+        </TabItem>
+
+        <!-- Separador 2: Escrever automaticamente -->
+        <TabItem Uid="tab.write" Header="Auto Write">
+          <Grid Margin="8">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="1.1*"/>
+              <ColumnDefinition Width="8"/>
+              <ColumnDefinition Width="1*"/>
+            </Grid.ColumnDefinitions>
+
+            <GroupBox Uid="g.new" Grid.Column="0" Header="New message" Padding="8">
+              <Grid>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="Auto"/>
+                  <RowDefinition Height="*"/>
+                  <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <TextBlock Uid="t.compose" Text="Write here; the message is queued and sent when Claude is available and no usage limit is visible."
+                           TextWrapping="Wrap" Margin="0,0,0,8"/>
+                <TextBox x:Name="ComposeTextBox" Grid.Row="1" AcceptsReturn="True" TextWrapping="Wrap"
+                         VerticalScrollBarVisibility="Auto" MinHeight="120" Padding="3"/>
+                <StackPanel Grid.Row="2" Margin="0,8,0,0">
+                  <StackPanel Orientation="Horizontal">
+                    <Button Uid="b.attach" Content="Attach files..." Width="100" Height="24" Click="AttachFilesButton_Click" Margin="0,0,6,0"/>
+                    <Button Uid="b.add" Content="Add to queue" Width="100" Height="24" Click="AddQueueButton_Click"/>
+                  </StackPanel>
+                  <TextBlock x:Name="SelectedFilesText" Text="No files attached to this message."
+                             Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap" Margin="0,8,0,0"/>
+                  <CheckBox Uid="c.autosend" x:Name="AutoSendQueueCheck" Content="Automatically send when Claude is available"
+                            IsChecked="True" Margin="0,10,0,0" Checked="ControlOption_Changed" Unchecked="ControlOption_Changed"/>
+                </StackPanel>
+              </Grid>
+            </GroupBox>
+
+            <GroupBox Uid="g.queue" Grid.Column="2" Header="Message queue" Padding="8">
+              <Grid>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="Auto"/>
+                  <RowDefinition Height="*"/>
+                  <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <TextBlock x:Name="QueueCountText" Text="0 messages" Margin="0,0,0,6"/>
+                <ListView x:Name="QueueList" Grid.Row="1" SelectionMode="Single">
+                  <ListView.View>
+                    <GridView>
+                      <GridViewColumn Header="Message" Width="150" DisplayMemberBinding="{Binding Preview}"/>
+                      <GridViewColumn Header="Details" Width="110" DisplayMemberBinding="{Binding Detail}"/>
+                      <GridViewColumn Header="Status" Width="120" DisplayMemberBinding="{Binding StatusDisplay}"/>
+                    </GridView>
+                  </ListView.View>
+                </ListView>
+                <StackPanel Grid.Row="2" Margin="0,8,0,0">
+                  <WrapPanel>
+                    <Button Uid="b.up" Content="Move up" Width="70" Height="24" Click="MoveQueueUpButton_Click" Margin="0,0,4,4"/>
+                    <Button Uid="b.down" Content="Move down" Width="70" Height="24" Click="MoveQueueDownButton_Click" Margin="0,0,4,4"/>
+                    <Button Uid="b.remove" Content="Remove" Width="60" Height="24" Click="RemoveQueueButton_Click" Margin="0,0,4,4"/>
+                    <Button Uid="b.clearsent" Content="Clear sent" Width="70" Height="24" Click="ClearSentButton_Click" Margin="0,0,0,4"/>
+                  </WrapPanel>
+                  <WrapPanel>
+                    <Button Uid="b.sendnow" Content="Send now" Width="70" Height="24" Click="SendNowButton_Click" Margin="0,0,4,4"/>
+                    <Button Uid="b.marksent" Content="Mark as sent" Width="80" Height="24" Click="MarkSentButton_Click" Margin="0,0,4,4"/>
+                    <Button Uid="b.requeue" Content="Re-queue" Width="70" Height="24" Click="RequeueButton_Click" Margin="0,0,0,4"/>
+                  </WrapPanel>
+                  <TextBlock Uid="t.queuenote" Text="The queue and its attachments are saved locally and restored after a restart. A send whose result is uncertain is never repeated automatically: confirm it with Mark as sent or Re-queue."
+                             Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap" Margin="0,4,0,0"/>
+                </StackPanel>
+              </Grid>
+            </GroupBox>
+          </Grid>
+        </TabItem>
+
+        <!-- Separador 3: History -->
+        <TabItem Uid="tab.hist" Header="History">
+          <Grid Margin="8">
+            <Grid.RowDefinitions>
+              <RowDefinition Height="Auto"/>
+              <RowDefinition Height="*"/>
+              <RowDefinition Height="8"/>
+              <RowDefinition Height="140"/>
+              <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <WrapPanel Grid.Row="0" Margin="0,0,0,8">
+              <TextBlock Uid="l.search" Text="Search:" VerticalAlignment="Center" Margin="0,0,4,0"/>
+              <TextBox x:Name="HistorySearchBox" Width="190" Margin="0,0,10,0" TextChanged="HistoryFilter_Changed"/>
+              <TextBlock Uid="l.event" Text="Event:" VerticalAlignment="Center" Margin="0,0,4,0"/>
+              <ComboBox x:Name="HistoryEventCombo" Width="110" Margin="0,0,10,0" SelectedIndex="0" SelectionChanged="HistoryFilter_Changed">
+                <ComboBoxItem Uid="e.all" Content="All" Tag=""/>
+                <ComboBoxItem Uid="e.Queued" Content="Queued" Tag="Queued"/>
+                <ComboBoxItem Uid="e.SendAttempt" Content="Send attempt" Tag="SendAttempt"/>
+                <ComboBoxItem Uid="e.Sent" Content="Sent" Tag="Sent"/>
+                <ComboBoxItem Uid="e.Error" Content="Error" Tag="Error"/>
+                <ComboBoxItem Uid="e.Uncertain" Content="Uncertain" Tag="Uncertain"/>
+                <ComboBoxItem Uid="e.Resolved" Content="Resolved" Tag="Resolved"/>
+                <ComboBoxItem Uid="e.Removed" Content="Removed" Tag="Removed"/>
+                <ComboBoxItem Uid="e.Pending" Content="Pending" Tag="Pending"/>
+              </ComboBox>
+              <TextBlock Uid="l.origin" Text="Origin:" VerticalAlignment="Center" Margin="0,0,4,0"/>
+              <ComboBox x:Name="HistoryOriginCombo" Width="90" Margin="0,0,10,0" SelectedIndex="0" SelectionChanged="HistoryFilter_Changed">
+                <ComboBoxItem Uid="e.all" Content="All" Tag=""/>
+                <ComboBoxItem Uid="o.Manual" Content="Manual" Tag="Manual"/>
+                <ComboBoxItem Uid="o.Auto" Content="Automatic" Tag="Auto"/>
+              </ComboBox>
+              <TextBlock Uid="l.period" Text="Period:" VerticalAlignment="Center" Margin="0,0,4,0"/>
+              <ComboBox x:Name="HistoryPeriodCombo" Width="100" SelectedIndex="0" SelectionChanged="HistoryFilter_Changed">
+                <ComboBoxItem Uid="p.all" Content="All time" Tag="0"/>
+                <ComboBoxItem Uid="p.today" Content="Today" Tag="1"/>
+                <ComboBoxItem Uid="p.7" Content="Last 7 days" Tag="7"/>
+                <ComboBoxItem Uid="p.30" Content="Last 30 days" Tag="30"/>
+              </ComboBox>
+            </WrapPanel>
+            <ListView x:Name="HistoryList" Grid.Row="1" SelectionMode="Single" SelectionChanged="HistoryList_SelectionChanged">
+              <ListView.View>
+                <GridView>
+                  <GridViewColumn Header="Date / time" Width="130" DisplayMemberBinding="{Binding Time}"/>
+                  <GridViewColumn Header="Message" Width="70" DisplayMemberBinding="{Binding ShortId}"/>
+                  <GridViewColumn Header="Event" Width="85" DisplayMemberBinding="{Binding EventDisplay}"/>
+                  <GridViewColumn Header="Origin" Width="60" DisplayMemberBinding="{Binding OriginDisplay}"/>
+                  <GridViewColumn Header="Try" Width="35" DisplayMemberBinding="{Binding Attempt}"/>
+                  <GridViewColumn Header="Result" Width="110" DisplayMemberBinding="{Binding ResultDisplay}"/>
+                  <GridViewColumn Header="Text / details" Width="300" DisplayMemberBinding="{Binding Preview}"/>
+                </GridView>
+              </ListView.View>
+            </ListView>
+            <TextBox x:Name="HistoryDetailBox" Grid.Row="3" IsReadOnly="True" TextWrapping="Wrap" AcceptsReturn="True"
+                     VerticalScrollBarVisibility="Auto" Padding="3"/>
+            <StackPanel Grid.Row="4" Orientation="Horizontal" Margin="0,8,0,0">
+              <Button Uid="b.refresh" Content="Refresh" Width="80" Height="24" Click="HistoryRefresh_Click" Margin="0,0,6,0"/>
+              <Button Uid="b.export" Content="Export CSV..." Width="90" Height="24" Click="HistoryExport_Click" Margin="0,0,6,0"/>
+              <Button Uid="b.clearhist" Content="Clear history" Width="90" Height="24" Click="HistoryClear_Click" Margin="0,0,12,0"/>
+              <TextBlock x:Name="HistoryCountText" VerticalAlignment="Center" Foreground="{DynamicResource MutedBrush}"/>
+            </StackPanel>
+          </Grid>
+        </TabItem>
+
+        <!-- Separador 4: Statistics -->
+        <TabItem Uid="tab.stats" Header="Statistics">
+          <Grid Margin="8">
+            <Grid.RowDefinitions>
+              <RowDefinition Height="*"/>
+              <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <ListView x:Name="StatsList">
+              <ListView.View>
+                <GridView>
+                  <GridViewColumn Header="Metric" Width="300" DisplayMemberBinding="{Binding Key}"/>
+                  <GridViewColumn Header="Value" Width="200" DisplayMemberBinding="{Binding Value}"/>
+                </GridView>
+              </ListView.View>
+            </ListView>
+            <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,8,0,0">
+              <Button Uid="b.refresh" Content="Refresh" Width="80" Height="24" Click="StatsRefresh_Click"/>
+              <TextBlock Uid="t.stats" Text="Computed locally from the history and the queue." VerticalAlignment="Center" Margin="12,0,0,0" Foreground="{DynamicResource MutedBrush}"/>
+            </StackPanel>
+          </Grid>
+        </TabItem>
+
+        <!-- Separador 5: Templates -->
+        <TabItem Uid="tab.tpl" Header="Templates">
+          <Grid Margin="8">
+            <Grid.RowDefinitions>
+              <RowDefinition Height="Auto"/>
+              <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="1*"/>
+              <ColumnDefinition Width="8"/>
+              <ColumnDefinition Width="1.3*"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Uid="t.tplhelp" Grid.ColumnSpan="3" TextWrapping="Wrap" Margin="2,0,2,10"
+                       Foreground="{DynamicResource MutedBrush}"
+                       Text="Save messages you use often and reuse them in one click."/>
+            <GroupBox Uid="g.saved" Grid.Row="1" Header="Saved templates" Padding="8">
+              <Grid>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="*"/>
+                  <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <ListView x:Name="TemplateList" SelectionMode="Single" SelectionChanged="TemplateList_SelectionChanged">
+                  <ListView.View>
+                    <GridView>
+                      <GridViewColumn Header="Name" Width="110" DisplayMemberBinding="{Binding Name}"/>
+                      <GridViewColumn Header="Text" Width="170" DisplayMemberBinding="{Binding Preview}"/>
+                    </GridView>
+                  </ListView.View>
+                </ListView>
+                <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,8,0,0">
+                  <Button Uid="b.new" Content="New" Width="60" Height="24" Click="TemplateNew_Click" Margin="0,0,6,0"/>
+                  <Button Uid="b.delete" Content="Delete" Width="60" Height="24" Click="TemplateDelete_Click"/>
+                </StackPanel>
+              </Grid>
+            </GroupBox>
+            <GroupBox Uid="g.tpl" Grid.Row="1" Grid.Column="2" Header="Template" Padding="8">
+              <Grid>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="Auto"/>
+                  <RowDefinition Height="Auto"/>
+                  <RowDefinition Height="*"/>
+                  <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <TextBlock Uid="l.name" Text="Name:" Margin="0,0,0,3"/>
+                <TextBox x:Name="TemplateNameBox" Grid.Row="1" Margin="0,0,0,8"/>
+                <TextBox x:Name="TemplateTextBox" Grid.Row="2" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" Padding="3"/>
+                <WrapPanel Grid.Row="3" Margin="0,8,0,0">
+                  <Button Uid="b.savetpl" Content="Save template" Width="95" Height="24" Click="TemplateSave_Click" Margin="0,0,6,4"/>
+                  <Button Uid="b.usetpl" Content="Use in Auto Write" Width="115" Height="24" Click="TemplateUse_Click" Margin="0,0,6,4"/>
+                  <Button Uid="b.add" Content="Add to queue" Width="95" Height="24" Click="TemplateQueue_Click" Margin="0,0,0,4"/>
+                </WrapPanel>
+              </Grid>
+            </GroupBox>
+          </Grid>
+        </TabItem>
+
+        <!-- Separador 6: Settings -->
+        <TabItem Uid="tab.set" Header="Settings">
+          <ScrollViewer VerticalScrollBarVisibility="Auto">
+          <Grid Margin="8">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*"/>
+              <ColumnDefinition Width="8"/>
+              <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+              <RowDefinition Height="Auto"/>
+              <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <StackPanel Grid.Column="0" VerticalAlignment="Top">
+              <GroupBox Uid="g.lang" Header="Language" Padding="8">
+                <StackPanel>
+                  <TextBlock Uid="l.lang" x:Name="LanguageLabelText" Text="Application language" Margin="0,0,0,4"/>
+                  <ComboBox x:Name="LanguageCombo" SelectionChanged="LanguageCombo_SelectionChanged"/>
+                  <TextBlock Uid="t.langhint" x:Name="LanguageHintText" Text="The language is applied immediately and saved for the next launch."
+                             Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap" Margin="0,6,0,0"/>
+                </StackPanel>
+              </GroupBox>
+              <GroupBox Uid="g.appear" Header="Appearance" Padding="8" Margin="0,8,0,0">
+                <StackPanel>
+                  <StackPanel Orientation="Horizontal">
+                    <Button Uid="b.themes" x:Name="ThemesButton" Content="Themes ▾" Width="110" Height="24" Click="ThemesButton_Click"/>
+                    <TextBlock x:Name="ThemeCurrentText" Text="Current: Black" VerticalAlignment="Center" Margin="10,0,0,0"/>
+                  </StackPanel>
+                </StackPanel>
+              </GroupBox>
+              <GroupBox Uid="g.startup" Header="Startup &amp; Background" Padding="8" Margin="0,8,0,0">
+                <StackPanel>
+                  <CheckBox Uid="c.startapp" x:Name="StartupCheck" Content="Start with Windows"
+                            Checked="StartupCheck_Changed" Unchecked="StartupCheck_Changed"/>
+                  <TextBlock x:Name="StartupStatusText" Text="Disabled" Margin="20,2,0,0" Foreground="{DynamicResource MutedBrush}"/>
+                  <TextBlock Uid="t.startnote" Text="Starts minimized in the system tray and resumes monitoring if it was active."
+                             Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap" Margin="20,2,0,0"/>
+                  <CheckBox Uid="c.startclaude" x:Name="ClaudeStartupCheck" Content="Start Claude Desktop with Windows" Margin="0,12,0,0"
+                            Checked="ClaudeStartupCheck_Changed" Unchecked="ClaudeStartupCheck_Changed"/>
+                  <TextBlock x:Name="ClaudeStartupStatusText" Text="Disabled" Margin="20,2,0,0" Foreground="{DynamicResource MutedBrush}"/>
+                  <CheckBox Uid="c.minclaude" x:Name="MinimizeClaudeCheck" Content="Minimize the Claude window after it starts" Margin="20,6,0,0"
+                            Checked="MinimizeClaudeCheck_Changed" Unchecked="MinimizeClaudeCheck_Changed"/>
+                  <TextBlock Uid="t.startnote2" Text="Uses the normal Windows startup entry for your user. No Claude files are modified. The two options are independent and can be removed at any time."
+                             Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap" Margin="0,8,0,0"/>
+                </StackPanel>
+              </GroupBox>
+            </StackPanel>
+            <StackPanel Grid.Column="2" VerticalAlignment="Top">
+              <GroupBox Uid="g.notif" Header="Windows notifications" Padding="8">
+                <StackPanel>
+                  <CheckBox Uid="c.n1" x:Name="NotifyLimitCheck" Content="Usage limit restored" Checked="NotifyOption_Changed" Unchecked="NotifyOption_Changed"/>
+                  <CheckBox Uid="c.n2" x:Name="NotifySentCheck" Content="Message sent" Margin="0,4,0,0" Checked="NotifyOption_Changed" Unchecked="NotifyOption_Changed"/>
+                  <CheckBox Uid="c.n3" x:Name="NotifyFinishedCheck" Content="Response finished" Margin="0,4,0,0" Checked="NotifyOption_Changed" Unchecked="NotifyOption_Changed"/>
+                  <CheckBox Uid="c.n4" x:Name="NotifyErrorCheck" Content="Error" Margin="0,4,0,0" Checked="NotifyOption_Changed" Unchecked="NotifyOption_Changed"/>
+                </StackPanel>
+              </GroupBox>
+              <GroupBox Uid="g.hk" Header="Global shortcuts" Padding="8" Margin="0,8,0,0">
+                <StackPanel>
+                  <Grid>
+                    <Grid.ColumnDefinitions>
+                      <ColumnDefinition Width="150"/>
+                      <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                      <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+                      <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <TextBlock Uid="b.pause" Text="Pause monitoring" VerticalAlignment="Center" Margin="0,0,0,4"/>
+                    <TextBox x:Name="HkPauseBox" Grid.Column="1" Tag="Pause" IsReadOnly="True" Margin="0,0,0,4" PreviewKeyDown="HotkeyBox_PreviewKeyDown"/>
+                    <TextBlock Uid="b.resume" Grid.Row="1" Text="Resume monitoring" VerticalAlignment="Center" Margin="0,0,0,4"/>
+                    <TextBox x:Name="HkResumeBox" Grid.Row="1" Grid.Column="1" Tag="Resume" IsReadOnly="True" Margin="0,0,0,4" PreviewKeyDown="HotkeyBox_PreviewKeyDown"/>
+                    <TextBlock Uid="hk.window" Grid.Row="2" Text="Show / hide window" VerticalAlignment="Center" Margin="0,0,0,4"/>
+                    <TextBox x:Name="HkWindowBox" Grid.Row="2" Grid.Column="1" Tag="ToggleWindow" IsReadOnly="True" Margin="0,0,0,4" PreviewKeyDown="HotkeyBox_PreviewKeyDown"/>
+                    <TextBlock Uid="hk.auto" Grid.Row="3" Text="Toggle automatic sending" VerticalAlignment="Center" Margin="0,0,0,4"/>
+                    <TextBox x:Name="HkAutoSendBox" Grid.Row="3" Grid.Column="1" Tag="ToggleAutoSend" IsReadOnly="True" Margin="0,0,0,4" PreviewKeyDown="HotkeyBox_PreviewKeyDown"/>
+                    <TextBlock Uid="b.stopall" Grid.Row="4" Text="Stop all automatic actions" VerticalAlignment="Center"/>
+                    <TextBox x:Name="HkStopBox" Grid.Row="4" Grid.Column="1" Tag="StopAll" IsReadOnly="True" PreviewKeyDown="HotkeyBox_PreviewKeyDown"/>
+                  </Grid>
+                  <TextBlock Uid="t.hkhelp" Text="Click a field and press the new combination (at least two of Ctrl, Alt, Shift)."
+                             Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap" Margin="0,8,0,0"/>
+                  <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                    <Button Uid="b.applyhk" Content="Apply shortcuts" Width="105" Height="24" Click="HotkeysApply_Click" Margin="0,0,6,0"/>
+                    <Button Uid="b.defaults" Content="Defaults" Width="70" Height="24" Click="HotkeysDefaults_Click"/>
+                  </StackPanel>
+                  <TextBlock x:Name="HotkeyFeedbackText" TextWrapping="Wrap" Margin="0,6,0,0" Foreground="{DynamicResource MutedBrush}"/>
+                </StackPanel>
+              </GroupBox>
+            </StackPanel>
+            <TextBlock x:Name="SettingsFeedbackText" Grid.Row="1" Grid.ColumnSpan="3" Foreground="#2E9E5B" Margin="2,10,0,0" VerticalAlignment="Top"/>
+          </Grid>
+          </ScrollViewer>
+        </TabItem>
+
+        <!-- Separador 7: About -->
+        <TabItem Uid="tab.about" Header="About">
+          <TabItem.Resources>
+            <SolidColorBrush x:Key="BrandGreen" Color="#00B050"/>
+          </TabItem.Resources>
+          <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="24,28,24,24" MaxWidth="540" HorizontalAlignment="Center">
+
+              <!-- Cabeçalho -->
+              <Image Source="/Assets/logo.png" Width="88" Height="88" HorizontalAlignment="Center"
+                     RenderOptions.BitmapScalingMode="HighQuality"/>
+              <TextBlock x:Name="AboutNameText" Text="Claude Auto Continue" FontSize="24" FontWeight="SemiBold"
+                         HorizontalAlignment="Center" Margin="0,14,0,0"/>
+              <TextBlock x:Name="AboutTaglineText" Uid="a.tag" Text="Automatic resume and message queue" FontSize="13"
+                         Foreground="{DynamicResource MutedBrush}" HorizontalAlignment="Center" TextAlignment="Center"
+                         TextWrapping="Wrap" Margin="0,4,0,0"/>
+              <Border BorderBrush="{StaticResource BrandGreen}" BorderThickness="1" CornerRadius="11" Padding="12,2"
+                      HorizontalAlignment="Center" Margin="0,12,0,0">
+                <TextBlock x:Name="AboutVersionText" Foreground="{StaticResource BrandGreen}" FontWeight="SemiBold" Text="Version"/>
+              </Border>
+              <Rectangle Width="36" Height="3" RadiusX="1.5" RadiusY="1.5" Fill="{StaticResource BrandGreen}"
+                         HorizontalAlignment="Center" Margin="0,22,0,18"/>
+              <TextBlock Uid="a.desc" Text="Local monitoring and message queue." TextWrapping="Wrap" TextAlignment="Center"
+                         Foreground="{DynamicResource MutedBrush}" Margin="8,0,8,26"/>
+
+              <!-- Funcionalidades -->
+                <Grid Margin="0,0,0,16">
+                  <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                  <Border Width="40" Height="40" CornerRadius="10" BorderThickness="1" BorderBrush="{StaticResource BrandGreen}" VerticalAlignment="Top">
+                    <Viewbox Width="22" Height="22">
+                      <Canvas Width="24" Height="24">
+                        <Path Data="M2,12 L7,12 L10,5 L14,19 L17,12 L22,12" Stroke="{StaticResource BrandGreen}" StrokeThickness="1.8"
+                              StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+                      </Canvas>
+                    </Viewbox>
+                  </Border>
+                  <StackPanel Grid.Column="1" Margin="16,1,0,0">
+                    <TextBlock Uid="a.f1t" Text="Smart monitoring" FontWeight="SemiBold" FontSize="14"/>
+                    <TextBlock Uid="a.f1d" Text="Detects usage limits." TextWrapping="Wrap" Margin="0,3,0,0" Foreground="{DynamicResource MutedBrush}"/>
+                  </StackPanel>
+                </Grid>
+                <Grid Margin="0,0,0,16">
+                  <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                  <Border Width="40" Height="40" CornerRadius="10" BorderThickness="1" BorderBrush="{StaticResource BrandGreen}" VerticalAlignment="Top">
+                    <Viewbox Width="22" Height="22">
+                      <Canvas Width="24" Height="24">
+                        <Path Data="M4,6 L20,6 M4,12 L20,12 M4,18 L14,18" Stroke="{StaticResource BrandGreen}" StrokeThickness="1.8"
+                              StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+                      </Canvas>
+                    </Viewbox>
+                  </Border>
+                  <StackPanel Grid.Column="1" Margin="16,1,0,0">
+                    <TextBlock Uid="a.f2t" Text="Message queue" FontWeight="SemiBold" FontSize="14"/>
+                    <TextBlock Uid="a.f2d" Text="Write messages." TextWrapping="Wrap" Margin="0,3,0,0" Foreground="{DynamicResource MutedBrush}"/>
+                  </StackPanel>
+                </Grid>
+                <Grid Margin="0,0,0,16">
+                  <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                  <Border Width="40" Height="40" CornerRadius="10" BorderThickness="1" BorderBrush="{StaticResource BrandGreen}" VerticalAlignment="Top">
+                    <Viewbox Width="22" Height="22">
+                      <Canvas Width="24" Height="24">
+                        <Path Data="M12,3 L20,6 L20,12 C20,17 16,20 12,21 C8,20 4,17 4,12 L4,6 Z M8.5,12 L11,14.5 L15.5,9.5" Stroke="{StaticResource BrandGreen}" StrokeThickness="1.8"
+                              StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+                      </Canvas>
+                    </Viewbox>
+                  </Border>
+                  <StackPanel Grid.Column="1" Margin="16,1,0,0">
+                    <TextBlock Uid="a.f3t" Text="Duplicate protection" FontWeight="SemiBold" FontSize="14"/>
+                    <TextBlock Uid="a.f3d" Text="No automatic repeats." TextWrapping="Wrap" Margin="0,3,0,0" Foreground="{DynamicResource MutedBrush}"/>
+                  </StackPanel>
+                </Grid>
+                <Grid Margin="0,0,0,0">
+                  <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                  <Border Width="40" Height="40" CornerRadius="10" BorderThickness="1" BorderBrush="{StaticResource BrandGreen}" VerticalAlignment="Top">
+                    <Viewbox Width="22" Height="22">
+                      <Canvas Width="24" Height="24">
+                        <Path Data="M4,5 L20,5 L20,16 L4,16 Z M9,20 L15,20 M12,16 L12,20" Stroke="{StaticResource BrandGreen}" StrokeThickness="1.8"
+                              StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+                      </Canvas>
+                    </Viewbox>
+                  </Border>
+                  <StackPanel Grid.Column="1" Margin="16,1,0,0">
+                    <TextBlock Uid="a.f4t" Text="100% local" FontWeight="SemiBold" FontSize="14"/>
+                    <TextBlock Uid="a.f4d" Text="Everything stays on this PC." TextWrapping="Wrap" Margin="0,3,0,0" Foreground="{DynamicResource MutedBrush}"/>
+                  </StackPanel>
+                </Grid>
+
+              <Rectangle Height="1" Fill="{DynamicResource BorderBrushX}" Margin="0,26,0,18"/>
+
+              <!-- Pastas e ficheiros -->
+              <TextBlock Uid="a.data" Text="Local data folder" FontSize="12" Foreground="{DynamicResource MutedBrush}" Margin="0,0,0,5"/>
+              <Grid>
+                <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                <TextBox x:Name="AboutDataPathText" IsReadOnly="True" VerticalContentAlignment="Center" Padding="8,5"/>
+                <Button Uid="b.opendata" Grid.Column="1" Content="Open data folder" Margin="8,0,0,0" Padding="10,0" Height="28" Click="OpenDataFolder_Click"/>
+              </Grid>
+              <TextBlock Uid="a.log" Text="Monitoring log" FontSize="12" Foreground="{DynamicResource MutedBrush}" Margin="0,14,0,5"/>
+              <Grid>
+                <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                <TextBox x:Name="AboutLogPathText" IsReadOnly="True" VerticalContentAlignment="Center" Padding="8,5"/>
+                <Button Uid="b.openlog" Grid.Column="1" Content="Open log folder" Margin="8,0,0,0" Padding="10,0" Height="28" Click="OpenLogFolder_Click"/>
+              </Grid>
+
+              <!-- Rodapé -->
+              <TextBlock Uid="a.note" Text="Detection relies on accessibility elements." TextWrapping="Wrap" TextAlignment="Center"
+                         FontSize="12" Foreground="{DynamicResource MutedBrush}" Margin="8,26,8,0"/>
+              <TextBlock Uid="a.indep" Text="Independent project." TextWrapping="Wrap" TextAlignment="Center"
+                         FontSize="12" Foreground="{DynamicResource MutedBrush}" Opacity="0.75" Margin="8,6,8,0"/>
+            </StackPanel>
+          </ScrollViewer>
+        </TabItem>
+
+      </TabControl>
+    </Grid>
+  </DockPanel>
+</Window>

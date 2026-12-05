@@ -1,0 +1,366 @@
+Ficheiro
+Iniciar / parar monitorização
+Pausar / retomar monitorização
+Ocultar na bandeja do sistema
+Sair por completo
+Ajuda
+Sobre o {app}
+Monitorização
+Escrita automática
+Histórico
+Estatísticas
+Modelos
+Definições
+Sobre
+Parado
+A iniciar
+Em pausa
+A monitorizar
+Retoma acionada
+Limite detetado
+A enviar a fila
+Monitorização ativa
+Limite ativo
+A responder
+Disponível
+A procurar o Claude
+Erro
+Monitorização local do Windows
+Estado
+Pronto para iniciar
+Inicie a monitorização para detetar limites de utilização e a hora de reposição.
+Tempo até à reposição:
+Ainda não detetada
+Controlos
+Iniciar monitorização
+Parar monitorização
+Pausar monitorização
+Retomar monitorização
+Parar todas as ações automáticas
+Cliques automáticos
+Intervalo de verificação:
+Espera após a reposição:
+{0} segundos
+Sem espera
+Os cliques só são enviados para os botões de retoma seguros do Claude.
+Atividade recente
+Verificações:
+Cliques:
+A iniciar a monitorização
+Monitorização em pausa
+Monitorização retomada
+Monitorização parada
+Monitorização terminada
+Clique de retoma enviado
+Limite de utilização detetado
+A enviar mensagens da fila
+Novo limite detetado
+O Claude está a responder
+O Claude está disponível
+A procurar o Claude
+Hora de reposição atingida
+Verificar a cada {0} s • {1} s de espera após a reposição
+Pode iniciá-la novamente quando quiser.
+Não são feitas verificações, cliques nem envios até retomar.
+A verificar o Claude novamente.
+O Claude recebeu a ação. Confirme que a resposta foi retomada.
+A aguardar a reposição e o botão de retoma.
+O Claude não mostra limite nem está a responder. A retoma automática fica em pausa até surgir um novo limite.
+Monitorização automática reativada; a aguardar a reposição.
+Sem limite visível. A fila foi verificada: não há mensagens pendentes.
+Limite visível; ainda há atividade de resposta. A aguardar a reposição.
+Limite visível, sem resposta em curso. A aguardar a reposição.
+Resposta em curso
+Sem resposta em curso
+mensagens na fila
+fila verificada
+nenhum limite visível na interface
+O Claude Desktop não foi detetado.
+A aguardar o botão de retoma seguro.
+O processo terminou inesperadamente (código {0}).
+Nova mensagem
+Escreva aqui; a mensagem é colocada na fila e enviada quando o Claude estiver disponível e sem limite de utilização visível.
+Anexar ficheiros...
+Adicionar à fila
+Nenhum ficheiro anexado a esta mensagem.
+Enviar automaticamente quando o Claude estiver disponível
+Fila de mensagens
+{0} mensagens • {1} à espera
+ • {0} para confirmar
+Mensagem
+Detalhes
+Estado
+Subir
+Descer
+Remover
+Limpar enviadas
+Enviar agora
+Marcar como enviada
+Recolocar na fila
+A fila é guardada localmente e restaurada após reiniciar. Um envio com resultado incerto nunca é repetido automaticamente: confirme-o com Marcar como enviada ou Recolocar na fila.
+À espera
+A enviar
+Enviada
+Erro
+Incerta — confirmar
+(Só anexos)
+{0} ficheiro(s) • {1}
+Pesquisar:
+Evento:
+Origem:
+Período:
+Todos
+Em fila
+Tentativa de envio
+Enviada
+Erro
+Incerta
+Resolvida
+Removida
+Pendente
+Clique
+Limite
+Info
+Manual
+Automática
+Sempre
+Hoje
+Últimos 7 dias
+Últimos 30 dias
+Data / hora
+Tentativa
+Resultado
+Texto / detalhes
+Evento
+Origem
+Atualizar
+Exportar CSV...
+Limpar histórico
+{0} de {1} entradas
+ID da mensagem
+Detalhes
+Texto
+Anexos
+Todas as operações desta mensagem:
+tentativa {0}
+Clique enviado
+Enviada (confirmada pelo utilizador)
+Recolocada na fila
+Não enviada
+Iniciada
+Já confirmada anteriormente (não foi enviada de novo)
+Adicionada à fila (posição {0})
+O utilizador confirmou que a mensagem tinha sido enviada.
+O utilizador confirmou que a mensagem NÃO foi enviada e voltou a colocá-la na fila.
+Nova cópia de {0}
+Encontrada no registo de mensagens enviadas.
+Confirmado: a caixa de mensagem ficou vazia após o envio.
+O envio foi interrompido antes de poder ser confirmado.
+Mensagens em fila (total)
+Mensagens enviadas (total)
+Mensagens enviadas hoje
+Mensagens enviadas nos últimos 7 dias
+Enviadas automaticamente
+Enviadas manualmente (Enviar agora / confirmadas)
+Tentativas de envio
+Erros
+Resultados incertos
+Limites de utilização detetados
+Cliques de retoma enviados
+À espera na fila agora
+A aguardar confirmação agora
+Envios confirmados no registo de segurança
+Esta sessão: verificações / cliques
+Primeira atividade registada
+Última atividade registada
+Métrica
+Valor
+Calculado localmente a partir do histórico e da fila.
+Guarde as mensagens que usa com frequência (por exemplo «Continuar» ou um conjunto de instruções) e reutilize-as com um clique: carregue uma na Escrita automática para a editar, ou adicione-a diretamente à fila.
+Modelos guardados
+Nome
+Texto
+Novo
+Eliminar
+Modelo
+Nome:
+Guardar modelo
+Usar na Escrita automática
+Dê um nome ao modelo.
+Eliminar o modelo «{0}»?
+O modelo está vazio.
+Modelo adicionado à fila.
+Idioma
+Idioma da aplicação
+O idioma é aplicado imediatamente e guardado para a próxima abertura.
+Aspeto
+Temas ▾
+Atual: {0}
+Branco
+Preto
+Tema aplicado: {0}.
+Arranque e segundo plano
+Iniciar o {app} com o Windows
+Ativado
+Desativado
+Arranca minimizado na bandeja do sistema e retoma a monitorização se estava ativa.
+Iniciar o Claude Desktop com o Windows
+Minimizar a janela do Claude depois de iniciar
+Usa a entrada de arranque normal do Windows para o seu utilizador; nenhum ficheiro do Claude é alterado. As duas opções são independentes.
+Notificações do Windows
+Limite de utilização reposto
+Mensagem enviada
+Resposta terminada
+Erro
+Atalhos globais
+Mostrar / ocultar janela
+Alternar envio automático
+Clique num campo e prima a nova combinação (pelo menos dois de Ctrl, Alt, Shift).
+Aplicar atalhos
+Predefinições
+Preferência de idioma guardada.
+O {app} vai arrancar minimizado na bandeja quando iniciar sessão no Windows.
+O {app} deixa de arrancar com o Windows.
+O Claude Desktop vai arrancar com o Windows (minimizado se a opção abaixo estiver ativa).
+O Claude Desktop deixa de ser iniciado por esta aplicação ao iniciar sessão.
+A detetar o Claude Desktop…
+O Claude Desktop (versão da Microsoft Store) não foi encontrado neste PC, por isso não pode ser adicionado ao arranque do Windows.
+Atalhos aplicados.
+Prima «Aplicar atalhos» para guardar.
+Predefinições carregadas. Prima «Aplicar atalhos» para guardar.
+Os atalhos anteriores foram mantidos.
+Não foi possível registar alguns atalhos globais: {0}
+Atalho vazio.
+Use pelo menos dois modificadores (por exemplo Ctrl+Alt+Shift) para evitar conflitos com outras aplicações.
+{0} está reservado pelo Windows ou pelo Claude Desktop.
+Ctrl+Alt+letra/dígito é AltGr em muitos teclados. Adicione Shift.
+Já usado por outro atalho desta aplicação.
+Já em uso pelo Windows ou por outro programa.
+Retoma automática e fila de mensagens para o Claude Desktop
+Versão {0}
+Monitorização local e fila de mensagens para o Claude Desktop. As definições, a fila, os anexos e o histórico ficam guardados neste PC e não é usado nenhum serviço externo.
+Monitorização inteligente
+Deteta limites de utilização e a hora de reposição e clica por si nos botões de retoma seguros do Claude.
+Fila de mensagens
+Escreva mensagens e anexe ficheiros; são enviados automaticamente quando o Claude estiver disponível.
+Proteção contra duplicados
+Um envio que não possa ser confirmado nunca é repetido automaticamente.
+100% local
+Sem contas nem nuvem: tudo fica neste PC.
+Pasta de dados local
+Registo de monitorização
+Abrir pasta de dados
+Abrir pasta do registo
+A deteção depende dos elementos de acessibilidade expostos pelo Claude Desktop e pode precisar de nova validação após atualizações do Claude.
+Fila de mensagens
+Confirmar mensagem
+Possível duplicado
+Exportar histórico
+Limpar histórico
+Erro ao iniciar
+Definição de arranque
+Modelos
+Sobre
+Escreva uma mensagem ou anexe pelo menos um ficheiro.
+Não foi possível guardar os anexos localmente:\n{0}
+Só se podem remover mensagens ainda não enviadas ou com erro. Resolva primeiro as mensagens incertas (Marcar como enviada / Recolocar na fila).
+Selecione uma mensagem que esteja à espera de ser enviada.
+Já há um envio em curso. Tente novamente quando terminar.
+O ficheiro queue-sender.ps1 não foi encontrado.
+Selecione uma mensagem em estado de Erro ou Incerta.
+Esta mensagem está registada como já enviada. Colocar uma NOVA cópia na fila?
+Não foi possível copiar os anexos:\n{0}
+Não foi possível determinar se esta mensagem foi enviada para o Claude:\n\n{0}\n\nVerifique a conversa no Claude Desktop e escolha:\nSim = FOI enviada\nNão = NÃO foi enviada (voltar a colocá-la na fila)\nCancelar = decidir mais tarde
+({0} anexo(s))
+Selecione os ficheiros a anexar ao Claude
+{0} entradas exportadas.
+Eliminar todo o histórico? A fila e o registo de segurança das mensagens enviadas não são afetados.
+Motor de monitorização não encontrado:\n{0}
+Não foi possível iniciar a monitorização: {0}
+Não foi possível iniciar o envio: {0}
+O ficheiro da fila estava danificado; foi guardada uma cópia de segurança na pasta de dados.
+Não foi possível ler o ficheiro da fila. A gravação fica desativada até ele poder ser lido.
+Não foi possível guardar a fila neste momento (ficheiro ocupado); será tentado de novo.
+Não foi possível guardar as definições.
+Não foi possível guardar os modelos.
+Monitorização iniciada.
+Monitorização retomada automaticamente.
+PARAR TUDO: a parar todas as ações automáticas.
+Mensagem adicionada à fila.
+Envio manual iniciado.
+O motor de monitorização parou inesperadamente (código {0}).
+Claude: limite de utilização reposto
+O limite de utilização já não é apresentado. O Claude voltou a estar disponível.
+Claude: resposta terminada
+O Claude terminou de responder.
+Claude: mensagem enviada
+Uma mensagem da fila foi enviada.
+{app}: erro
+Não foi possível confirmar se uma mensagem foi enviada. Abra a aplicação para a confirmar.
+Abrir aplicação
+Mostrar estado do Claude
+em pausa
+a monitorizar
+parado
+Continua em execução na bandeja do sistema. Use o menu do ícone da bandeja para sair por completo.
+Todas as ações automáticas foram paradas.
+Envio automático: LIGADO
+Envio automático: DESLIGADO
+Estado do Claude
+Já há outro iniciador a arrancar o Claude Desktop.
+O Claude Desktop (Microsoft Store) não foi encontrado neste PC.
+O Claude Desktop já está em execução.
+O Claude Desktop está em execução.
+O Claude Desktop arrancou minimizado.
+O Claude Desktop não arrancou em 45 segundos.
+Cancelado.
+Não foi possível abrir a chave de arranque do Windows no registo.
+Não foi possível determinar o caminho do executável da aplicação.
+aberto
+não detetado
+sim
+não
+ativo
+nenhum visível
+mensagens pendentes
+sem mensagens pendentes
+Verificação n.º {0} | Claude: {1} | A responder: {2} | Limite: {3} | Reposição: {4} | Fila: {5}
+Ciclo: o limite de utilização foi detetado de novo; monitorização automática reativada.
+Limite detetado. Reposição prevista: {0}. A monitorizar…
+Monitor iniciado (verificar a cada {0} s, espera de {1} s).
+Monitorização pausada pelo utilizador. Sem verificações, cliques nem envios.
+Monitorização retomada pelo utilizador.
+Aviso: não foi possível ler a fila: {0}
+Fila: o Claude está livre e sem limite visível. A enviar a fila; a retoma automática fica suspensa até o limite voltar a aparecer.
+Fila verificada; não há mensagens pendentes para enviar.
+Erro: o ficheiro queue-sender.ps1 não foi encontrado.
+Clique bloqueado: o aviso de limite continua visível. A aguardar a reposição real.
+Tentativa de clique: ‘{0}’.
+Falhou: ‘{0}’ não aceitou a ação. A tentar o botão alternativo.
+Clique enviado para ‘{0}’. A verificar o estado…
+O aviso de limite desapareceu depois de clicar em ‘{0}’. Confirme no Claude se a resposta foi retomada.
+Envio automático: o motor da fila foi iniciado depois da retoma.
+O limite continua visível depois de clicar em ‘{0}’.
+Nenhum clique foi executado. Botões testados: {0}.
+Clique enviado, mas a retoma ainda não foi observada. A monitorização continua.
+Modo sem cliques: botões prontos ({0}), mas os cliques automáticos estão desligados.
+A hora de reposição passou, mas ainda não há um botão de retoma clicável. A continuar a verificar.
+O aviso desapareceu antes da janela de retoma. A monitorização continua com a hora de reposição guardada.
+Erro durante a verificação: {0}
+Já existe um envio em curso; esta instância termina sem enviar nada.
+O Claude Desktop não está aberto.
+A iniciar o envio da fila (origem: {0}).
+A mensagem {0} já constava como enviada; não foi enviada de novo.
+Mensagem {0} enviada.
+A mensagem {0} falhou: envio INCERTO ({1}). Não será repetida automaticamente.
+A mensagem {0} falhou: {1}. Não será repetida automaticamente.
+Processamento da fila terminado.
+Erro: {0}
+Atalho inválido: use uma tecla principal juntamente com os modificadores.
+Não foi possível anexar os ficheiros no Claude (botão, menu ou janela de ficheiros não encontrados).
+Não foi possível encontrar a janela ou a caixa de mensagem do Claude.
+Não foi possível obter o bloqueio da fila.
+Um ou mais ficheiros anexados já não existem.
+O texto não foi colado na caixa de mensagem; nada foi enviado.
+Não foi possível confirmar se a mensagem foi enviada; não será repetida, para evitar duplicados.
+Projeto independente — sem qualquer afiliação à Anthropic.

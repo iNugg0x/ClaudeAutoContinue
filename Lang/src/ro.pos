@@ -1,0 +1,366 @@
+Fișier
+Pornește / oprește monitorizarea
+Pune pe pauză / reia monitorizarea
+Ascunde în zona de notificare
+Ieși complet
+Ajutor
+Despre {app}
+Monitorizare
+Scriere automată
+Istoric
+Statistici
+Șabloane
+Setări
+Despre
+Oprit
+Se pornește
+În pauză
+Se monitorizează
+Reluare declanșată
+Limită detectată
+Se trimite coada
+Monitorizare activă
+Limită activă
+Răspunde
+Disponibil
+Se caută Claude
+Eroare
+Monitorizare locală Windows
+Stare
+Gata de pornire
+Pornește monitorizarea pentru a detecta limitele de utilizare și ora de resetare.
+Timp până la resetare:
+Încă nedetectată
+Comenzi
+Pornește monitorizarea
+Oprește monitorizarea
+Pune monitorizarea pe pauză
+Reia monitorizarea
+Oprește toate acțiunile automate
+Clicuri automate
+Interval de verificare:
+Întârziere după resetare:
+{0} secunde
+Fără întârziere
+Clicurile sunt trimise doar către butoanele sigure de reluare din Claude.
+Activitate recentă
+Verificări:
+Clicuri:
+Se pornește monitorizarea
+Monitorizare în pauză
+Monitorizare reluată
+Monitorizare oprită
+Monitorizare încheiată
+Clic de reluare trimis
+Limită de utilizare detectată
+Se trimit mesajele din coadă
+Limită nouă detectată
+Claude răspunde
+Claude este disponibil
+Se caută Claude
+Ora de resetare a fost atinsă
+Verifică la fiecare {0} s • întârziere de {1} s după resetare
+O poți porni din nou oricând.
+Nu se fac verificări, clicuri sau trimiteri până când reiei.
+Se verifică din nou Claude.
+Claude a primit acțiunea. Verifică dacă răspunsul a fost reluat.
+Se așteaptă resetarea și butonul de reluare.
+Claude nu afișează nicio limită și nu răspunde. Reluarea automată rămâne în pauză până apare o limită nouă.
+Monitorizarea automată a fost reactivată; se așteaptă resetarea.
+Nicio limită vizibilă. Coada a fost verificată: nu există mesaje în așteptare.
+Limită vizibilă; activitatea de răspuns este încă afișată. Se așteaptă resetarea.
+Limită vizibilă, niciun răspuns în curs. Se așteaptă resetarea.
+Răspuns în curs
+Niciun răspuns în curs
+mesaje în coadă
+coadă verificată
+nicio limită vizibilă în interfață
+Claude Desktop nu a fost detectat.
+Se așteaptă butonul sigur de reluare.
+Procesul s-a încheiat neașteptat (cod {0}).
+Mesaj nou
+Scrie aici; mesajul este pus în coadă și trimis când Claude este disponibil și nicio limită de utilizare nu este vizibilă.
+Atașează fișiere...
+Adaugă în coadă
+Niciun fișier atașat la acest mesaj.
+Trimite automat când Claude este disponibil
+Coada de mesaje
+{0} mesaje • {1} în așteptare
+ • {0} de confirmat
+Mesaj
+Detalii
+Stare
+Mută în sus
+Mută în jos
+Elimină
+Șterge cele trimise
+Trimite acum
+Marchează ca trimis
+Repune în coadă
+Coada este salvată local și restaurată după repornire. O trimitere cu rezultat incert nu este niciodată repetată automat: confirm-o cu Marchează ca trimis sau Repune în coadă.
+În așteptare
+Se trimite
+Trimis
+Eroare
+Incert — confirmă
+(Doar atașamente)
+{0} fișier(e) • {1}
+Caută:
+Eveniment:
+Origine:
+Perioadă:
+Toate
+În coadă
+Încercare de trimitere
+Trimis
+Eroare
+Incert
+Rezolvat
+Eliminat
+În așteptare
+Clic
+Limită
+Info
+Manual
+Automat
+Dintotdeauna
+Astăzi
+Ultimele 7 zile
+Ultimele 30 de zile
+Data / ora
+Încercare
+Rezultat
+Text / detalii
+Eveniment
+Origine
+Reîmprospătează
+Exportă CSV...
+Șterge istoricul
+{0} din {1} intrări
+ID mesaj
+Detalii
+Text
+Atașamente
+Toate operațiile pentru acest mesaj:
+încercarea {0}
+Clic trimis
+Trimis (confirmat de utilizator)
+Repus în coadă
+Netrimis
+Pornit
+Deja confirmat anterior (nu a fost retrimis)
+Adăugat în coadă (poziția {0})
+Utilizatorul a confirmat că mesajul fusese trimis.
+Utilizatorul a confirmat că mesajul NU a fost trimis și l-a repus în coadă.
+Copie nouă a {0}
+Găsit în registrul mesajelor trimise.
+Confirmat: caseta de mesaj s-a golit după trimitere.
+Trimiterea a fost întreruptă înainte de a putea fi confirmată.
+Mesaje puse în coadă (total)
+Mesaje trimise (total)
+Mesaje trimise astăzi
+Mesaje trimise în ultimele 7 zile
+Trimise automat
+Trimise manual (Trimite acum / confirmate)
+Încercări de trimitere
+Erori
+Rezultate incerte
+Limite de utilizare detectate
+Clicuri de reluare trimise
+În așteptare acum în coadă
+În așteptarea confirmării acum
+Trimiteri confirmate în registrul de siguranță
+Această sesiune: verificări / clicuri
+Prima activitate înregistrată
+Ultima activitate înregistrată
+Indicator
+Valoare
+Calculat local din istoric și din coadă.
+Salvează mesajele pe care le folosești des (de exemplu „Continuă” sau un set de instrucțiuni) și refolosește-le dintr-un clic: încarcă unul în Scriere automată pentru a-l edita sau adaugă-l direct în coadă.
+Șabloane salvate
+Nume
+Text
+Nou
+Șterge
+Șablon
+Nume:
+Salvează șablonul
+Folosește în Scriere automată
+Dă un nume șablonului.
+Ștergi șablonul „{0}”?
+Șablonul este gol.
+Șablon adăugat în coadă.
+Limbă
+Limba aplicației
+Limba se aplică imediat și se salvează pentru următoarea pornire.
+Aspect
+Teme ▾
+Curentă: {0}
+Alb
+Negru
+Temă aplicată: {0}.
+Pornire și fundal
+Pornește {app} cu Windows
+Activat
+Dezactivat
+Pornește minimizat în zona de notificare și reia monitorizarea dacă era activă.
+Pornește Claude Desktop cu Windows
+Minimizează fereastra Claude după pornire
+Folosește intrarea obișnuită de pornire Windows pentru utilizatorul tău; nu se modifică niciun fișier Claude. Cele două opțiuni sunt independente.
+Notificări Windows
+Limită de utilizare resetată
+Mesaj trimis
+Răspuns finalizat
+Eroare
+Comenzi rapide globale
+Afișează / ascunde fereastra
+Comută trimiterea automată
+Fă clic într-un câmp și apasă noua combinație (cel puțin două dintre Ctrl, Alt, Shift).
+Aplică comenzile rapide
+Implicite
+Preferința de limbă a fost salvată.
+{app} va porni minimizat în zona de notificare când te conectezi la Windows.
+{app} nu va mai porni cu Windows.
+Claude Desktop va porni cu Windows (minimizat dacă opțiunea de mai jos este activă).
+Claude Desktop nu va mai fi pornit de această aplicație la conectare.
+Se detectează Claude Desktop…
+Claude Desktop (versiunea din Microsoft Store) nu a fost găsit pe acest PC, deci nu poate fi adăugat la pornirea Windows.
+Comenzi rapide aplicate.
+Apasă „Aplică comenzile rapide” pentru a salva.
+Valori implicite încărcate. Apasă „Aplică comenzile rapide” pentru a salva.
+Comenzile rapide anterioare au fost păstrate.
+Unele comenzi rapide globale nu au putut fi înregistrate: {0}
+Comandă rapidă goală.
+Folosește cel puțin două taste modificatoare (de exemplu Ctrl+Alt+Shift) pentru a evita conflictele cu alte aplicații.
+{0} este rezervat de Windows sau de Claude Desktop.
+Ctrl+Alt+literă/cifră este AltGr pe multe tastaturi. Adaugă Shift.
+Este deja folosită de altă comandă rapidă a acestei aplicații.
+Este deja folosită de Windows sau de alt program.
+Reluare automată și coadă de mesaje pentru Claude Desktop
+Versiunea {0}
+Monitorizare locală și coadă de mesaje pentru Claude Desktop. Setările, coada, atașamentele și istoricul sunt stocate pe acest PC și nu se folosește niciun serviciu extern.
+Monitorizare inteligentă
+Detectează limitele de utilizare și ora de resetare, apoi face clic în locul tău pe butoanele sigure de reluare din Claude.
+Coadă de mesaje
+Scrie mesaje și atașează fișiere; sunt trimise automat când Claude este disponibil.
+Protecție împotriva duplicatelor
+O trimitere care nu poate fi confirmată nu este niciodată repetată automat.
+100% local
+Fără conturi și fără cloud: totul rămâne pe acest PC.
+Folder local de date
+Jurnal de monitorizare
+Deschide folderul de date
+Deschide folderul jurnalului
+Detectarea se bazează pe elementele de accesibilitate expuse de Claude Desktop și poate necesita o nouă validare după actualizările Claude.
+Coadă de mesaje
+Confirmă mesajul
+Posibil duplicat
+Exportă istoricul
+Șterge istoricul
+Eroare la pornire
+Setare de pornire
+Șabloane
+Despre
+Scrie un mesaj sau atașează cel puțin un fișier.
+Atașamentele nu au putut fi salvate local:\n{0}
+Pot fi eliminate doar mesajele netrimise încă sau cu eroare. Rezolvă mai întâi mesajele incerte (Marchează ca trimis / Repune în coadă).
+Selectează un mesaj care așteaptă să fie trimis.
+O trimitere este deja în curs. Încearcă din nou după ce se termină.
+queue-sender.ps1 nu a fost găsit.
+Selectează un mesaj în starea Eroare sau Incert.
+Acest mesaj este înregistrat ca deja trimis. Pui în coadă o copie NOUĂ?
+Atașamentele nu au putut fi copiate:\n{0}
+Nu s-a putut stabili dacă acest mesaj a fost trimis către Claude:\n\n{0}\n\nVerifică conversația în Claude Desktop, apoi alege:\nDa = A FOST trimis\nNu = NU a fost trimis (repune în coadă)\nAnulează = decid mai târziu
+({0} atașament(e))
+Selectează fișierele de atașat la Claude
+{0} intrări exportate.
+Ștergi tot istoricul? Coada și registrul de siguranță al mesajelor trimise nu sunt afectate.
+Motorul de monitorizare nu a fost găsit:\n{0}
+Monitorizarea nu a putut fi pornită: {0}
+Expeditorul nu a putut fi pornit: {0}
+Fișierul cozii era deteriorat; o copie de siguranță a fost păstrată în folderul de date.
+Fișierul cozii nu a putut fi citit. Salvarea este dezactivată până când poate fi citit.
+Coada nu a putut fi salvată acum (fișier ocupat); se va reîncerca.
+Setările nu au putut fi salvate.
+Șabloanele nu au putut fi salvate.
+Monitorizare pornită.
+Monitorizare reluată automat.
+OPREȘTE TOT: se opresc toate acțiunile automate.
+Mesaj adăugat în coadă.
+Trimitere manuală pornită.
+Motorul de monitorizare s-a oprit neașteptat (cod {0}).
+Claude: limită de utilizare resetată
+Limita de utilizare nu mai este afișată. Claude este din nou disponibil.
+Claude: răspuns finalizat
+Claude a terminat de răspuns.
+Claude: mesaj trimis
+Un mesaj din coadă a fost trimis.
+{app}: eroare
+Nu s-a putut confirma dacă un mesaj a fost trimis. Deschide aplicația pentru a-l confirma.
+Deschide aplicația
+Afișează starea Claude
+în pauză
+monitorizare
+oprit
+Rulează în continuare în zona de notificare. Folosește meniul pictogramei pentru a ieși complet.
+Toate acțiunile automate au fost oprite.
+Trimitere automată: PORNITĂ
+Trimitere automată: OPRITĂ
+Starea Claude
+Alt lansator pornește deja Claude Desktop.
+Claude Desktop (Microsoft Store) nu a fost găsit pe acest PC.
+Claude Desktop rulează deja.
+Claude Desktop rulează.
+Claude Desktop a pornit minimizat.
+Claude Desktop nu a pornit în 45 de secunde.
+Anulat.
+Cheia de registru pentru pornirea Windows nu a putut fi deschisă.
+Calea fișierului executabil al aplicației nu a putut fi determinată.
+deschis
+nedetectat
+da
+nu
+activă
+niciuna vizibilă
+mesaje în așteptare
+niciun mesaj în așteptare
+Verificarea nr. {0} | Claude: {1} | Răspunde: {2} | Limită: {3} | Resetare: {4} | Coadă: {5}
+Ciclu: limita de utilizare a fost detectată din nou; monitorizarea automată a fost reactivată.
+Limită detectată. Resetare estimată: {0}. Se monitorizează…
+Monitor pornit (verificare la fiecare {0} s, întârziere de {1} s).
+Monitorizare pusă pe pauză de utilizator. Fără verificări, clicuri sau trimiteri.
+Monitorizare reluată de utilizator.
+Avertisment: coada nu a putut fi citită: {0}
+Coadă: Claude este liber și fără limită vizibilă. Se trimite coada; reluarea automată rămâne suspendată până când apare din nou o limită.
+Coadă verificată; nu există mesaje de trimis.
+Eroare: queue-sender.ps1 nu a fost găsit.
+Clic blocat: avertismentul de limită este încă vizibil. Se așteaptă resetarea reală.
+Încercare de clic: „{0}”.
+Eșuat: „{0}” nu a acceptat acțiunea. Se încearcă butonul alternativ.
+Clic trimis către „{0}”. Se verifică starea…
+Bannerul de limită a dispărut după clic pe „{0}”. Verifică în Claude dacă răspunsul a fost reluat.
+Trimitere automată: motorul cozii a fost pornit după reluare.
+Limita este încă vizibilă după clic pe „{0}”.
+Nu s-a executat niciun clic. Butoane încercate: {0}.
+Clic trimis, dar reluarea nu a fost încă observată. Monitorizarea continuă.
+Mod fără clic: butoane gata ({0}), dar clicurile automate sunt dezactivate.
+Ora de resetare a trecut, dar nu există încă un buton de reluare pe care să se poată face clic. Se continuă verificarea.
+Bannerul a dispărut înainte de fereastra de reluare. Monitorizarea continuă cu ora de resetare salvată.
+Eroare în timpul verificării: {0}
+O trimitere este deja în curs; această instanță se încheie fără a trimite nimic.
+Claude Desktop nu este deschis.
+Se începe trimiterea cozii (origine: {0}).
+Mesajul {0} era deja înregistrat ca trimis; nu a fost retrimis.
+Mesajul {0} a fost trimis.
+Mesajul {0} a eșuat: trimitere INCERTĂ ({1}). Nu va fi repetat automat.
+Mesajul {0} a eșuat: {1}. Nu va fi repetat automat.
+Procesarea cozii s-a încheiat.
+Eroare: {0}
+Comandă rapidă nevalidă: folosește o tastă principală împreună cu modificatoarele.
+Fișierele nu au putut fi atașate în Claude (butonul, meniul sau fereastra de fișiere nu au fost găsite).
+Fereastra sau caseta de mesaj Claude nu a fost găsită.
+Blocarea cozii nu a putut fi obținută.
+Unul sau mai multe fișiere atașate nu mai există.
+Textul nu a fost lipit în caseta de mesaj; nu s-a trimis nimic.
+Nu s-a putut confirma dacă mesajul a fost trimis; nu va fi repetat, pentru a evita duplicatele.
+Proiect independent — fără afiliere cu Anthropic.

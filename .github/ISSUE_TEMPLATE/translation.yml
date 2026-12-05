@@ -1,0 +1,24 @@
+name: Translation fix / Correção de tradução
+description: A text is wrong, missing or sounds unnatural
+labels: [translation]
+body:
+  - type: input
+    id: lang
+    attributes:
+      label: Language code
+      placeholder: "de, pt-BR, ja..."
+    validations: { required: true }
+  - type: input
+    id: key
+    attributes:
+      label: Key in Lang/<code>.txt (if you know it)
+      placeholder: "b.sendnow"
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested text
+    validations: { required: true }
