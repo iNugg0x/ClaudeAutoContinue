@@ -1,0 +1,28 @@
+name: Release
+
+# Cria uma versão no GitHub quando envias uma tag, por exemplo:  git tag v1.0.0 && git push origin v1.0.0
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Publish
+        run: dotnet publish ClaudeAutoContinue.csproj -c Release -r win-x64 --self-contained true /p:PublishSingleFile=true /p:DebugType=none -o publish
+      - name: Zip
+        shell: pwsh
+        run: Compress-Archive -Path publish\* -DestinationPath "ClaudeAutoContinue-${{ github.ref_name }}-win-x64.zip"
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ClaudeAutoContinue-${{ github.ref_name }}-win-x64.zip
+          generate_release_notes: true

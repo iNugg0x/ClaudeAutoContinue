@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ClaudeAutoContinue</AssemblyName>
+    <RootNamespace>ClaudeAutoContinue</RootNamespace>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <InformationalVersion>1.0.0</InformationalVersion>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon Condition="Exists('windows\claude-ac.ico')">windows\claude-ac.ico</ApplicationIcon>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- WPF + WinForms (NotifyIcon): evita nomes ambíguos (Application, MessageBox, Button...). -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Traduções da interface (chave=texto), incorporadas no executável. -->
+    <EmbeddedResource Include="Lang\*.txt" LogicalName="Lang.%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Logótipo mostrado no separador About. -->
+    <Resource Include="Assets\logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="windows\resume-watcher.ps1" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="windows\queue-sender.ps1" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="windows\claude-ac.ico" CopyToOutputDirectory="PreserveNewest" Condition="Exists('windows\claude-ac.ico')" />
+  </ItemGroup>
+</Project>

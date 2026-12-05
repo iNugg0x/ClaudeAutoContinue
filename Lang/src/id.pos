@@ -1,0 +1,366 @@
+Berkas
+Mulai / hentikan pemantauan
+Jeda / lanjutkan pemantauan
+Sembunyikan ke baki sistem
+Keluar sepenuhnya
+Bantuan
+Tentang {app}
+Pemantauan
+Tulis otomatis
+Riwayat
+Statistik
+Templat
+Pengaturan
+Tentang
+Berhenti
+Memulai
+Dijeda
+Memantau
+Lanjutan dipicu
+Batas terdeteksi
+Mengirim antrean
+Pemantauan aktif
+Batas aktif
+Menjawab
+Tersedia
+Mencari Claude
+Kesalahan
+Pemantauan Windows lokal
+Status
+Siap dimulai
+Mulai pemantauan untuk mendeteksi batas penggunaan dan waktu reset.
+Waktu hingga reset:
+Belum terdeteksi
+Kontrol
+Mulai pemantauan
+Hentikan pemantauan
+Jeda pemantauan
+Lanjutkan pemantauan
+Hentikan semua tindakan otomatis
+Klik otomatis
+Interval pemeriksaan:
+Jeda setelah reset:
+{0} detik
+Tanpa jeda
+Klik hanya dikirim ke tombol lanjutan Claude yang aman.
+Aktivitas terbaru
+Pemeriksaan:
+Klik:
+Memulai pemantauan
+Pemantauan dijeda
+Pemantauan dilanjutkan
+Pemantauan dihentikan
+Pemantauan berakhir
+Klik lanjutan terkirim
+Batas penggunaan terdeteksi
+Mengirim pesan dalam antrean
+Batas baru terdeteksi
+Claude sedang menjawab
+Claude tersedia
+Mencari Claude
+Waktu reset tercapai
+Periksa setiap {0} dtk • jeda {1} dtk setelah reset
+Anda dapat memulainya lagi kapan saja.
+Tidak ada pemeriksaan, klik, atau pengiriman sampai Anda melanjutkan.
+Memeriksa Claude lagi.
+Claude menerima tindakan. Pastikan jawaban dilanjutkan.
+Menunggu reset dan tombol lanjutan.
+Claude tidak menampilkan batas dan tidak menjawab. Lanjutan otomatis tetap dijeda sampai batas baru muncul.
+Pemantauan otomatis diaktifkan kembali; menunggu reset.
+Tidak ada batas terlihat. Antrean diperiksa: tidak ada pesan tertunda.
+Batas terlihat; aktivitas jawaban masih tampak. Menunggu reset.
+Batas terlihat, tidak ada jawaban berlangsung. Menunggu reset.
+Jawaban sedang berlangsung
+Tidak ada jawaban berlangsung
+pesan dalam antrean
+antrean diperiksa
+tidak ada batas terlihat di antarmuka
+Claude Desktop tidak terdeteksi.
+Menunggu tombol lanjutan yang aman.
+Proses berakhir tanpa diduga (kode {0}).
+Pesan baru
+Tulis di sini; pesan dimasukkan ke antrean dan dikirim saat Claude tersedia dan tidak ada batas penggunaan yang terlihat.
+Lampirkan berkas...
+Tambahkan ke antrean
+Tidak ada berkas terlampir pada pesan ini.
+Kirim otomatis saat Claude tersedia
+Antrean pesan
+{0} pesan • {1} menunggu
+ • {0} perlu dikonfirmasi
+Pesan
+Detail
+Status
+Naik
+Turun
+Hapus
+Bersihkan yang terkirim
+Kirim sekarang
+Tandai terkirim
+Antrekan ulang
+Antrean disimpan secara lokal dan dipulihkan setelah restart. Pengiriman dengan hasil tidak pasti tidak pernah diulang otomatis: konfirmasi dengan Tandai terkirim atau Antrekan ulang.
+Menunggu
+Mengirim
+Terkirim
+Kesalahan
+Tidak pasti — konfirmasi
+(Hanya lampiran)
+{0} berkas • {1}
+Cari:
+Peristiwa:
+Asal:
+Periode:
+Semua
+Diantrekan
+Percobaan kirim
+Terkirim
+Kesalahan
+Tidak pasti
+Terselesaikan
+Dihapus
+Tertunda
+Klik
+Batas
+Info
+Manual
+Otomatis
+Sepanjang waktu
+Hari ini
+7 hari terakhir
+30 hari terakhir
+Tanggal / waktu
+Percobaan
+Hasil
+Teks / detail
+Peristiwa
+Asal
+Segarkan
+Ekspor CSV...
+Hapus riwayat
+{0} dari {1} entri
+ID pesan
+Detail
+Teks
+Lampiran
+Semua operasi untuk pesan ini:
+percobaan {0}
+Klik terkirim
+Terkirim (dikonfirmasi pengguna)
+Diantrekan ulang
+Tidak terkirim
+Dimulai
+Sudah dikonfirmasi sebelumnya (tidak dikirim lagi)
+Ditambahkan ke antrean (posisi {0})
+Pengguna mengonfirmasi bahwa pesan telah terkirim.
+Pengguna mengonfirmasi bahwa pesan TIDAK terkirim dan mengantrekannya lagi.
+Salinan baru dari {0}
+Ditemukan di catatan pesan terkirim.
+Dikonfirmasi: kotak pesan kosong setelah pengiriman.
+Pengiriman terputus sebelum dapat dikonfirmasi.
+Pesan diantrekan (total)
+Pesan terkirim (total)
+Pesan terkirim hari ini
+Pesan terkirim dalam 7 hari terakhir
+Terkirim otomatis
+Terkirim manual (Kirim sekarang / dikonfirmasi)
+Percobaan kirim
+Kesalahan
+Hasil tidak pasti
+Batas penggunaan terdeteksi
+Klik lanjutan terkirim
+Menunggu di antrean sekarang
+Menunggu konfirmasi sekarang
+Pengiriman terkonfirmasi di catatan keamanan
+Sesi ini: pemeriksaan / klik
+Aktivitas pertama tercatat
+Aktivitas terakhir tercatat
+Metrik
+Nilai
+Dihitung secara lokal dari riwayat dan antrean.
+Simpan pesan yang sering Anda gunakan (misalnya “Lanjutkan” atau sekumpulan instruksi) dan pakai ulang dengan satu klik: muat salah satunya ke Tulis otomatis untuk mengeditnya, atau tambahkan langsung ke antrean.
+Templat tersimpan
+Nama
+Teks
+Baru
+Hapus
+Templat
+Nama:
+Simpan templat
+Gunakan di Tulis otomatis
+Beri nama pada templat.
+Hapus templat “{0}”?
+Templat kosong.
+Templat ditambahkan ke antrean.
+Bahasa
+Bahasa aplikasi
+Bahasa diterapkan segera dan disimpan untuk peluncuran berikutnya.
+Tampilan
+Tema ▾
+Saat ini: {0}
+Putih
+Hitam
+Tema diterapkan: {0}.
+Startup & latar belakang
+Jalankan {app} bersama Windows
+Aktif
+Nonaktif
+Dimulai terminimalkan di baki sistem dan melanjutkan pemantauan jika sebelumnya aktif.
+Jalankan Claude Desktop bersama Windows
+Minimalkan jendela Claude setelah dimulai
+Memakai entri startup Windows biasa untuk pengguna Anda; tidak ada berkas Claude yang diubah. Kedua opsi ini independen.
+Notifikasi Windows
+Batas penggunaan dipulihkan
+Pesan terkirim
+Jawaban selesai
+Kesalahan
+Pintasan global
+Tampilkan / sembunyikan jendela
+Alihkan pengiriman otomatis
+Klik sebuah kolom lalu tekan kombinasi baru (minimal dua dari Ctrl, Alt, Shift).
+Terapkan pintasan
+Default
+Preferensi bahasa disimpan.
+{app} akan dimulai terminimalkan di baki saat Anda masuk ke Windows.
+{app} tidak akan lagi dimulai bersama Windows.
+Claude Desktop akan dimulai bersama Windows (terminimalkan jika opsi di bawah aktif).
+Claude Desktop tidak akan lagi dimulai oleh aplikasi ini saat masuk.
+Mendeteksi Claude Desktop…
+Claude Desktop (versi Microsoft Store) tidak ditemukan di PC ini, sehingga tidak dapat ditambahkan ke startup Windows.
+Pintasan diterapkan.
+Tekan “Terapkan pintasan” untuk menyimpan.
+Default dimuat. Tekan “Terapkan pintasan” untuk menyimpan.
+Pintasan sebelumnya dipertahankan.
+Beberapa pintasan global tidak dapat didaftarkan: {0}
+Pintasan kosong.
+Gunakan minimal dua tombol pengubah (misalnya Ctrl+Alt+Shift) agar tidak bentrok dengan aplikasi lain.
+{0} dicadangkan oleh Windows atau Claude Desktop.
+Ctrl+Alt+huruf/angka adalah AltGr pada banyak tata letak papan ketik. Tambahkan Shift.
+Sudah dipakai pintasan lain di aplikasi ini.
+Sudah dipakai oleh Windows atau program lain.
+Lanjutan otomatis dan antrean pesan untuk Claude Desktop
+Versi {0}
+Pemantauan lokal dan antrean pesan untuk Claude Desktop. Pengaturan, antrean, lampiran, dan riwayat disimpan di PC ini dan tidak ada layanan eksternal yang digunakan.
+Pemantauan cerdas
+Mendeteksi batas penggunaan dan waktu reset, lalu mengklik tombol lanjutan Claude yang aman untuk Anda.
+Antrean pesan
+Tulis pesan dan lampirkan berkas; pesan dikirim otomatis saat Claude tersedia.
+Perlindungan duplikat
+Pengiriman yang tidak dapat dikonfirmasi tidak pernah diulang otomatis.
+100% lokal
+Tanpa akun dan tanpa cloud: semuanya tetap di PC ini.
+Folder data lokal
+Log pemantauan
+Buka folder data
+Buka folder log
+Deteksi bergantung pada elemen aksesibilitas yang disediakan Claude Desktop dan mungkin perlu divalidasi ulang setelah pembaruan Claude.
+Antrean pesan
+Konfirmasi pesan
+Kemungkinan duplikat
+Ekspor riwayat
+Hapus riwayat
+Kesalahan memulai
+Pengaturan startup
+Templat
+Tentang
+Tulis pesan atau lampirkan minimal satu berkas.
+Lampiran tidak dapat disimpan secara lokal:\n{0}
+Hanya pesan yang belum terkirim atau berstatus kesalahan yang dapat dihapus. Selesaikan dulu pesan yang tidak pasti (Tandai terkirim / Antrekan ulang).
+Pilih pesan yang menunggu untuk dikirim.
+Pengiriman sedang berlangsung. Coba lagi setelah selesai.
+queue-sender.ps1 tidak ditemukan.
+Pilih pesan berstatus Kesalahan atau Tidak pasti.
+Pesan ini tercatat sudah terkirim. Antrekan salinan BARU?
+Lampiran tidak dapat disalin:\n{0}
+Tidak dapat ditentukan apakah pesan ini terkirim ke Claude:\n\n{0}\n\nPeriksa percakapan di Claude Desktop, lalu pilih:\nYa = SUDAH terkirim\nTidak = BELUM terkirim (antrekan lagi)\nBatal = putuskan nanti
+({0} lampiran)
+Pilih berkas untuk dilampirkan ke Claude
+{0} entri diekspor.
+Hapus seluruh riwayat? Antrean dan catatan keamanan pesan terkirim tidak terpengaruh.
+Mesin pemantauan tidak ditemukan:\n{0}
+Tidak dapat memulai pemantauan: {0}
+Tidak dapat memulai pengirim: {0}
+Berkas antrean rusak; salinan cadangan disimpan di folder data.
+Berkas antrean tidak dapat dibaca. Penyimpanan dinonaktifkan sampai berkas dapat dibaca.
+Antrean tidak dapat disimpan sekarang (berkas sedang dipakai); akan dicoba lagi.
+Pengaturan tidak dapat disimpan.
+Templat tidak dapat disimpan.
+Pemantauan dimulai.
+Pemantauan dilanjutkan otomatis.
+HENTIKAN SEMUA: menghentikan semua tindakan otomatis.
+Pesan ditambahkan ke antrean.
+Pengiriman manual dimulai.
+Mesin pemantauan berhenti tanpa diduga (kode {0}).
+Claude: batas penggunaan dipulihkan
+Batas penggunaan tidak lagi ditampilkan. Claude kembali tersedia.
+Claude: jawaban selesai
+Claude selesai menjawab.
+Claude: pesan terkirim
+Sebuah pesan dalam antrean telah terkirim.
+{app}: kesalahan
+Tidak dapat dikonfirmasi apakah sebuah pesan terkirim. Buka aplikasi untuk mengonfirmasinya.
+Buka aplikasi
+Tampilkan status Claude
+dijeda
+memantau
+berhenti
+Masih berjalan di baki sistem. Gunakan menu ikon baki untuk keluar sepenuhnya.
+Semua tindakan otomatis dihentikan.
+Pengiriman otomatis: AKTIF
+Pengiriman otomatis: NONAKTIF
+Status Claude
+Peluncur lain sudah memulai Claude Desktop.
+Claude Desktop (Microsoft Store) tidak ditemukan di PC ini.
+Claude Desktop sudah berjalan.
+Claude Desktop berjalan.
+Claude Desktop dimulai terminimalkan.
+Claude Desktop tidak dimulai dalam 45 detik.
+Dibatalkan.
+Kunci registri startup Windows tidak dapat dibuka.
+Jalur berkas eksekusi aplikasi tidak dapat ditentukan.
+terbuka
+tidak terdeteksi
+ya
+tidak
+aktif
+tidak terlihat
+pesan tertunda
+tidak ada pesan tertunda
+Pemeriksaan no. {0} | Claude: {1} | Menjawab: {2} | Batas: {3} | Reset: {4} | Antrean: {5}
+Siklus: batas penggunaan terdeteksi lagi; pemantauan otomatis diaktifkan kembali.
+Batas terdeteksi. Perkiraan reset: {0}. Memantau…
+Pemantau dimulai (periksa tiap {0} dtk, jeda {1} dtk).
+Pemantauan dijeda oleh pengguna. Tanpa pemeriksaan, klik, atau pengiriman.
+Pemantauan dilanjutkan oleh pengguna.
+Peringatan: antrean tidak dapat dibaca: {0}
+Antrean: Claude bebas dan tanpa batas terlihat. Mengirim antrean; lanjutan otomatis ditangguhkan sampai batas muncul lagi.
+Antrean diperiksa; tidak ada pesan tertunda untuk dikirim.
+Kesalahan: queue-sender.ps1 tidak ditemukan.
+Klik diblokir: peringatan batas masih terlihat. Menunggu reset yang sebenarnya.
+Percobaan klik: ‘{0}’.
+Gagal: ‘{0}’ tidak menerima tindakan. Mencoba tombol alternatif.
+Klik dikirim ke ‘{0}’. Memeriksa status…
+Spanduk batas menghilang setelah mengklik ‘{0}’. Pastikan di Claude bahwa jawaban dilanjutkan.
+Pengiriman otomatis: mesin antrean dimulai setelah dilanjutkan.
+Batas masih terlihat setelah mengklik ‘{0}’.
+Tidak ada klik yang dilakukan. Tombol yang dicoba: {0}.
+Klik terkirim, tetapi kelanjutan belum teramati. Pemantauan berlanjut.
+Mode tanpa klik: tombol siap ({0}), tetapi klik otomatis dimatikan.
+Waktu reset sudah lewat, tetapi belum ada tombol lanjutan yang bisa diklik. Terus memeriksa.
+Spanduk menghilang sebelum jendela lanjutan. Pemantauan berlanjut dengan waktu reset yang tersimpan.
+Kesalahan saat pemeriksaan: {0}
+Pengiriman sedang berlangsung; instans ini berhenti tanpa mengirim apa pun.
+Claude Desktop tidak terbuka.
+Mulai mengirim antrean (asal: {0}).
+Pesan {0} sudah tercatat terkirim; tidak dikirim lagi.
+Pesan {0} terkirim.
+Pesan {0} gagal: pengiriman TIDAK PASTI ({1}). Tidak akan diulang otomatis.
+Pesan {0} gagal: {1}. Tidak akan diulang otomatis.
+Pemrosesan antrean selesai.
+Kesalahan: {0}
+Pintasan tidak valid: gunakan satu tombol utama bersama tombol pengubah.
+Berkas tidak dapat dilampirkan di Claude (tombol, menu, atau jendela berkas tidak ditemukan).
+Jendela atau kotak pesan Claude tidak ditemukan.
+Kunci antrean tidak dapat diperoleh.
+Satu atau lebih berkas terlampir sudah tidak ada.
+Teks tidak ditempel ke kotak pesan; tidak ada yang dikirim.
+Tidak dapat dikonfirmasi apakah pesan terkirim; tidak akan diulang agar tidak terjadi duplikat.
+Proyek independen — tidak berafiliasi dengan Anthropic.

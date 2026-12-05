@@ -1,0 +1,366 @@
+File
+Avvia / ferma il monitoraggio
+Metti in pausa / riprendi il monitoraggio
+Nascondi nell’area di notifica
+Esci completamente
+Aiuto
+Informazioni su {app}
+Monitoraggio
+Scrittura automatica
+Cronologia
+Statistiche
+Modelli
+Impostazioni
+Informazioni
+Fermo
+Avvio in corso
+In pausa
+Monitoraggio in corso
+Ripresa attivata
+Limite rilevato
+Invio della coda
+Monitoraggio attivo
+Limite attivo
+In risposta
+Disponibile
+Ricerca di Claude
+Errore
+Monitoraggio locale di Windows
+Stato
+Pronto per l’avvio
+Avvia il monitoraggio per rilevare i limiti di utilizzo e l’ora di ripristino.
+Tempo al ripristino:
+Non ancora rilevato
+Controlli
+Avvia monitoraggio
+Ferma monitoraggio
+Metti in pausa il monitoraggio
+Riprendi il monitoraggio
+Ferma tutte le azioni automatiche
+Clic automatici
+Intervallo di controllo:
+Attesa dopo il ripristino:
+{0} secondi
+Nessuna attesa
+I clic vengono inviati solo ai pulsanti di ripresa sicuri di Claude.
+Attività recente
+Controlli:
+Clic:
+Avvio del monitoraggio
+Monitoraggio in pausa
+Monitoraggio ripreso
+Monitoraggio fermato
+Monitoraggio terminato
+Clic di ripresa inviato
+Limite di utilizzo rilevato
+Invio dei messaggi in coda
+Nuovo limite rilevato
+Claude sta rispondendo
+Claude è disponibile
+Ricerca di Claude
+Ora di ripristino raggiunta
+Controlla ogni {0} s • {1} s di attesa dopo il ripristino
+Puoi riavviarlo quando vuoi.
+Nessun controllo, clic o invio finché non riprendi.
+Nuovo controllo di Claude.
+Claude ha ricevuto l’azione. Verifica che la risposta sia ripresa.
+In attesa del ripristino e del pulsante di ripresa.
+Claude non mostra limiti e non sta rispondendo. La ripresa automatica resta in pausa finché non compare un nuovo limite.
+Monitoraggio automatico riattivato; in attesa del ripristino.
+Nessun limite visibile. La coda è stata controllata: nessun messaggio in sospeso.
+Limite visibile; attività di risposta ancora mostrata. In attesa del ripristino.
+Limite visibile, nessuna risposta in corso. In attesa del ripristino.
+Risposta in corso
+Nessuna risposta in corso
+messaggi in coda
+coda controllata
+nessun limite visibile nell’interfaccia
+Claude Desktop non è stato rilevato.
+In attesa del pulsante di ripresa sicuro.
+Il processo si è chiuso in modo imprevisto (codice {0}).
+Nuovo messaggio
+Scrivi qui; il messaggio viene messo in coda e inviato quando Claude è disponibile e non c’è alcun limite di utilizzo visibile.
+Allega file...
+Aggiungi alla coda
+Nessun file allegato a questo messaggio.
+Invia automaticamente quando Claude è disponibile
+Coda dei messaggi
+{0} messaggi • {1} in attesa
+ • {0} da confermare
+Messaggio
+Dettagli
+Stato
+Sposta su
+Sposta giù
+Rimuovi
+Cancella inviati
+Invia ora
+Segna come inviato
+Rimetti in coda
+La coda viene salvata in locale e ripristinata dopo un riavvio. Un invio dall’esito incerto non viene mai ripetuto automaticamente: confermalo con Segna come inviato o Rimetti in coda.
+In attesa
+Invio in corso
+Inviato
+Errore
+Incerto — conferma
+(Solo allegati)
+{0} file • {1}
+Cerca:
+Evento:
+Origine:
+Periodo:
+Tutti
+In coda
+Tentativo di invio
+Inviato
+Errore
+Incerto
+Risolto
+Rimosso
+In sospeso
+Clic
+Limite
+Info
+Manuale
+Automatica
+Sempre
+Oggi
+Ultimi 7 giorni
+Ultimi 30 giorni
+Data / ora
+Tentativo
+Risultato
+Testo / dettagli
+Evento
+Origine
+Aggiorna
+Esporta CSV...
+Cancella cronologia
+{0} di {1} voci
+ID messaggio
+Dettagli
+Testo
+Allegati
+Tutte le operazioni di questo messaggio:
+tentativo {0}
+Clic inviato
+Inviato (confermato dall’utente)
+Rimesso in coda
+Non inviato
+Avviato
+Già confermato in precedenza (non inviato di nuovo)
+Aggiunto alla coda (posizione {0})
+L’utente ha confermato che il messaggio era stato inviato.
+L’utente ha confermato che il messaggio NON è stato inviato e lo ha rimesso in coda.
+Nuova copia di {0}
+Trovato nel registro dei messaggi inviati.
+Confermato: la casella del messaggio si è svuotata dopo l’invio.
+L’invio è stato interrotto prima di poter essere confermato.
+Messaggi messi in coda (totale)
+Messaggi inviati (totale)
+Messaggi inviati oggi
+Messaggi inviati negli ultimi 7 giorni
+Inviati automaticamente
+Inviati manualmente (Invia ora / confermati)
+Tentativi di invio
+Errori
+Risultati incerti
+Limiti di utilizzo rilevati
+Clic di ripresa inviati
+In attesa in coda ora
+In attesa di conferma ora
+Invii confermati nel registro di sicurezza
+Questa sessione: controlli / clic
+Prima attività registrata
+Ultima attività registrata
+Metrica
+Valore
+Calcolato in locale dalla cronologia e dalla coda.
+Salva i messaggi che usi spesso (ad esempio «Continua» o un insieme di istruzioni) e riutilizzali con un clic: caricane uno in Scrittura automatica per modificarlo, oppure aggiungilo direttamente alla coda.
+Modelli salvati
+Nome
+Testo
+Nuovo
+Elimina
+Modello
+Nome:
+Salva modello
+Usa in Scrittura automatica
+Assegna un nome al modello.
+Eliminare il modello «{0}»?
+Il modello è vuoto.
+Modello aggiunto alla coda.
+Lingua
+Lingua dell’applicazione
+La lingua viene applicata subito e salvata per il prossimo avvio.
+Aspetto
+Temi ▾
+Attuale: {0}
+Bianco
+Nero
+Tema applicato: {0}.
+Avvio e background
+Avvia {app} con Windows
+Attivato
+Disattivato
+Si avvia ridotto a icona nell’area di notifica e riprende il monitoraggio se era attivo.
+Avvia Claude Desktop con Windows
+Riduci a icona la finestra di Claude dopo l’avvio
+Usa la normale voce di avvio di Windows per il tuo utente; nessun file di Claude viene modificato. Le due opzioni sono indipendenti.
+Notifiche di Windows
+Limite di utilizzo ripristinato
+Messaggio inviato
+Risposta terminata
+Errore
+Scorciatoie globali
+Mostra / nascondi finestra
+Attiva / disattiva invio automatico
+Fai clic su un campo e premi la nuova combinazione (almeno due tra Ctrl, Alt, Maiusc).
+Applica scorciatoie
+Predefinite
+Preferenza della lingua salvata.
+{app} si avvierà ridotto a icona nell’area di notifica quando accedi a Windows.
+{app} non si avvierà più con Windows.
+Claude Desktop si avvierà con Windows (ridotto a icona se l’opzione sotto è attiva).
+Claude Desktop non verrà più avviato da questa app all’accesso.
+Rilevamento di Claude Desktop…
+Claude Desktop (versione Microsoft Store) non è stato trovato su questo PC, quindi non può essere aggiunto all’avvio di Windows.
+Scorciatoie applicate.
+Premi «Applica scorciatoie» per salvare.
+Valori predefiniti caricati. Premi «Applica scorciatoie» per salvare.
+Le scorciatoie precedenti sono state mantenute.
+Alcune scorciatoie globali non sono state registrate: {0}
+Scorciatoia vuota.
+Usa almeno due modificatori (ad esempio Ctrl+Alt+Maiusc) per evitare conflitti con altre app.
+{0} è riservato da Windows o da Claude Desktop.
+Ctrl+Alt+lettera/cifra è AltGr su molti layout di tastiera. Aggiungi Maiusc.
+Già usata da un’altra scorciatoia di questa app.
+Già in uso da Windows o da un altro programma.
+Ripresa automatica e coda di messaggi per Claude Desktop
+Versione {0}
+Monitoraggio locale e coda di messaggi per Claude Desktop. Impostazioni, coda, allegati e cronologia sono archiviati su questo PC e non viene usato alcun servizio esterno.
+Monitoraggio intelligente
+Rileva i limiti di utilizzo e l’ora di ripristino, poi fa clic per te sui pulsanti di ripresa sicuri di Claude.
+Coda dei messaggi
+Scrivi messaggi e allega file; vengono inviati automaticamente quando Claude è disponibile.
+Protezione dai duplicati
+Un invio che non può essere confermato non viene mai ripetuto automaticamente.
+100% locale
+Nessun account, nessun cloud: tutto resta su questo PC.
+Cartella dati locale
+Registro di monitoraggio
+Apri cartella dati
+Apri cartella del registro
+Il rilevamento si basa sugli elementi di accessibilità esposti da Claude Desktop e potrebbe richiedere una nuova verifica dopo gli aggiornamenti di Claude.
+Coda dei messaggi
+Conferma messaggio
+Possibile duplicato
+Esporta cronologia
+Cancella cronologia
+Errore di avvio
+Impostazione di avvio
+Modelli
+Informazioni
+Scrivi un messaggio o allega almeno un file.
+Impossibile salvare gli allegati in locale:\n{0}
+Si possono rimuovere solo i messaggi non ancora inviati o in errore. Risolvi prima i messaggi incerti (Segna come inviato / Rimetti in coda).
+Seleziona un messaggio in attesa di essere inviato.
+È già in corso un invio. Riprova quando termina.
+queue-sender.ps1 non è stato trovato.
+Seleziona un messaggio in stato Errore o Incerto.
+Questo messaggio risulta già inviato. Mettere in coda una NUOVA copia?
+Impossibile copiare gli allegati:\n{0}
+Non è stato possibile stabilire se questo messaggio è stato inviato a Claude:\n\n{0}\n\nControlla la conversazione in Claude Desktop, poi scegli:\nSì = È stato inviato\nNo = NON è stato inviato (rimettilo in coda)\nAnnulla = decidi più tardi
+({0} allegato/i)
+Seleziona i file da allegare a Claude
+{0} voci esportate.
+Eliminare tutta la cronologia? La coda e il registro di sicurezza dei messaggi inviati non sono interessati.
+Motore di monitoraggio non trovato:\n{0}
+Impossibile avviare il monitoraggio: {0}
+Impossibile avviare l’invio: {0}
+Il file della coda era danneggiato; una copia di backup è stata conservata nella cartella dei dati.
+Impossibile leggere il file della coda. Il salvataggio è disattivato finché non può essere letto.
+Impossibile salvare la coda in questo momento (file occupato); verrà ritentato.
+Impossibile salvare le impostazioni.
+Impossibile salvare i modelli.
+Monitoraggio avviato.
+Monitoraggio ripreso automaticamente.
+FERMA TUTTO: arresto di tutte le azioni automatiche.
+Messaggio aggiunto alla coda.
+Invio manuale avviato.
+Il motore di monitoraggio si è arrestato in modo imprevisto (codice {0}).
+Claude: limite di utilizzo ripristinato
+Il limite di utilizzo non viene più mostrato. Claude è di nuovo disponibile.
+Claude: risposta terminata
+Claude ha finito di rispondere.
+Claude: messaggio inviato
+Un messaggio in coda è stato inviato.
+{app}: errore
+Non è stato possibile confermare l’invio di un messaggio. Apri l’app per confermarlo.
+Apri applicazione
+Mostra stato di Claude
+in pausa
+monitoraggio
+fermo
+Ancora in esecuzione nell’area di notifica. Usa il menu dell’icona per uscire completamente.
+Tutte le azioni automatiche sono state fermate.
+Invio automatico: ATTIVO
+Invio automatico: DISATTIVO
+Stato di Claude
+Un altro programma di avvio sta già avviando Claude Desktop.
+Claude Desktop (Microsoft Store) non è stato trovato su questo PC.
+Claude Desktop è già in esecuzione.
+Claude Desktop è in esecuzione.
+Claude Desktop è stato avviato ridotto a icona.
+Claude Desktop non si è avviato entro 45 secondi.
+Annullato.
+Impossibile aprire la chiave di registro di avvio di Windows.
+Impossibile determinare il percorso dell’eseguibile dell’applicazione.
+aperto
+non rilevato
+sì
+no
+attivo
+nessuno visibile
+messaggi in sospeso
+nessun messaggio in sospeso
+Controllo n. {0} | Claude: {1} | In risposta: {2} | Limite: {3} | Ripristino: {4} | Coda: {5}
+Ciclo: il limite di utilizzo è stato rilevato di nuovo; monitoraggio automatico riattivato.
+Limite rilevato. Ripristino previsto: {0}. Monitoraggio in corso…
+Monitor avviato (controllo ogni {0} s, attesa di {1} s).
+Monitoraggio messo in pausa dall’utente. Nessun controllo, clic o invio.
+Monitoraggio ripreso dall’utente.
+Avviso: impossibile leggere la coda: {0}
+Coda: Claude è libero e senza limite visibile. Invio della coda; la ripresa automatica resta sospesa finché non compare di nuovo un limite.
+Coda controllata; nessun messaggio in sospeso da inviare.
+Errore: queue-sender.ps1 non è stato trovato.
+Clic bloccato: l’avviso di limite è ancora visibile. In attesa del vero ripristino.
+Tentativo di clic: ‘{0}’.
+Non riuscito: ‘{0}’ non ha accettato l’azione. Provo il pulsante alternativo.
+Clic inviato a ‘{0}’. Controllo dello stato…
+L’avviso di limite è scomparso dopo il clic su ‘{0}’. Verifica in Claude che la risposta sia ripresa.
+Invio automatico: il motore della coda è stato avviato dopo la ripresa.
+Il limite è ancora visibile dopo il clic su ‘{0}’.
+Nessun clic eseguito. Pulsanti provati: {0}.
+Clic inviato, ma la ripresa non è stata ancora osservata. Il monitoraggio continua.
+Modalità senza clic: pulsanti pronti ({0}), ma i clic automatici sono disattivati.
+L’ora di ripristino è passata, ma non c’è ancora un pulsante di ripresa cliccabile. Continuo a controllare.
+L’avviso è scomparso prima della finestra di ripresa. Il monitoraggio continua con l’ora di ripristino salvata.
+Errore durante il controllo: {0}
+È già in corso un invio; questa istanza termina senza inviare nulla.
+Claude Desktop non è aperto.
+Avvio dell’invio della coda (origine: {0}).
+Il messaggio {0} risultava già inviato; non è stato inviato di nuovo.
+Messaggio {0} inviato.
+Messaggio {0} non riuscito: invio INCERTO ({1}). Non verrà ripetuto automaticamente.
+Messaggio {0} non riuscito: {1}. Non verrà ripetuto automaticamente.
+Elaborazione della coda terminata.
+Errore: {0}
+Scorciatoia non valida: usa un tasto principale insieme ai modificatori.
+Impossibile allegare i file in Claude (pulsante, menu o finestra dei file non trovati).
+Impossibile trovare la finestra o la casella di messaggio di Claude.
+Impossibile ottenere il blocco della coda.
+Uno o più file allegati non esistono più.
+Il testo non è stato incollato nella casella di messaggio; non è stato inviato nulla.
+Impossibile confermare se il messaggio è stato inviato; non verrà ripetuto, per evitare duplicati.
+Progetto indipendente — non affiliato ad Anthropic.

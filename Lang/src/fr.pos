@@ -1,0 +1,366 @@
+Fichier
+Démarrer / arrêter la surveillance
+Suspendre / reprendre la surveillance
+Masquer dans la zone de notification
+Quitter complètement
+Aide
+À propos de {app}
+Surveillance
+Écriture automatique
+Historique
+Statistiques
+Modèles
+Paramètres
+À propos
+Arrêté
+Démarrage
+En pause
+Surveillance en cours
+Reprise déclenchée
+Limite détectée
+Envoi de la file
+Surveillance active
+Limite active
+En train de répondre
+Disponible
+Recherche de Claude
+Erreur
+Surveillance locale de Windows
+État
+Prêt à démarrer
+Lancez la surveillance pour détecter les limites d’utilisation et l’heure de réinitialisation.
+Temps avant la réinitialisation :
+Pas encore détectée
+Commandes
+Démarrer la surveillance
+Arrêter la surveillance
+Suspendre la surveillance
+Reprendre la surveillance
+Arrêter toutes les actions automatiques
+Clics automatiques
+Intervalle de vérification :
+Délai après la réinitialisation :
+{0} secondes
+Aucun délai
+Les clics ne sont envoyés qu’aux boutons de reprise sûrs de Claude.
+Activité récente
+Vérifications :
+Clics :
+Démarrage de la surveillance
+Surveillance en pause
+Surveillance reprise
+Surveillance arrêtée
+Surveillance terminée
+Clic de reprise envoyé
+Limite d’utilisation détectée
+Envoi des messages de la file
+Nouvelle limite détectée
+Claude est en train de répondre
+Claude est disponible
+Recherche de Claude
+Heure de réinitialisation atteinte
+Vérifier toutes les {0} s • {1} s de délai après la réinitialisation
+Vous pouvez la relancer quand vous voulez.
+Aucune vérification, aucun clic ni envoi tant que vous ne reprenez pas.
+Nouvelle vérification de Claude.
+Claude a reçu l’action. Vérifiez que la réponse a repris.
+En attente de la réinitialisation et du bouton de reprise.
+Claude n’affiche aucune limite et ne répond pas. La reprise automatique reste en pause jusqu’à l’apparition d’une nouvelle limite.
+Surveillance automatique réactivée ; en attente de la réinitialisation.
+Aucune limite visible. La file a été vérifiée : aucun message en attente.
+Limite visible ; activité de réponse encore affichée. En attente de la réinitialisation.
+Limite visible, aucune réponse en cours. En attente de la réinitialisation.
+Réponse en cours
+Aucune réponse en cours
+messages dans la file
+file vérifiée
+aucune limite visible dans l’interface
+Claude Desktop n’a pas été détecté.
+En attente du bouton de reprise sûr.
+Le processus s’est terminé de façon inattendue (code {0}).
+Nouveau message
+Écrivez ici ; le message est mis en file et envoyé quand Claude est disponible et qu’aucune limite d’utilisation n’est visible.
+Joindre des fichiers...
+Ajouter à la file
+Aucun fichier joint à ce message.
+Envoyer automatiquement quand Claude est disponible
+File de messages
+{0} messages • {1} en attente
+ • {0} à confirmer
+Message
+Détails
+Statut
+Monter
+Descendre
+Supprimer
+Effacer les envoyés
+Envoyer maintenant
+Marquer comme envoyé
+Remettre en file
+La file est enregistrée localement et restaurée après un redémarrage. Un envoi au résultat incertain n’est jamais répété automatiquement : confirmez-le avec Marquer comme envoyé ou Remettre en file.
+En attente
+Envoi en cours
+Envoyé
+Erreur
+Incertain — confirmer
+(Pièces jointes seules)
+{0} fichier(s) • {1}
+Rechercher :
+Événement :
+Origine :
+Période :
+Tous
+En file
+Tentative d’envoi
+Envoyé
+Erreur
+Incertain
+Résolu
+Supprimé
+En attente
+Clic
+Limite
+Info
+Manuel
+Automatique
+Depuis toujours
+Aujourd’hui
+7 derniers jours
+30 derniers jours
+Date / heure
+Essai
+Résultat
+Texte / détails
+Événement
+Origine
+Actualiser
+Exporter en CSV...
+Effacer l’historique
+{0} sur {1} entrées
+ID du message
+Détails
+Texte
+Pièces jointes
+Toutes les opérations de ce message :
+tentative {0}
+Clic envoyé
+Envoyé (confirmé par l’utilisateur)
+Remis en file
+Non envoyé
+Démarré
+Déjà confirmé auparavant (non renvoyé)
+Ajouté à la file (position {0})
+L’utilisateur a confirmé que le message avait été envoyé.
+L’utilisateur a confirmé que le message n’a PAS été envoyé et l’a remis en file.
+Nouvelle copie de {0}
+Trouvé dans le registre des messages envoyés.
+Confirmé : la zone de message a été vidée après l’envoi.
+L’envoi a été interrompu avant de pouvoir être confirmé.
+Messages mis en file (total)
+Messages envoyés (total)
+Messages envoyés aujourd’hui
+Messages envoyés ces 7 derniers jours
+Envoyés automatiquement
+Envoyés manuellement (Envoyer maintenant / confirmés)
+Tentatives d’envoi
+Erreurs
+Résultats incertains
+Limites d’utilisation détectées
+Clics de reprise envoyés
+En attente dans la file maintenant
+En attente de confirmation maintenant
+Envois confirmés dans le registre de sécurité
+Cette session : vérifications / clics
+Première activité enregistrée
+Dernière activité enregistrée
+Indicateur
+Valeur
+Calculé localement à partir de l’historique et de la file.
+Enregistrez les messages que vous utilisez souvent (par exemple « Continuer » ou un ensemble d’instructions) et réutilisez-les en un clic : chargez-en un dans Écriture automatique pour le modifier, ou ajoutez-le directement à la file.
+Modèles enregistrés
+Nom
+Texte
+Nouveau
+Supprimer
+Modèle
+Nom :
+Enregistrer le modèle
+Utiliser dans Écriture automatique
+Donnez un nom au modèle.
+Supprimer le modèle « {0} » ?
+Le modèle est vide.
+Modèle ajouté à la file.
+Langue
+Langue de l’application
+La langue est appliquée immédiatement et enregistrée pour le prochain lancement.
+Apparence
+Thèmes ▾
+Actuel : {0}
+Blanc
+Noir
+Thème appliqué : {0}.
+Démarrage et arrière-plan
+Lancer {app} avec Windows
+Activé
+Désactivé
+Démarre réduit dans la zone de notification et reprend la surveillance si elle était active.
+Lancer Claude Desktop avec Windows
+Réduire la fenêtre de Claude après son démarrage
+Utilise l’entrée de démarrage normale de Windows pour votre utilisateur ; aucun fichier de Claude n’est modifié. Les deux options sont indépendantes.
+Notifications Windows
+Limite d’utilisation rétablie
+Message envoyé
+Réponse terminée
+Erreur
+Raccourcis globaux
+Afficher / masquer la fenêtre
+Activer / désactiver l’envoi automatique
+Cliquez dans un champ et appuyez sur la nouvelle combinaison (au moins deux parmi Ctrl, Alt, Maj).
+Appliquer les raccourcis
+Par défaut
+Préférence de langue enregistrée.
+{app} démarrera réduit dans la zone de notification à l’ouverture de session Windows.
+{app} ne démarrera plus avec Windows.
+Claude Desktop démarrera avec Windows (réduit si l’option ci-dessous est activée).
+Claude Desktop ne sera plus lancé par cette application à l’ouverture de session.
+Détection de Claude Desktop…
+Claude Desktop (version Microsoft Store) est introuvable sur ce PC ; il ne peut donc pas être ajouté au démarrage de Windows.
+Raccourcis appliqués.
+Appuyez sur « Appliquer les raccourcis » pour enregistrer.
+Valeurs par défaut chargées. Appuyez sur « Appliquer les raccourcis » pour enregistrer.
+Les raccourcis précédents ont été conservés.
+Certains raccourcis globaux n’ont pas pu être enregistrés : {0}
+Raccourci vide.
+Utilisez au moins deux modificateurs (par exemple Ctrl+Alt+Maj) pour éviter les conflits avec d’autres applications.
+{0} est réservé par Windows ou Claude Desktop.
+Ctrl+Alt+lettre/chiffre correspond à AltGr sur de nombreuses dispositions de clavier. Ajoutez Maj.
+Déjà utilisé par un autre raccourci de cette application.
+Déjà utilisé par Windows ou un autre programme.
+Reprise automatique et file de messages pour Claude Desktop
+Version {0}
+Surveillance locale et file de messages pour Claude Desktop. Les paramètres, la file, les pièces jointes et l’historique sont stockés sur ce PC et aucun service externe n’est utilisé.
+Surveillance intelligente
+Détecte les limites d’utilisation et l’heure de réinitialisation, puis clique pour vous sur les boutons de reprise sûrs de Claude.
+File de messages
+Écrivez des messages et joignez des fichiers ; ils sont envoyés automatiquement quand Claude est disponible.
+Protection contre les doublons
+Un envoi qui ne peut pas être confirmé n’est jamais répété automatiquement.
+100 % local
+Aucun compte, aucun cloud : tout reste sur ce PC.
+Dossier de données local
+Journal de surveillance
+Ouvrir le dossier de données
+Ouvrir le dossier du journal
+La détection repose sur les éléments d’accessibilité exposés par Claude Desktop et peut nécessiter une nouvelle validation après les mises à jour de Claude.
+File de messages
+Confirmer le message
+Doublon possible
+Exporter l’historique
+Effacer l’historique
+Erreur de démarrage
+Paramètre de démarrage
+Modèles
+À propos
+Écrivez un message ou joignez au moins un fichier.
+Impossible d’enregistrer les pièces jointes localement :\n{0}
+Seuls les messages pas encore envoyés ou en erreur peuvent être supprimés. Résolvez d’abord les messages incertains (Marquer comme envoyé / Remettre en file).
+Sélectionnez un message en attente d’envoi.
+Un envoi est déjà en cours. Réessayez quand il sera terminé.
+queue-sender.ps1 est introuvable.
+Sélectionnez un message à l’état Erreur ou Incertain.
+Ce message est enregistré comme déjà envoyé. Mettre en file une NOUVELLE copie ?
+Impossible de copier les pièces jointes :\n{0}
+Impossible de déterminer si ce message a été envoyé à Claude :\n\n{0}\n\nVérifiez la conversation dans Claude Desktop, puis choisissez :\nOui = il A été envoyé\nNon = il n’a PAS été envoyé (le remettre en file)\nAnnuler = décider plus tard
+({0} pièce(s) jointe(s))
+Sélectionnez les fichiers à joindre à Claude
+{0} entrées exportées.
+Supprimer tout l’historique ? La file et le registre de sécurité des messages envoyés ne sont pas affectés.
+Moteur de surveillance introuvable :\n{0}
+Impossible de démarrer la surveillance : {0}
+Impossible de démarrer l’envoi : {0}
+Le fichier de la file était endommagé ; une copie de sauvegarde a été conservée dans le dossier de données.
+Impossible de lire le fichier de la file. L’enregistrement est désactivé tant qu’il ne peut pas être lu.
+Impossible d’enregistrer la file pour le moment (fichier occupé) ; nouvelle tentative à venir.
+Impossible d’enregistrer les paramètres.
+Impossible d’enregistrer les modèles.
+Surveillance démarrée.
+Surveillance reprise automatiquement.
+TOUT ARRÊTER : arrêt de toutes les actions automatiques.
+Message ajouté à la file.
+Envoi manuel démarré.
+Le moteur de surveillance s’est arrêté de façon inattendue (code {0}).
+Claude : limite d’utilisation rétablie
+La limite d’utilisation n’est plus affichée. Claude est de nouveau disponible.
+Claude : réponse terminée
+Claude a fini de répondre.
+Claude : message envoyé
+Un message de la file a été envoyé.
+{app} : erreur
+Impossible de confirmer l’envoi d’un message. Ouvrez l’application pour le confirmer.
+Ouvrir l’application
+Afficher l’état de Claude
+en pause
+surveillance
+arrêté
+Toujours en cours dans la zone de notification. Utilisez le menu de l’icône pour quitter complètement.
+Toutes les actions automatiques ont été arrêtées.
+Envoi automatique : ACTIVÉ
+Envoi automatique : DÉSACTIVÉ
+État de Claude
+Un autre lanceur démarre déjà Claude Desktop.
+Claude Desktop (Microsoft Store) est introuvable sur ce PC.
+Claude Desktop est déjà en cours d’exécution.
+Claude Desktop est en cours d’exécution.
+Claude Desktop a démarré réduit.
+Claude Desktop n’a pas démarré en 45 secondes.
+Annulé.
+Impossible d’ouvrir la clé de démarrage de Windows dans le Registre.
+Impossible de déterminer le chemin de l’exécutable de l’application.
+ouvert
+non détecté
+oui
+non
+active
+aucune visible
+messages en attente
+aucun message en attente
+Vérification n° {0} | Claude : {1} | Réponse en cours : {2} | Limite : {3} | Réinitialisation : {4} | File : {5}
+Cycle : la limite d’utilisation a été détectée de nouveau ; surveillance automatique réactivée.
+Limite détectée. Réinitialisation prévue : {0}. Surveillance en cours…
+Surveillant démarré (vérification toutes les {0} s, délai de {1} s).
+Surveillance suspendue par l’utilisateur. Aucune vérification, aucun clic ni envoi.
+Surveillance reprise par l’utilisateur.
+Avertissement : impossible de lire la file : {0}
+File : Claude est libre et sans limite visible. Envoi de la file ; la reprise automatique reste suspendue jusqu’à la réapparition d’une limite.
+File vérifiée ; aucun message en attente d’envoi.
+Erreur : queue-sender.ps1 est introuvable.
+Clic bloqué : l’avertissement de limite est toujours visible. En attente de la vraie réinitialisation.
+Tentative de clic : ‘{0}’.
+Échec : ‘{0}’ n’a pas accepté l’action. Essai du bouton alternatif.
+Clic envoyé à ‘{0}’. Vérification de l’état…
+L’avertissement de limite a disparu après le clic sur ‘{0}’. Vérifiez dans Claude que la réponse a repris.
+Envoi automatique : le moteur de la file a été lancé après la reprise.
+La limite est toujours visible après le clic sur ‘{0}’.
+Aucun clic n’a été effectué. Boutons essayés : {0}.
+Clic envoyé, mais la reprise n’a pas encore été observée. La surveillance continue.
+Mode sans clic : boutons prêts ({0}), mais les clics automatiques sont désactivés.
+L’heure de réinitialisation est passée, mais aucun bouton de reprise cliquable n’est encore disponible. Vérification en cours.
+L’avertissement a disparu avant la fenêtre de reprise. La surveillance continue avec l’heure de réinitialisation enregistrée.
+Erreur pendant la vérification : {0}
+Un envoi est déjà en cours ; cette instance se termine sans rien envoyer.
+Claude Desktop n’est pas ouvert.
+Début de l’envoi de la file (origine : {0}).
+Le message {0} était déjà enregistré comme envoyé ; il n’a pas été renvoyé.
+Message {0} envoyé.
+Le message {0} a échoué : envoi INCERTAIN ({1}). Il ne sera pas répété automatiquement.
+Le message {0} a échoué : {1}. Il ne sera pas répété automatiquement.
+Traitement de la file terminé.
+Erreur : {0}
+Raccourci non valide : utilisez une touche principale avec les modificateurs.
+Impossible de joindre les fichiers dans Claude (bouton, menu ou fenêtre de fichiers introuvable).
+Impossible de trouver la fenêtre ou la zone de message de Claude.
+Impossible d’obtenir le verrou de la file.
+Un ou plusieurs fichiers joints n’existent plus.
+Le texte n’a pas été collé dans la zone de message ; rien n’a été envoyé.
+Impossible de confirmer si le message a été envoyé ; il ne sera pas répété, pour éviter les doublons.
+Projet indépendant — non affilié à Anthropic.

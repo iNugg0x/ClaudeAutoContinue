@@ -1,0 +1,366 @@
+Plik
+Uruchom / zatrzymaj monitorowanie
+Wstrzymaj / wznów monitorowanie
+Ukryj w zasobniku systemowym
+Zakończ całkowicie
+Pomoc
+O programie {app}
+Monitorowanie
+Automatyczne pisanie
+Historia
+Statystyki
+Szablony
+Ustawienia
+O programie
+Zatrzymano
+Uruchamianie
+Wstrzymano
+Monitorowanie trwa
+Wznowienie uruchomione
+Wykryto limit
+Wysyłanie kolejki
+Monitorowanie aktywne
+Limit aktywny
+Odpowiada
+Dostępny
+Szukanie Claude
+Błąd
+Lokalne monitorowanie Windows
+Stan
+Gotowe do uruchomienia
+Uruchom monitorowanie, aby wykrywać limity użycia i czas resetu.
+Czas do resetu:
+Jeszcze nie wykryto
+Sterowanie
+Uruchom monitorowanie
+Zatrzymaj monitorowanie
+Wstrzymaj monitorowanie
+Wznów monitorowanie
+Zatrzymaj wszystkie automatyczne akcje
+Automatyczne klikanie
+Interwał sprawdzania:
+Opóźnienie po resecie:
+{0} s
+Bez opóźnienia
+Kliknięcia są wysyłane tylko do bezpiecznych przycisków wznowienia w Claude.
+Ostatnia aktywność
+Sprawdzenia:
+Kliknięcia:
+Uruchamianie monitorowania
+Monitorowanie wstrzymane
+Monitorowanie wznowione
+Monitorowanie zatrzymane
+Monitorowanie zakończone
+Wysłano kliknięcie wznowienia
+Wykryto limit użycia
+Wysyłanie wiadomości z kolejki
+Wykryto nowy limit
+Claude odpowiada
+Claude jest dostępny
+Szukanie Claude
+Osiągnięto czas resetu
+Sprawdzaj co {0} s • {1} s opóźnienia po resecie
+Możesz uruchomić je ponownie w dowolnej chwili.
+Nie wykonuje się sprawdzeń, kliknięć ani wysyłania do czasu wznowienia.
+Ponowne sprawdzanie Claude.
+Claude otrzymał akcję. Sprawdź, czy odpowiedź została wznowiona.
+Oczekiwanie na reset i przycisk wznowienia.
+Claude nie pokazuje limitu i nie odpowiada. Automatyczne wznowienie pozostaje wstrzymane do pojawienia się nowego limitu.
+Automatyczne monitorowanie włączone ponownie; oczekiwanie na reset.
+Brak widocznego limitu. Kolejkę sprawdzono: brak oczekujących wiadomości.
+Limit widoczny; nadal widać aktywność odpowiedzi. Oczekiwanie na reset.
+Limit widoczny, brak trwającej odpowiedzi. Oczekiwanie na reset.
+Odpowiedź w toku
+Brak odpowiedzi w toku
+wiadomości w kolejce
+kolejka sprawdzona
+brak widocznego limitu w interfejsie
+Nie wykryto Claude Desktop.
+Oczekiwanie na bezpieczny przycisk wznowienia.
+Proces nieoczekiwanie się zakończył (kod {0}).
+Nowa wiadomość
+Pisz tutaj; wiadomość trafi do kolejki i zostanie wysłana, gdy Claude będzie dostępny i nie będzie widocznego limitu użycia.
+Dołącz pliki...
+Dodaj do kolejki
+Do tej wiadomości nie dołączono plików.
+Wysyłaj automatycznie, gdy Claude jest dostępny
+Kolejka wiadomości
+{0} wiadomości • {1} oczekuje
+ • {0} do potwierdzenia
+Wiadomość
+Szczegóły
+Stan
+W górę
+W dół
+Usuń
+Wyczyść wysłane
+Wyślij teraz
+Oznacz jako wysłaną
+Przywróć do kolejki
+Kolejka jest zapisywana lokalnie i przywracana po ponownym uruchomieniu. Wysyłka o niepewnym wyniku nigdy nie jest powtarzana automatycznie: potwierdź ją przez Oznacz jako wysłaną lub Przywróć do kolejki.
+Oczekuje
+Wysyłanie
+Wysłana
+Błąd
+Niepewna — potwierdź
+(Tylko załączniki)
+Pliki: {0} • {1}
+Szukaj:
+Zdarzenie:
+Źródło:
+Okres:
+Wszystkie
+W kolejce
+Próba wysyłki
+Wysłana
+Błąd
+Niepewna
+Rozwiązana
+Usunięta
+Oczekująca
+Kliknięcie
+Limit
+Info
+Ręczne
+Automatyczne
+Cały czas
+Dziś
+Ostatnie 7 dni
+Ostatnie 30 dni
+Data / godzina
+Próba
+Wynik
+Tekst / szczegóły
+Zdarzenie
+Źródło
+Odśwież
+Eksportuj CSV...
+Wyczyść historię
+{0} z {1} wpisów
+ID wiadomości
+Szczegóły
+Tekst
+Załączniki
+Wszystkie operacje dla tej wiadomości:
+próba {0}
+Kliknięcie wysłane
+Wysłana (potwierdzona przez użytkownika)
+Przywrócona do kolejki
+Niewysłana
+Rozpoczęto
+Potwierdzona wcześniej (nie wysłano ponownie)
+Dodano do kolejki (pozycja {0})
+Użytkownik potwierdził, że wiadomość została wysłana.
+Użytkownik potwierdził, że wiadomość NIE została wysłana, i przywrócił ją do kolejki.
+Nowa kopia {0}
+Znaleziono w rejestrze wysłanych wiadomości.
+Potwierdzono: pole wiadomości opróżniło się po wysłaniu.
+Wysyłka została przerwana, zanim można było ją potwierdzić.
+Wiadomości w kolejce (łącznie)
+Wiadomości wysłane (łącznie)
+Wiadomości wysłane dzisiaj
+Wiadomości wysłane w ostatnich 7 dniach
+Wysłane automatycznie
+Wysłane ręcznie (Wyślij teraz / potwierdzone)
+Próby wysyłki
+Błędy
+Niepewne wyniki
+Wykryte limity użycia
+Wysłane kliknięcia wznowienia
+Teraz oczekuje w kolejce
+Teraz czeka na potwierdzenie
+Potwierdzone wysyłki w rejestrze bezpieczeństwa
+Ta sesja: sprawdzenia / kliknięcia
+Pierwsza zarejestrowana aktywność
+Ostatnia zarejestrowana aktywność
+Wskaźnik
+Wartość
+Obliczone lokalnie na podstawie historii i kolejki.
+Zapisz wiadomości, których często używasz (na przykład „Kontynuuj” lub zestaw instrukcji), i używaj ich ponownie jednym kliknięciem: wczytaj szablon do Automatycznego pisania, aby go edytować, albo dodaj go od razu do kolejki.
+Zapisane szablony
+Nazwa
+Tekst
+Nowy
+Usuń
+Szablon
+Nazwa:
+Zapisz szablon
+Użyj w Automatycznym pisaniu
+Nadaj szablonowi nazwę.
+Usunąć szablon „{0}”?
+Szablon jest pusty.
+Szablon dodano do kolejki.
+Język
+Język aplikacji
+Język jest stosowany natychmiast i zapisywany na następne uruchomienie.
+Wygląd
+Motywy ▾
+Bieżący: {0}
+Biały
+Czarny
+Zastosowano motyw: {0}.
+Uruchamianie i tło
+Uruchamiaj {app} z Windows
+Włączone
+Wyłączone
+Uruchamia się zminimalizowany w zasobniku systemowym i wznawia monitorowanie, jeśli było aktywne.
+Uruchamiaj Claude Desktop z Windows
+Minimalizuj okno Claude po uruchomieniu
+Używa zwykłego wpisu autostartu Windows dla Twojego użytkownika; żadne pliki Claude nie są zmieniane. Obie opcje są niezależne.
+Powiadomienia Windows
+Limit użycia przywrócony
+Wiadomość wysłana
+Odpowiedź zakończona
+Błąd
+Skróty globalne
+Pokaż / ukryj okno
+Przełącz automatyczne wysyłanie
+Kliknij pole i naciśnij nową kombinację (co najmniej dwa z Ctrl, Alt, Shift).
+Zastosuj skróty
+Domyślne
+Zapisano preferencję języka.
+{app} uruchomi się zminimalizowany w zasobniku po zalogowaniu do Windows.
+{app} nie będzie już uruchamiany z Windows.
+Claude Desktop uruchomi się z Windows (zminimalizowany, jeśli poniższa opcja jest włączona).
+Ta aplikacja nie będzie już uruchamiać Claude Desktop po zalogowaniu.
+Wykrywanie Claude Desktop…
+Nie znaleziono Claude Desktop (wersja ze Sklepu Microsoft) na tym komputerze, więc nie można go dodać do autostartu Windows.
+Zastosowano skróty.
+Naciśnij „Zastosuj skróty”, aby zapisać.
+Wczytano wartości domyślne. Naciśnij „Zastosuj skróty”, aby zapisać.
+Zachowano poprzednie skróty.
+Nie udało się zarejestrować niektórych skrótów globalnych: {0}
+Pusty skrót.
+Użyj co najmniej dwóch modyfikatorów (na przykład Ctrl+Alt+Shift), aby uniknąć konfliktów z innymi aplikacjami.
+{0} jest zarezerwowany przez Windows lub Claude Desktop.
+Ctrl+Alt+litera/cyfra to AltGr w wielu układach klawiatury. Dodaj Shift.
+Już używany przez inny skrót tej aplikacji.
+Już używany przez Windows lub inny program.
+Automatyczne wznawianie i kolejka wiadomości dla Claude Desktop
+Wersja {0}
+Lokalne monitorowanie i kolejka wiadomości dla Claude Desktop. Ustawienia, kolejka, załączniki i historia są przechowywane na tym komputerze i nie używa się żadnej usługi zewnętrznej.
+Inteligentne monitorowanie
+Wykrywa limity użycia i czas resetu, a następnie klika za Ciebie bezpieczne przyciski wznowienia w Claude.
+Kolejka wiadomości
+Pisz wiadomości i dołączaj pliki; są wysyłane automatycznie, gdy Claude jest dostępny.
+Ochrona przed duplikatami
+Wysyłka, której nie można potwierdzić, nigdy nie jest powtarzana automatycznie.
+W 100% lokalnie
+Bez kont i chmury: wszystko zostaje na tym komputerze.
+Lokalny folder danych
+Dziennik monitorowania
+Otwórz folder danych
+Otwórz folder dziennika
+Wykrywanie opiera się na elementach ułatwień dostępu udostępnianych przez Claude Desktop i może wymagać ponownej weryfikacji po aktualizacjach Claude.
+Kolejka wiadomości
+Potwierdź wiadomość
+Możliwy duplikat
+Eksport historii
+Wyczyść historię
+Błąd uruchamiania
+Ustawienie uruchamiania
+Szablony
+O programie
+Napisz wiadomość lub dołącz co najmniej jeden plik.
+Nie można zapisać załączników lokalnie:\n{0}
+Można usuwać tylko wiadomości jeszcze niewysłane lub z błędem. Najpierw rozstrzygnij wiadomości niepewne (Oznacz jako wysłaną / Przywróć do kolejki).
+Wybierz wiadomość oczekującą na wysłanie.
+Wysyłka jest już w toku. Spróbuj ponownie po jej zakończeniu.
+Nie znaleziono pliku queue-sender.ps1.
+Wybierz wiadomość w stanie Błąd lub Niepewna.
+Ta wiadomość jest zapisana jako już wysłana. Dodać do kolejki NOWĄ kopię?
+Nie można skopiować załączników:\n{0}
+Nie udało się ustalić, czy ta wiadomość została wysłana do Claude:\n\n{0}\n\nSprawdź rozmowę w Claude Desktop, a potem wybierz:\nTak = ZOSTAŁA wysłana\nNie = NIE została wysłana (dodaj ponownie do kolejki)\nAnuluj = zdecyduj później
+(załączniki: {0})
+Wybierz pliki do dołączenia do Claude
+Wyeksportowano {0} wpisów.
+Usunąć całą historię? Kolejka i rejestr bezpieczeństwa wysłanych wiadomości nie zostaną zmienione.
+Nie znaleziono silnika monitorowania:\n{0}
+Nie można uruchomić monitorowania: {0}
+Nie można uruchomić wysyłania: {0}
+Plik kolejki był uszkodzony; kopię zapasową zachowano w folderze danych.
+Nie można odczytać pliku kolejki. Zapis jest wyłączony, dopóki nie da się go odczytać.
+Nie można teraz zapisać kolejki (plik zajęty); zostanie podjęta kolejna próba.
+Nie można zapisać ustawień.
+Nie można zapisać szablonów.
+Monitorowanie uruchomione.
+Monitorowanie wznowione automatycznie.
+ZATRZYMAJ WSZYSTKO: zatrzymywanie wszystkich akcji automatycznych.
+Wiadomość dodana do kolejki.
+Rozpoczęto wysyłanie ręczne.
+Silnik monitorowania nieoczekiwanie się zatrzymał (kod {0}).
+Claude: limit użycia przywrócony
+Limit użycia nie jest już wyświetlany. Claude jest znów dostępny.
+Claude: odpowiedź zakończona
+Claude zakończył odpowiedź.
+Claude: wiadomość wysłana
+Wysłano wiadomość z kolejki.
+{app}: błąd
+Nie udało się potwierdzić wysłania wiadomości. Otwórz aplikację, aby ją potwierdzić.
+Otwórz aplikację
+Pokaż stan Claude
+wstrzymano
+monitorowanie
+zatrzymano
+Nadal działa w zasobniku systemowym. Użyj menu ikony, aby zakończyć całkowicie.
+Zatrzymano wszystkie akcje automatyczne.
+Automatyczne wysyłanie: WŁ.
+Automatyczne wysyłanie: WYŁ.
+Stan Claude
+Inny program startowy już uruchamia Claude Desktop.
+Nie znaleziono Claude Desktop (Sklep Microsoft) na tym komputerze.
+Claude Desktop już działa.
+Claude Desktop działa.
+Claude Desktop uruchomiono zminimalizowany.
+Claude Desktop nie uruchomił się w ciągu 45 sekund.
+Anulowano.
+Nie można otworzyć klucza rejestru autostartu Windows.
+Nie można ustalić ścieżki pliku wykonywalnego aplikacji.
+otwarty
+niewykryty
+tak
+nie
+aktywny
+brak widocznego
+oczekujące wiadomości
+brak oczekujących wiadomości
+Sprawdzenie nr {0} | Claude: {1} | Odpowiada: {2} | Limit: {3} | Reset: {4} | Kolejka: {5}
+Cykl: ponownie wykryto limit użycia; automatyczne monitorowanie włączone ponownie.
+Wykryto limit. Przewidywany reset: {0}. Monitorowanie…
+Monitor uruchomiony (sprawdzanie co {0} s, opóźnienie {1} s).
+Monitorowanie wstrzymane przez użytkownika. Brak sprawdzeń, kliknięć i wysyłania.
+Monitorowanie wznowione przez użytkownika.
+Ostrzeżenie: nie można odczytać kolejki: {0}
+Kolejka: Claude jest wolny i bez widocznego limitu. Wysyłanie kolejki; automatyczne wznawianie pozostaje zawieszone do ponownego pojawienia się limitu.
+Kolejka sprawdzona; brak oczekujących wiadomości do wysłania.
+Błąd: nie znaleziono queue-sender.ps1.
+Kliknięcie zablokowane: ostrzeżenie o limicie jest nadal widoczne. Oczekiwanie na prawdziwy reset.
+Próba kliknięcia: „{0}”.
+Niepowodzenie: „{0}” nie przyjął akcji. Próba alternatywnego przycisku.
+Kliknięcie wysłane do „{0}”. Sprawdzanie stanu…
+Baner limitu zniknął po kliknięciu „{0}”. Sprawdź w Claude, czy odpowiedź została wznowiona.
+Automatyczne wysyłanie: silnik kolejki uruchomiono po wznowieniu.
+Limit jest nadal widoczny po kliknięciu „{0}”.
+Nie wykonano żadnego kliknięcia. Wypróbowane przyciski: {0}.
+Kliknięcie wysłane, ale wznowienia jeszcze nie zaobserwowano. Monitorowanie trwa.
+Tryb bez klikania: przyciski gotowe ({0}), ale automatyczne klikanie jest wyłączone.
+Czas resetu minął, ale nie ma jeszcze klikalnego przycisku wznowienia. Sprawdzanie trwa.
+Baner zniknął przed oknem wznowienia. Monitorowanie trwa z zapisanym czasem resetu.
+Błąd podczas sprawdzania: {0}
+Wysyłka jest już w toku; to wystąpienie kończy pracę bez wysyłania.
+Claude Desktop nie jest otwarty.
+Rozpoczynanie wysyłania kolejki (źródło: {0}).
+Wiadomość {0} była już zapisana jako wysłana; nie wysłano jej ponownie.
+Wiadomość {0} wysłana.
+Wiadomość {0} nie powiodła się: wysyłka NIEPEWNA ({1}). Nie zostanie powtórzona automatycznie.
+Wiadomość {0} nie powiodła się: {1}. Nie zostanie powtórzona automatycznie.
+Przetwarzanie kolejki zakończone.
+Błąd: {0}
+Nieprawidłowy skrót: użyj jednego klawisza głównego razem z modyfikatorami.
+Nie można dołączyć plików w Claude (nie znaleziono przycisku, menu lub okna plików).
+Nie znaleziono okna ani pola wiadomości Claude.
+Nie można uzyskać blokady kolejki.
+Jeden lub więcej dołączonych plików już nie istnieje.
+Tekst nie został wklejony do pola wiadomości; nic nie wysłano.
+Nie udało się potwierdzić, czy wiadomość została wysłana; nie zostanie powtórzona, aby uniknąć duplikatów.
+Projekt niezależny — niepowiązany z Anthropic.
